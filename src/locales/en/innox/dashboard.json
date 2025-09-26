@@ -1,0 +1,81 @@
+{
+  "loading": "Loading…",
+  "refresh": "Refresh",
+  "header": {
+    "title": "INNOX Trading System",
+    "welcome": "Welcome, {{first}} {{last}}"
+  },
+  "markets": {
+    "snapshot": "Market Snapshot",
+    "updating": "Updating…",
+    "region": {
+      "asia": "Asia",
+      "america": "Americas"
+    }
+  },
+  "recommend": {
+    "title": "Recommended",
+    "refresh": "Refresh Recommendations",
+    "hk": "Hong Kong",
+    "us": "US",
+    "loading": "Loading…"
+  },
+  "yf": {
+    "hkPick": "HK Picks",
+    "gainersHK": "Top Gainers - Hong Kong",
+    "losersHK": "Top Losers - Hong Kong",
+    "activesHK": "Most Active - Hong Kong",
+    "loading": "Loading…"
+  },
+  "volume": "Volume",
+  "news": {
+    "title": "7x24 News",
+    "tabs": {
+      "us": "US",
+      "hk": "HK",
+      "cn": "CN"
+    },
+    "none": "No news",
+    "viewMore": "View More"
+  },
+  "overview": {
+    "totalTrades": "Total Trades",
+    "totalProfit": "Total Profit",
+    "winRate": "Win Rate",
+    "averageReturn": "Average Return"
+  },
+  "quick": {
+    "title": "Quick Actions",
+    "trading": "Trading Analysis",
+    "analysis": "Data Analysis",
+    "settings": "Settings"
+  },
+  "recent": {
+    "title": "Recent Trades",
+    "buy": "Buy",
+    "sell": "Sell",
+    "none": "No trade records"
+  },
+  "top": {
+    "title": "Top Performing Stocks",
+    "trades": "{{count}} trades",
+    "none": "No data"
+  },
+  "market": {
+    "status": "Market Status",
+    "open": "Open",
+    "close": "Close"
+  },
+  "updatedAt": "Updated At",
+  "index": {
+    "title": "Index Trend",
+    "hsiName": "Hang Seng Index",
+    "spxName": "S&P 500",
+    "hsiTicker": "HK: HSI",
+    "spxTicker": "US: SPX"
+  },
+  "noData": "No data",
+  "calendar": {
+    "title": "Economic Calendar"
+  }
+} 

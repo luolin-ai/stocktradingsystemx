@@ -1,0 +1,129 @@
+{
+  "title": "AI 助手",
+  "welcome": "你好！我是您的 AI 助手，有什么我可以帮您的吗？",
+  "newChat": "新聊天",
+  "header": {"selectChat": "选择聊天", "aiSession": "AI 会话"},
+  "actions": {
+    "newChat": "新建聊天",
+    "switchChat": "切换聊天",
+    "favorite": "收藏",
+    "unfavorite": "取消收藏",
+    "delete": "删除",
+    "deleteChat": "删除聊天",
+    "refresh": "刷新 AI 会话",
+    "stats": "AI 统计信息",
+    "cors": "CORS 解决方案",
+    "apiTest": "API 测试",
+    "backToChat": "返回聊天",
+    "multiCompare": "多标对比",
+    "stop": "停止"
+  },
+  "toast": {
+    "newChat": {"title": "新建聊天", "description": "已创建新的聊天会话"},
+    "switchChat": {"title": "切换聊天", "description": "已切换到: {title}"},
+    "favorite": {"title": "收藏成功", "description": "已收藏: {title}"},
+    "unfavorite": {"title": "取消收藏", "description": "已取消收藏: {title}"},
+    "delete": {"title": "删除成功", "description": "已删除聊天: {title}"},
+    "refreshSuccess": {"title": "AI 会话刷新", "description": "NextFlow API 连接正常，已重新创建 AI 会话"},
+    "refreshFailed": {"title": "刷新失败", "description": "NextFlow API 连接失败: {error}"},
+    "dataSuccess": {"title": "数据获取成功", "description": "已成功获取 {symbol} 的财务数据"},
+    "aiResponse": {"title": "AI 响应", "description": "已收到 AI 助手的回复"},
+    "requestFailed": {"title": "请求失败", "description": "无法连接到 AI 服务，请检查网络连接或稍后重试"},
+    "cors": {"title": "CORS 问题解决方案", "description": "1) 安装 CORS 浏览器扩展 2) 使用无痕模式 3) 尝试不同的浏览器"},
+    "toolCall": {"title": "工具调用", "description": "正在执行: {toolName} - {functionName}"},
+    "loginRequired": {"title": "请先登录", "description": "登录后即可使用 Copilot Chat"}
+  },
+  "errors": {"networkFailed": "网络连接失败，请检查网络设置或代理配置", "proxyFailed": "代理连接失败，请检查代理设置", "unknown": "未知错误"},
+  "stats": {"title": "AI 系统统计", "totalRequests": "总请求数", "totalTokens": "总 Token 数", "averageResponseTime": "平均响应时间", "currentSession": "当前 AI 会话", "notCreated": "未创建"},
+  "input": {"placeholder": "请输入您的问题...", "send": "发送", "clear": "清除"},
+  "messages": {"processingRequest": "已处理您的请求：\"{input}\"", "errorProcessing": "抱歉，处理您的请求时遇到了问题：\"{input}\"。请稍后重试或联系技术支持。", "financialData": "已为您获取 {symbol} 的财务数据。请查看下方的财务信息展示。"},
+  "suggestions": {"title": "建议问题", "questions": ["如何分析市场趋势？", "有哪些重要的财务比率需要考虑？", "能否解释一下市盈率？", "如何评估公司的增长潜力？"]},
+  "thinking": "AI 正在思考...",
+  "generating": "正在生成...",
+  "guide": { "title": "猜你想问", "refresh": "换一批", "empty": "暂无建议" },
+  "shareCard": "分享卡片",
+  "shareCardPreview": "分享卡片预览",
+  "aiAnswer": "AI 回答",
+  "scanQrToView": "扫描二维码查看详情",
+  "downloadPng": "下载PNG",
+  "multiCompare": {
+    "title": "多标对比",
+    "chartTitle": "多标走势对比（归一化）",
+    "aiAnalysis": "让AI解读此图",
+    "analysisPrompt": "这张K线帮我做重点解读，列出趋势、支撑压力与风险"
+  },
+  "chart": {
+    "historyKLine": "历史K线",
+    "aiAnalysis": "让AI解读此图",
+    "addToCompare": "加入对比"
+  },
+  "financialData": {
+    "title": "财务数据",
+    "display": "财务数据显示",
+    "loaded": "数据已加载，请查看下方详细信息"
+  },
+  "toolCall": {
+    "title": "工具调用",
+    "display": "工具调用状态显示",
+    "executing": "正在执行...",
+    "defaultName": "工具调用",
+    "executingTool": "正在执行: {toolName} - {functionName}"
+  },
+  "copy": {
+    "success": "复制成功",
+    "failed": "复制失败",
+    "exception": "复制操作发生异常",
+    "message": "复制消息"
+  },
+  "input": {
+    "placeholder": "输入您的问题...",
+    "enterToSend": "按Enter 发送, Shift+Enter 换行",
+    "pleaseInput": "请输入内容",
+    "pleaseInputQuestion": "请先输入您的问题",
+    "attachment": "附件",
+    "emoji": "表情",
+    "send": "发送"
+  },
+  "compare": {
+    "title": "选择股票进行走势对比",
+    "placeholder": "输入代码/名称/交易所…",
+    "search": "搜索",
+    "maxSelection": "最多选择6档",
+    "searching": "搜索中…",
+    "noResults": "输入关键字并搜索",
+    "cancel": "取消",
+    "startCompare": "开始对比",
+    "add": "添加"
+  },
+  "financial": {
+    "data": "财务数据",
+    "chart": "图表",
+    "businessStructure": "主营构成",
+    "year": "年份",
+    "name": "名称",
+    "revenue": "营收 (亿)",
+    "percentage": "占比 (%)"
+  },
+  "sidebar": {
+    "history": "聊天历史",
+    "searchPlaceholder": "搜索聊天记录...",
+    "favorites": "收藏夹",
+    "recent": "最近聊天",
+    "noMatch": "没有找到匹配的聊天记录",
+    "empty": "暂无聊天记录",
+    "startFirst": "开始第一个聊天"
+  },
+  "date": {
+    "today": "今天",
+    "yesterday": "昨天",
+    "daysAgo": "{n}天前"
+  },
+  "quick": {
+    "keyLevels": "未来一周关键支撑与压力在哪里？",
+    "volumePrice": "近期成交量与价格的背离情况？",
+    "reversal": "是否存在趋势反转的信号？",
+    "keyLevelsLabel": "关键位",
+    "volumePriceLabel": "量价关系",
+    "reversalLabel": "反转信号"
+  }
+} 

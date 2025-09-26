@@ -1,0 +1,53 @@
+{
+  "title": "User Management",
+  "subtitle": "Manage system users, permissions and account status",
+  "statistics": {
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "admins": "Administrators",
+    "moderators": "Moderators"
+  },
+  "search": {
+    "placeholder": "Search users...",
+    "selectRole": "Select role",
+    "addUser": "Add User"
+  },
+  "userList": {
+    "title": "User List",
+    "columns": {
+      "user": "User",
+      "role": "Role",
+      "status": "Status",
+      "lastLogin": "Last Login",
+      "actions": "Actions"
+    }
+  },
+  "roles": {
+    "all": "All Roles",
+    "admin": "Administrator",
+    "moderator": "Moderator",
+    "user": "User"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "actions": {
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewDetails": "View Details",
+    "editUser": "Edit User",
+    "deleteUser": "Delete User"
+  },
+  "modal": {
+    "addUser": {
+      "title": "Add New User",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "cancel": "Cancel",
+      "add": "Add User"
+    }
+  }
+} 

@@ -1,0 +1,73 @@
+[2025-09-01T19:36:02.774Z] [wc3b3amf1irtyx] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-09-01T19:36:02.912Z] [wc3b3amf1irtyx] PARSE trades=12
+[2025-09-01T19:36:45.281Z] [wc3b3amf1irtyx] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-09-01T19:37:00.926Z] [wc3b3amf1irtyx] PUBLISH start
+[2025-09-01T19:38:51.128Z] [wc3b3amf1irtyx] TIMEOUT PUBLISH1 110000ms
+[2025-09-01T19:39:36.199Z] [wc3b3amf1irtyx] TIMEOUT PUBLISH2 45000ms
+[2025-09-01T19:39:36.200Z] [wc3b3amf1irtyx] PUBLISH timeout and fallback disabled
+[2025-09-01T19:41:29.564Z] [c5lrgemf1ixm91] START title="交易記錄報告" rawLen=0 preMdLen=0 hasJson=true
+[2025-09-01T19:41:29.575Z] [c5lrgemf1ixm91] PARSE trades=6 via=json
+[2025-09-01T19:41:46.830Z] [c5lrgemf1ixm91] CHARTS total=7 closedTrades=3 equityPts=3
+[2025-09-01T19:41:58.596Z] [c5lrgemf1ixm91] PUBLISH start
+[2025-09-01T19:42:44.945Z] [bdigzjmf1iy6kx] START title="交易記錄報告" rawLen=0 preMdLen=0 hasJson=true
+[2025-09-01T19:42:44.946Z] [bdigzjmf1iy6kx] PARSE trades=6 via=json
+[2025-09-01T19:42:55.839Z] [bdigzjmf1iy6kx] CHARTS total=7 closedTrades=3 equityPts=3
+[2025-09-01T19:43:09.891Z] [bdigzjmf1iy6kx] PUBLISH start
+[2025-09-01T19:43:48.603Z] [c5lrgemf1ixm91] TIMEOUT PUBLISH1 110000ms
+[2025-09-01T19:44:33.621Z] [c5lrgemf1ixm91] TIMEOUT PUBLISH2 45000ms
+[2025-09-01T19:44:33.623Z] [c5lrgemf1ixm91] PUBLISH timeout and fallback disabled
+[2025-09-01T19:45:00.278Z] [bdigzjmf1iy6kx] TIMEOUT PUBLISH1 110000ms
+[2025-09-01T19:45:31.913Z] [kvbigumf1j3mzj] START title="交易記錄報告" rawLen=0 preMdLen=0 hasJson=true
+[2025-09-01T19:45:31.915Z] [kvbigumf1j3mzj] PARSE trades=6 via=json
+[2025-09-01T19:45:44.940Z] [kvbigumf1j3mzj] CHARTS total=7 closedTrades=3 equityPts=3
+[2025-09-01T19:45:45.287Z] [bdigzjmf1iy6kx] TIMEOUT PUBLISH2 45000ms
+[2025-09-01T19:45:45.288Z] [bdigzjmf1iy6kx] PUBLISH timeout and fallback disabled
+[2025-09-01T19:45:56.485Z] [kvbigumf1j3mzj] PUBLISH start
+[2025-09-01T19:49:39.174Z] [bcpxszmf1j84cj] START title="交易記錄報告" rawLen=0 preMdLen=0 hasJson=true
+[2025-09-01T19:49:39.176Z] [bcpxszmf1j84cj] PARSE trades=6 via=json
+[2025-09-01T19:49:39.178Z] [bcpxszmf1j84cj] CHARTS total=7 closedTrades=3 equityPts=3
+[2025-09-01T19:49:53.651Z] [bcpxszmf1j84cj] PUBLISH start
+[2025-09-01T19:50:25.589Z] [bcpxszmf1j84cj] PUBLISH1 ok htmlLen=4296
+[2025-09-01T19:50:25.590Z] [bcpxszmf1j84cj] PUBLISH end htmlLen=4296
+[2025-09-01T19:50:31.644Z] [bcpxszmf1j84cj] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-bcpxszmf1j84cj.html url=http://47.237.162.225:9000/files/trading/_/_-bcpxszmf1j84cj.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250901%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250901T195031Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=31d61b68c3658e26e60c7c1a784231b8b330a9b155d390034d0264f237bae9c9
+[2025-09-01T19:50:31.645Z] [bcpxszmf1j84cj] DONE ok
+[2025-09-01T20:00:01.650Z] [boy4vcmf1jmtf2] START title="交易記錄報告" rawLen=15 preMdLen=15
+[2025-09-01T20:00:01.654Z] [boy4vcmf1jmtf2] PARSE trades=0
+[2025-09-01T20:00:01.657Z] [boy4vcmf1jmtf2] WRITER start
+[2025-09-01T20:00:01.657Z] [boy4vcmf1jmtf2] INDICATORS symbols=0
+[2025-09-01T20:00:01.716Z] [boy4vcmf1jmtf2] COMMENTARY start
+[2025-09-01T20:00:07.174Z] [boy4vcmf1jmtf2] WRITER end 5517ms len=777
+[2025-09-01T20:00:13.930Z] [boy4vcmf1jmtf2] COMMENTARY end 12203ms len=666
+[2025-09-01T20:00:13.932Z] [boy4vcmf1jmtf2] CHARTS total=0 closedTrades=0 equityPts=0
+[2025-09-01T20:00:13.933Z] [boy4vcmf1jmtf2] PUBLISH start
+[2025-09-01T20:00:54.776Z] [boy4vcmf1jmtf2] PUBLISH end 40843ms htmlLen=12299
+[2025-09-01T20:00:54.779Z] [boy4vcmf1jmtf2] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-boy4vcmf1jmtf2.html url=/reports/cards/_-boy4vcmf1jmtf2.html
+[2025-09-01T20:00:54.779Z] [boy4vcmf1jmtf2] DONE ok
+[2025-09-01T20:01:58.602Z] [llr620mf1jozcl] START title="交易記錄報告" rawLen=15 preMdLen=15
+[2025-09-01T20:01:58.603Z] [llr620mf1jozcl] PARSE trades=0
+[2025-09-01T20:01:58.604Z] [llr620mf1jozcl] WRITER start
+[2025-09-01T20:01:58.604Z] [llr620mf1jozcl] INDICATORS symbols=0
+[2025-09-01T20:01:58.605Z] [llr620mf1jozcl] COMMENTARY start
+[2025-09-01T20:02:10.368Z] [llr620mf1jozcl] COMMENTARY end 11747ms len=676
+[2025-09-01T20:02:13.745Z] [llr620mf1jozcl] WRITER end 15141ms len=758
+[2025-09-01T20:02:13.747Z] [llr620mf1jozcl] CHARTS total=0 closedTrades=0 equityPts=0
+[2025-09-01T20:02:13.748Z] [llr620mf1jozcl] PUBLISH start
+[2025-09-01T20:02:52.205Z] [llr620mf1jozcl] PUBLISH end 38456ms htmlLen=14191
+[2025-09-01T20:02:52.209Z] [llr620mf1jozcl] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-llr620mf1jozcl.html url=/reports/cards/_-llr620mf1jozcl.html
+[2025-09-01T20:02:52.209Z] [llr620mf1jozcl] DONE ok
+[2025-09-01T20:13:24.690Z] [rqia06mf1k3jmm] START title="交易記錄報告" rawLen=15 preMdLen=15 hasJson=false
+[2025-09-01T20:13:24.691Z] [rqia06mf1k3jmm] ERROR missing extractedJson
+[2025-09-01T20:15:43.254Z] [15hekxmf1k6ng4] START title="交易記錄報告" rawLen=0 preMdLen=0 hasJson=true
+[2025-09-01T20:15:43.255Z] [15hekxmf1k6ng4] PARSE trades_from_json=6
+[2025-09-01T20:15:43.256Z] [15hekxmf1k6ng4] INDICATORS symbols=3
+[2025-09-01T20:15:43.257Z] [15hekxmf1k6ng4] COMMENTARY start
+[2025-09-01T20:15:59.002Z] [15hekxmf1k6ng4] CHARTS total=7 closedTrades=3 equityPts=3
+[2025-09-01T20:15:59.003Z] [15hekxmf1k6ng4] PUBLISH start
+[2025-09-01T20:18:34.988Z] [8o3zagmf1k9ars] START title="交易記錄報告" rawLen=15 preMdLen=15
+[2025-09-01T20:18:34.989Z] [8o3zagmf1k9ars] PARSE trades=0
+[2025-09-01T20:18:44.094Z] [8o3zagmf1k9ars] CHARTS total=1 closedTrades=0 equityPts=0
+[2025-09-01T20:18:56.043Z] [8o3zagmf1k9ars] PUBLISH start
+[2025-09-01T20:18:59.212Z] [8o3zagmf1k9ars] PUBLISH1 ok htmlLen=364
+[2025-09-01T20:18:59.213Z] [8o3zagmf1k9ars] PUBLISH end htmlLen=364
+[2025-09-01T20:19:04.624Z] [8o3zagmf1k9ars] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-8o3zagmf1k9ars.html url=http://47.237.162.225:9000/files/trading/_/_-8o3zagmf1k9ars.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250901%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250901T201904Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9aa2494edc7a2671d4b24220faa0ae1e3eca443ec0052c530c6fff03e96bb98c
+[2025-09-01T20:19:04.625Z] [8o3zagmf1k9ars] DONE ok

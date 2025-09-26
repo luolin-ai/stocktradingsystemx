@@ -1,0 +1,57 @@
+{
+  "title": "資源中心",
+  "subtitle": "訪問和下載INNOX AI的各種資源、文檔和工具",
+  "search": "搜索資源...",
+  "resourceTypes": {
+    "document": "文檔",
+    "template": "模板",
+    "api": "API",
+    "video": "視頻"
+  },
+  "resourceInfo": {
+    "downloads": "下載次數",
+    "size": "大小",
+    "author": "作者",
+    "date": "日期",
+    "rating": "評分"
+  },
+  "actions": {
+    "download": "下載",
+    "bookmark": "收藏",
+    "share": "分享"
+  },
+  "statistics": {
+    "title": "資源統計",
+    "totalResources": "總資源數",
+    "totalDownloads": "總下載量",
+    "averageRating": "平均評分"
+  },
+  "sampleData": {
+    "titles": {
+      "userGuide": "INNOX AI 使用指南",
+      "dataTemplate": "數據分析模板",
+      "apiDocs": "API 集成文檔",
+      "videoTutorials": "視頻教程合集"
+    },
+    "descriptions": {
+      "userGuide": "完整的系統使用手冊和最佳實踐",
+      "dataTemplate": "可復用的數據分析模板和示例",
+      "apiDocs": "詳細的API接口文檔和示例代碼",
+      "videoTutorials": "系統功能演示和操作教程"
+    },
+    "tags": {
+      "guide": "指南",
+      "document": "文檔",
+      "introduction": "入門",
+      "template": "模板",
+      "analysis": "分析",
+      "data": "數據",
+      "api": "API",
+      "development": "開發",
+      "integration": "集成",
+      "video": "視頻",
+      "tutorial": "教程",
+      "demonstration": "演示"
+    }
+  }
+} 

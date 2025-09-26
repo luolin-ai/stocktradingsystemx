@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="zh-Hant">
+  <head><base href="https://innoxai.com/">
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>投資者諮詢指引</title>
+    <style>
+      /* Local font faces for reports */
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Base font stack helper class (optional) */
+:root{
+  --report-font-stack: 'DM Sans','Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Helvetica,Arial,'Noto Sans',sans-serif;
+} 
+      /* Report Theme (brandable) */
+:root{
+  --brand:#4f46e5;          /* indigo-600 */
+  --brand-600:#4f46e5;
+  --brand-700:#4338ca;
+  --fg:#0f172a;             /* slate-900 */
+  --fg-sub:#475569;         /* slate-600 */
+  --bd:#e2e8f0;             /* slate-200 */
+  --bg:#ffffff;
+  --card:#ffffff;
+  --muted:#f8fafc;          /* slate-50 */
+  --success:#16a34a;        /* green-600 */
+  --warning:#ca8a04;        /* amber-600 */
+  --danger:#dc2626;         /* red-600 */
+  --info:#0284c7;           /* sky-700 */
+  --shadow:0 8px 24px rgba(15,23,42,.06);
+}
+
+/* Brand header */
+.brand-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.75rem}
+.brand-name{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;color:var(--brand-700);letter-spacing:.6px;text-transform:uppercase}
+.brand-name .dot{width:.5rem;height:.5rem;border-radius:999px;background:var(--brand-600);box-shadow:0 0 0 3px rgba(79,70,229,.15)}
+.brand-actions{display:inline-flex;gap:.5rem}
+
+/* Container & Typography */
+.report-container{max-width:64rem;margin:0 auto;padding:1.5rem}
+.report-container h1{font-size:clamp(1.75rem,2.4vw,2.5rem);margin:.25rem 0 .5rem;color:var(--fg)}
+.report-container .report-sub{color:var(--fg-sub);font-size:.95rem;margin:0 0 1.25rem}
+.report-container h2{font-size:clamp(1.35rem,1.9vw,1.9rem);margin:1.25rem 0 .5rem;color:var(--fg)}
+.report-container h3{font-size:clamp(1.1rem,1.5vw,1.4rem);margin:1rem 0 .5rem;color:var(--fg)}
+.report-container p{margin:.5rem 0;line-height:1.7;color:var(--fg)}
+.report-container ul{margin:.5rem 0 .5rem 1.2rem}
+.report-container li{margin:.3rem 0;color:var(--fg)}
+.report-container hr{border:none;border-top:1px solid var(--bd);margin:1rem 0}
+.report-container code{background:#f1f5f9;border:1px solid var(--bd);padding:.12rem .32rem;border-radius:.375rem}
+
+/* Card */
+.r-card{background:var(--card);border:1px solid var(--bd);border-radius:.75rem;padding:1rem;box-shadow:var(--shadow)}
+.r-card+.r-card{margin-top:.75rem}
+.r-card .r-title{font-weight:600;color:var(--fg);margin-bottom:.5rem}
+
+/* KPI Pills */
+.r-kpi{display:flex;gap:.75rem;flex-wrap:wrap}
+.r-kpi .pill{background:var(--muted);border:1px solid var(--bd);border-radius:999px;padding:.35rem .7rem;font-size:.85rem}
+.r-kpi .pill.positive{color:var(--success)}
+.r-kpi .pill.negative{color:var(--danger)}
+
+/* Badges */
+.r-badge{display:inline-block;border-radius:.375rem;border:1px solid var(--bd);padding:.2rem .5rem;font-size:.75rem;color:var(--fg-sub);background:var(--muted)}
+.r-badge.brand{border-color:var(--brand-600);color:var(--brand-700);background:rgba(79,70,229,.08)}
+
+/* Callouts */
+.r-callout{border-left:4px solid var(--brand-600);background:var(--muted);padding:.75rem .9rem;border-radius:.5rem;border:1px solid var(--bd)}
+.r-callout.success{border-left-color:var(--success);background:rgba(22,163,74,.06)}
+.r-callout.warning{border-left-color:var(--warning);background:rgba(202,138,4,.08)}
+.r-callout.danger{border-left-color:var(--danger);background:rgba(220,38,38,.06)}
+.r-callout.info{border-left-color:var(--info);background:rgba(2,132,199,.06)}
+.r-callout .title{font-weight:600;margin-bottom:.25rem}
+
+/* Tables */
+.r-table{width:100%;border-collapse:collapse;margin:.75rem 0}
+.r-table th,.r-table td{border:1px solid var(--bd);padding:.6rem .7rem;text-align:left}
+.r-table thead th{background:rgba(79,70,229,.06);color:var(--brand-700)}
+.r-table tbody tr:nth-child(2n){background:#f8fafc}
+
+/* Grid helpers */
+.r-grid{display:grid;gap:1rem}
+@media (min-width:768px){.r-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.r-grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Buttons */
+.r-btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--bd);background:var(--card);padding:.4rem .75rem;border-radius:.5rem;color:var(--fg)}
+.r-btn.primary{border-color:var(--brand-600);background:var(--brand-600);color:#fff}
+.r-btn.ghost{background:transparent}
+
+/* Link look */
+.report-container a{color:var(--brand-700);text-decoration:none}
+.report-container a:hover{text-decoration:underline}
+
+/* Section spacing */
+.r-section{margin:1rem 0}
+
+/* Small note */
+.r-note{font-size:.8rem;color:var(--fg-sub)} 
+      :root{--fg:#1a202c;--sub:#4a5568;--bd:#e2e8f0;--card:#f9fafb}
+      html{font-size:clamp(14px,1.08vw,18px)}
+      body{margin:0;font-family:var(--report-font-stack,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Helvetica,Arial,'Noto Sans',sans-serif);color:var(--fg);background:#fff}
+      .container{max-width:52rem;margin:0 auto;padding:1.25rem 1.25rem 2rem}
+      h1{font-size:clamp(1.6rem,2.2vw,2.25rem);margin:0 0 .25rem 0}
+      .sub{color:var(--sub);font-size:.9rem;margin:0 0 1rem 0}
+      article{line-height:1.7}
+      h2{font-size:clamp(1.35rem,1.9vw,1.8rem);margin:1.25rem 0 .5rem}
+      h3{font-size:clamp(1.1rem,1.4vw,1.4rem);margin:1rem 0 .5rem}
+      p{margin:.5rem 0}
+      ul{margin:.5rem 0 .5rem 1.2rem;padding:0}
+      li{margin:.25rem 0}
+      code{background:#f7fafc;border:1px solid var(--bd);padding:.1rem .25rem;border-radius:.25rem}
+      hr{border:none;border-top:1px solid var(--bd);margin:1rem 0}
+      table{border-collapse:collapse;width:100%;margin:.5rem 0;border:1px solid var(--bd)}
+      th,td{border:1px solid var(--bd);padding:.5rem;text-align:left}
+      .card{background:var(--card);border:1px solid var(--bd);border-radius:.5rem;padding:1rem;margin:.75rem 0}
+      @media (min-width:1024px){.container{padding:1.5rem 2rem 2.5rem}}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="hdr">
+        <h1>投資者諮詢指引</h1>
+        <p class="sub">自動生成 · 多智能體協作</p>
+      </div>
+      <article>
+        <p>請比較 標普500 ETF(SPY) 與 納斯達克100 ETF(QQQ) 過去三年回報、回撤與夏普比率，並給出建議與依據。</p>
+      </article>
+    </div>
+  </body>
+</html>

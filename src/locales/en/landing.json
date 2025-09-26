@@ -1,0 +1,127 @@
+{
+  "innox": {
+    "badge": {
+      "newPlatform": "New Platform"
+    },
+    "hero": {
+      "title": "Modern Financial Data Terminal",
+      "highlight": "INNOX Dashboard",
+      "subtitle": "From idea to confidence with clean global financial data. Trusted by the world's leading public market investors.",
+      "badge": { "portfolioGrowth": "+23.5%" }
+    },
+    "cta": {
+      "getStarted": "Get Started Free",
+      "liveDashboard": "View Demo",
+      "viewPlans": "View Plans",
+      "title": "Generate Ideas, Build Confidence",
+      "subtitle": "Get started with INNOX's investment research terminal today.",
+      "button": "Get Started Free"
+    },
+    "stats": {
+      "users": "Active Users",
+      "trades": "Trading Volume",
+      "markets": "Markets",
+      "accuracy": "Data Accuracy"
+    },
+    "features": {
+      "tagline": "Features",
+      "title": "Comprehensive Trading Toolkit",
+      "subtitle": "INNOX offers a powerful suite of tools to help you analyze markets, execute trades, and optimize your portfolio.",
+      "tryIt": "Try It Yourself",
+      "example1": "Why has Snowflake's Net Revenue Retention Rate been decreasing?",
+      "example2": "Write me a detailed description of all MercadoLibre segments and products.",
+      "example3": "What are Mark Zuckerberg's and Satya Nadella's recent comments about AI?",
+      "accurate": {
+        "title": "Accurate Global Financial Data",
+        "description": "Global financial data for public equities, ETFs and funds. With institutional data quality, the INNOX Terminal is the complete modern fundamental data and analytics platform."
+      },
+      "ai": {
+        "title": "Leverage AI End to End",
+        "description": "INNOX is the intersection of AI and financial data. From building the most accurate data set to saving research time, combining a traditional UI with AI provides an all-in-one platform."
+      },
+      "beyond": {
+        "title": "Go Beyond the Numbers",
+        "description": "Aggregate first‑party IR content and company info to deeply understand fundamentals in one beautiful interface."
+      }
+    },
+    "platform": {
+      "tagline": "Platform Benefits",
+      "title": "Why Choose INNOX?",
+      "description": "INNOX combines advanced technology with a user‑friendly interface to provide a comprehensive trading experience.",
+      "feature1": {
+        "title": "High‑Speed Execution",
+        "description": "Execute trades at the fastest speeds, responding to market changes without delay."
+      },
+      "feature2": {
+        "title": "Secure and Reliable",
+        "description": "Bank‑level encryption protects your data and funds."
+      },
+      "feature3": {
+        "title": "AI‑Driven Analysis",
+        "description": "Leverage AI to analyze trends and get personalized recommendations."
+      },
+      "badgeRealtime": {
+        "title": "INNOX Platform",
+        "subtitle": "Real‑time data · Low latency"
+      }
+    },
+    "dashboard": {
+      "description": "A real‑time dashboard to visualize your assets and metrics"
+    },
+    "analysis": {
+      "description": "Research analysis powered by multi‑agent and toolchains"
+    },
+    "charting": {
+      "description": "Professional charting and technical analysis suite"
+    },
+    "screener": {
+      "description": "Multi‑dimensional stock screener with rich filters"
+    },
+    "copilot": {
+      "description": "AI assistant to augment research and decisions"
+    },
+    "trading": {
+      "description": "Full‑stack trading and risk management tools"
+    },
+    "testimonials": {
+      "tagline": "User Reviews",
+      "title": "Built by Investors, for Investors",
+      "subtitle": "Hear how users leverage INNOX to enhance performance.",
+      "quote1": "Strongly endorse INNOX.",
+      "name1": "Zhang Ming",
+      "position1": "Head of Research, Wealth Management",
+      "quote2": "INNOX will define how the next generation makes better decisions.",
+      "name2": "Li Hua",
+      "position2": "CEO, Asset Management",
+      "quote3": "The most intuitive fundamentals tracking platform I've seen.",
+      "name3": "Wang Fang",
+      "position3": "Long‑term Investor",
+      "leverage": "Leverage INNOX in Your Research Process",
+      "serving": {
+        "title": "Serving Every Investor",
+        "description": "From sophisticated pros to serious individuals, INNOX delivers a powerful research platform."
+      },
+      "quality": {
+        "title": "Highest Quality Data",
+        "description": "We take data quality extremely seriously across all endpoints."
+      },
+      "trusted": {
+        "title": "Trusted Globally",
+        "description": "Serving 350,000+ investors worldwide."
+      },
+      "backed": {
+        "title": "Backed by the Best",
+        "description": "Backed by leading VC and AM firms to build a world‑class product experience."
+      },
+      "security": {
+        "title": "Robust Security",
+        "description": "SOC2 Type II accredited; security is taken seriously."
+      }
+    },
+    "footer": {
+      "termsOfService": "Terms of Service",
+      "privacyPolicy": "Privacy Policy",
+      "copyright": "© 2025 INNOX. All rights reserved"
+    }
+  }
+} 

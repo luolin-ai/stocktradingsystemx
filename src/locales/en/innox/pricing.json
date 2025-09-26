@@ -1,0 +1,57 @@
+{
+  "pageTitle": "Membership Features Comparison",
+  "pageDescription": "We offer various membership plans to meet the needs of different traders. Please contact the administrator to activate the appropriate membership privileges.",
+  "adminNotice": "All membership accounts must be set up by the backend administrator. Self-registration or upgrades are not available. To activate membership, please contact the system administrator.",
+  "basic": {
+    "title": "Basic Account",
+    "description": "Suitable for entry-level users with basic functionality"
+  },
+  "professional": {
+    "title": "Professional Account",
+    "description": "Professional choice for individual investors"
+  },
+  "enterprise": {
+    "title": "Enterprise Account",
+    "description": "Best choice for professional trading teams"
+  },
+  "features": {
+    "basicDataAnalysis": "Basic Data Analysis",
+    "basicChartFunctions": "Basic Chart Features",
+    "marketDataBrowsing": "Market Data Browsing",
+    "singleDeviceLogin": "Single Device Login",
+    "basicTechnicalSupport": "Basic Technical Support",
+    "advancedDataAnalysis": "Advanced Data Analysis",
+    "realTimeMarketData": "Real-time Market Data",
+    "multiDeviceSync": "Multi-device Synchronization",
+    "aiTradingAssistant": "AI Trading Assistant",
+    "professionalTradingStrategies": "Professional Trading Strategies",
+    "prioritySupport": "Priority Technical Support",
+    "unlimitedDeviceSync": "Unlimited Device Synchronization",
+    "vipSupport": "VIP Technical Support"
+  },
+  "contactUs": "Contact Us",
+  "recommendedPlan": "Recommended",
+  "customSolution": {
+    "title": "Need a Customized Solution?",
+    "description": "We offer customized enterprise solutions to meet the specific needs of your team"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "howToActivate": {
+      "question": "How do I activate a membership account?",
+      "answer": "Please contact the system administrator directly, provide your requirements and relevant information, and the administrator will activate the appropriate permissions for you."
+    },
+    "canCancel": {
+      "question": "Can memberships be cancelled at any time?",
+      "answer": "Yes, you can contact the administrator to cancel your membership at any time."
+    },
+    "howToUpgrade": {
+      "question": "How do I upgrade my membership level?",
+      "answer": "Please contact the system administrator to request a membership level upgrade. The administrator will review and process the upgrade for you."
+    },
+    "enterpriseUsers": {
+      "question": "How many users can an Enterprise account add?",
+      "answer": "Enterprise accounts can customize the number of users based on requirements. Please contact us for detailed information."
+    }
+  }
+} 

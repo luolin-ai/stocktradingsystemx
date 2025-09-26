@@ -1,0 +1,201 @@
+{
+  "recent": {
+    "title": "Trading Overview",
+    "stats": {
+      "totalTrades": "Total Trades",
+      "winRate": "Win Rate",
+      "pnl": "Net PnL (USD)",
+      "fees": "Fees (USD)",
+      "largestWin": "Largest Win",
+      "averageWin": "Average Win",
+      "wins": "Winning Trades",
+      "largestLoss": "Largest Loss",
+      "averageLoss": "Average Loss",
+      "losses": "Losing Trades",
+      "avgPerTrade": "Avg per Trade",
+      "originTrades": "Trades (raw)",
+      "roundTrips": "Round trips (closed)"
+    }
+  },
+  "tabs": {
+    "recent": "Recent",
+    "ymd": "Year-Month-Day",
+    "calendar": "Calendar",
+    "heatmaps": "Heatmaps",
+    "equity": "Equity",
+    "detail": "Detail"
+  },
+  "account": {
+    "title": "Account Info",
+    "name": "Account Name",
+    "number": "Account Number",
+    "type": "Account Type",
+    "baseCurrency": "Base Currency",
+    "statementTitle": "Statement Title",
+    "period": "Period",
+    "preparedDate": "Prepared Date"
+  },
+  "page": {
+    "title": "Trading Overview (Import PDF Statements)",
+    "btnUploadPdf": "Upload PDF",
+    "timeframe": { "1h": "1 hour", "d": "Daily", "w": "Weekly" }
+  },
+  "charts": {
+    "stats": "Statistics",
+    "tradeDistDow": "Trade Distribution by Day of Week",
+    "perfDow": "Performance by Day of Week",
+    "tradeDistHour": "Trade Distribution by Hour",
+    "perfHour": "Performance by Hour",
+    "tradeDistMonth": "Trade Distribution by Month",
+    "perfMonth": "Performance by Month",
+    "tradeDistDuration": "Trade Distribution by Holding Duration",
+    "perfDuration": "Performance by Holding Duration",
+    "fundsFlow": "Funds Flow (by date)",
+    "assetsBreakdown": "Assets Breakdown (HKD)",
+    "calendarOverview": "Year Overview",
+    "calendarMonthDetail": "Month Detail",
+    "equityCurve": "Equity Curve",
+    "drawdown": "Drawdown",
+    "winRateByMonth": "Win Rate by Month (%)"
+  },
+  "portfolio": {
+    "title": "Portfolio Summary",
+    "items": { "stocksOptions": "Stocks & Options", "cashBalance": "Cash Balance", "netAssetValue": "Net Asset Value" },
+    "open": "Open",
+    "close": "Close",
+    "series": "Open→Close (HKD)"
+  },
+  "currency": { "endTitle": "Currency Breakdown (End)", "title": "Currency Breakdown" },
+  "ymd": {
+    "tradeDistYear": "Trade Distribution by Year",
+    "perfYear": "Performance by Year",
+    "tradeDistMonth": "Trade Distribution by Month",
+    "perfMonth": "Performance by Month",
+    "tradeDistDay": "Trade Distribution by Day",
+    "perfDay": "Performance by Day",
+    "yearLabel": "Year"
+  },
+  "statsCompare": {
+    "winDays": "Winning Days",
+    "lossDays": "Losing Days",
+    "totalPnl": "Total PnL",
+    "avgDailyPnl": "Average Daily PnL",
+    "avgDailyTrades": "Average Daily Trades",
+    "totalTrades": "Total Trades",
+    "winDayCount": "Count of Winning Days",
+    "lossDayCount": "Count of Losing Days",
+    "maxDayWin": "Max Single-Day Win",
+    "maxDayLoss": "Max Single-Day Loss"
+  },
+  "calendar": {
+    "year": "Year",
+    "weekdays": { "Su": "Su", "Mo": "Mo", "Tu": "Tu", "We": "We", "Th": "Th", "Fr": "Fr", "Sa": "Sa" },
+    "weekdaysFull": { "Su": "Sun", "Mo": "Mon", "Tu": "Tue", "We": "Wed", "Th": "Thu", "Fr": "Fri", "Sa": "Sat" },
+    "months": { "Jan": "Jan", "Feb": "Feb", "Mar": "Mar", "Apr": "Apr", "May": "May", "Jun": "Jun", "Jul": "Jul", "Aug": "Aug", "Sep": "Sep", "Oct": "Oct", "Nov": "Nov", "Dec": "Dec" },
+    "tooltip": { "trades": "trades", "pnl": "pnl" }
+  },
+  "import": {
+    "explorer": { "title": "Import Explorer" },
+    "search": {
+      "placeholder": "Filename keyword",
+      "sort": "Sort",
+      "sort.createdAt": "Created At",
+      "sort.size": "File Size"
+    },
+    "filters": { "title": "Advanced Filters:", "apply": "Apply Filters" },
+    "actions": {
+      "exportCsv": "Export CSV",
+      "batchDelete": "Batch Delete",
+      "selectToDelete": "Please select records to delete",
+      "confirmDelete": "Delete {{count}} records?",
+      "deleted": "Deleted {{count}}",
+      "deleteFailed": "Delete failed"
+    },
+    "job": "Job",
+    "table": {
+      "time": "Time",
+      "file": "File",
+      "size": "Size",
+      "trades": "Trades",
+      "winRate": "Win Rate",
+      "pnlUSD": "PnL (USD)",
+      "pageInfo": "Page {{page}} / {{totalPages}}, total {{total}}"
+    },
+    "drawer": {
+      "title": "Import Detail",
+      "overview": "Overview",
+      "rawJson": "Raw JSON",
+      "noStats": "No statistics (payload/analysis missing)"
+    },
+    "sidebar": { "today": "Today/Recent Imports" }
+  },
+  "equity": { "symbol": "Symbol" },
+  "heatmaps": { "title": "SYMBOL HEATMAPS & LEADERBOARD", "monthly": "SYMBOL MONTHLY HEATMAP", "yearly": "SYMBOL YEARLY HEATMAP", "symbolHeader": "Symbol", "top": "TOP SYMBOLS", "code": "Symbol", "market": "Market" },
+  "aiReview": {
+    "title": "AI Review",
+    "select": "Select import:",
+    "raw": "Raw",
+    "loading": "AI generating/loading...",
+    "generating": "AI is generating, please wait...",
+    "empty": "No review yet",
+    "sections": { "conclusion": "Overall Conclusion", "observations": "Key Observations", "actions": "Actionable Suggestions" },
+    "tags": { "summary": "Summary", "insights": "Insights", "actions": "Actions" },
+    "prompt": {
+      "briefTitle": "Brief",
+      "header": "You are a professional trading coach. Based on the following summary, write a concise AI review:",
+      "requirements": "- Start with a one-sentence neutral conclusion.\n- Provide 3-6 key observations (PnL structure, win rate vs payoff, fees impact, holding duration, concentration, etc.).\n- Provide 2-4 actionable suggestions.\n- Warn if sample is small or biased.\n- Use English, bullet points preferred."
+    },
+    "regen": "Regenerate",
+    "clear": "Clear",
+    "cleared": "Cleared",
+    "run": "Generate AI Review"
+  },
+  "dashboard": {
+    "totalTradeAmount": "Total Trade Amount",
+    "totalTrades": "Total Trades",
+    "totalFees": "Total Fees",
+    "avgHoldingDays": "Avg Holding Days",
+    "cumPnL": "Cumulative P&L",
+    "dailyTrades": "Daily Trades",
+    "cumDrawdown": "Cumulative Drawdown",
+    "avgTradePnl": "Average Trade P&L",
+    "buySellSplit": "Daily Buy/Sell Split P&L",
+    "avgWinLoss": "Average Win vs Loss",
+    "profitFactor": "Profit Factor",
+    "pfDesc": "Gross Profit / Gross Loss",
+    "maxStreakWin": "Max Winning Streak",
+    "maxStreakLoss": "Max Losing Streak",
+    "byWeek": "By Week",
+    "byPrice": "By Price",
+    "bySymbol": "By Symbol",
+    "openPositions": "Open Positions",
+    "noOpenPositions": "No open positions",
+    "closedTrades": "Closed Trade Details",
+    "rawTrades": "Raw Executions (All)",
+    "time": "Time",
+    "symbol": "Symbol",
+    "qty": "Qty",
+    "price": "Price",
+    "cashFlow": "Cash Flow",
+    "side": "Side",
+    "winRate": "Win Rate"
+  },
+  "common": {
+    "loading": "Loading...",
+    "noData": "No data",
+    "error": "Error",
+    "queued": "Queued",
+    "ok": "OK",
+    "from": "From",
+    "to": "To",
+    "perPage": "Per Page",
+    "desc": "Desc",
+    "asc": "Asc",
+    "all": "All",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "loadFailed": "Load failed",
+    "unauthorized": "Unauthorized"
+  },
+  "units": { "days": "{{count}} days" }
+}

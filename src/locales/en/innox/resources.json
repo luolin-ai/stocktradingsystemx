@@ -1,0 +1,57 @@
+{
+  "title": "Resource Center",
+  "subtitle": "Access and download various resources, documents and tools for INNOX AI",
+  "search": "Search resources...",
+  "resourceTypes": {
+    "document": "Document",
+    "template": "Template",
+    "api": "API",
+    "video": "Video"
+  },
+  "resourceInfo": {
+    "downloads": "Downloads",
+    "size": "Size",
+    "author": "Author",
+    "date": "Date",
+    "rating": "Rating"
+  },
+  "actions": {
+    "download": "Download",
+    "bookmark": "Bookmark",
+    "share": "Share"
+  },
+  "statistics": {
+    "title": "Resource Statistics",
+    "totalResources": "Total Resources",
+    "totalDownloads": "Total Downloads",
+    "averageRating": "Average Rating"
+  },
+  "sampleData": {
+    "titles": {
+      "userGuide": "INNOX AI User Guide",
+      "dataTemplate": "Data Analysis Template",
+      "apiDocs": "API Integration Documentation",
+      "videoTutorials": "Video Tutorial Collection"
+    },
+    "descriptions": {
+      "userGuide": "Complete system user manual and best practices",
+      "dataTemplate": "Reusable data analysis templates and examples",
+      "apiDocs": "Detailed API interface documentation and sample code",
+      "videoTutorials": "System feature demonstrations and operation tutorials"
+    },
+    "tags": {
+      "guide": "Guide",
+      "document": "Document",
+      "introduction": "Introduction",
+      "template": "Template",
+      "analysis": "Analysis",
+      "data": "Data",
+      "api": "API",
+      "development": "Development",
+      "integration": "Integration",
+      "video": "Video",
+      "tutorial": "Tutorial",
+      "demonstration": "Demonstration"
+    }
+  }
+} 

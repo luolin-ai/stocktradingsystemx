@@ -1,0 +1,41 @@
+{
+  "input": { "placeholder": "输入你的金融问题（按 Ctrl+Enter 开始分析）" },
+  "actions": { "run": "多智能体分析", "refresh": "刷新历史" },
+  "recommended": { "label": "推荐问题：" },
+  "hint": { "supervisorMode": "默认采用“多智能体协作”模式：Supervisor 决策 → 检索/结构化查询 → 收益/风险分析 → 撰写与审核。支持网络搜索与工具调用。" },
+  "flow": { "title": "多智能体协作流" },
+  "console": { "title": "多智能体控制台" },
+  "tokens": { "total": "TOKENS", "promptAbbr": "P", "completionAbbr": "C" },
+  "examples": { "default": "默认示例", "hsi": "0700.HK", "spyVsQqq": "SPY vs QQQ", "byd": "1211.HK", "mi": "1810.HK" },
+  "suggestions": [
+    { "label": "默认示例", "value": "請分析 騰訊控股(0700.HK) 未來一年投資價值，包含估值、風險、主要驅動與來源。" },
+    { "label": "0700.HK", "value": "請分析 騰訊控股(0700.HK) 未來一年投資價值，包含估值、風險、主要驅動與來源。" },
+    { "label": "SPY vs QQQ", "value": "請比較 標普500 ETF(SPY) 與 納斯達克100 ETF(QQQ) 過去三年收益、回撤與夏普比率，並給出建議與依據。" },
+    { "label": "1211.HK", "value": "請評估 比亞迪(1211.HK) 當前估值合理性，列出關鍵假設、敏感性與風險來源。" },
+    { "label": "1810.HK", "value": "請輸出 小米集團(1810.HK) 最新一季財報要點、分部表現與風險提示，附來源連結。" }
+  ],
+  "config": {
+    "title": "分析配置",
+    "range": "范围",
+    "interval": "频率",
+    "supervisor": "使用监督者",
+    "maxTurns": "最大轮次",
+    "maxSteps": "最大步数"
+  },
+  "currentJob": {
+    "title": "当前任务",
+    "step": "步骤",
+    "viewLatest": "查看最新报告",
+    "idle": "尚未启动任务"
+  },
+  "history": {
+    "title": "历史报告",
+    "preview": "预览",
+    "newTab": "新标签",
+    "none": "暂无历史报告",
+    "page": "第 {{page}} 页",
+    "prev": "上一页",
+    "next": "下一页",
+    "table": { "time": "时间", "title": "标题", "actions": "操作" }
+  }
+} 

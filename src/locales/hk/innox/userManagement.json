@@ -1,0 +1,53 @@
+{
+  "title": "用戶管理",
+  "subtitle": "管理系統用戶、權限和賬戶狀態",
+  "statistics": {
+    "totalUsers": "總用戶數",
+    "activeUsers": "活躍用戶",
+    "admins": "管理員",
+    "moderators": "版主"
+  },
+  "search": {
+    "placeholder": "搜索用戶...",
+    "selectRole": "選擇角色",
+    "addUser": "添加用戶"
+  },
+  "userList": {
+    "title": "用戶列表",
+    "columns": {
+      "user": "用戶",
+      "role": "角色",
+      "status": "狀態",
+      "lastLogin": "最後登錄",
+      "actions": "操作"
+    }
+  },
+  "roles": {
+    "all": "所有角色",
+    "admin": "管理員",
+    "moderator": "版主",
+    "user": "用戶"
+  },
+  "status": {
+    "active": "活躍",
+    "inactive": "非活躍"
+  },
+  "actions": {
+    "view": "查看",
+    "edit": "編輯",
+    "delete": "刪除",
+    "viewDetails": "查看詳情",
+    "editUser": "編輯用戶",
+    "deleteUser": "刪除用戶"
+  },
+  "modal": {
+    "addUser": {
+      "title": "添加新用戶",
+      "username": "用戶名",
+      "email": "郵箱",
+      "role": "角色",
+      "cancel": "取消",
+      "add": "添加用戶"
+    }
+  }
+} 

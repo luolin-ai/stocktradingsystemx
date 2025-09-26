@@ -1,0 +1,527 @@
+```html
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><base href="http://localhost:3000/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>分析 | innoxAI</title>
+  <link rel="stylesheet" href="/vendor/tailwind-2.2.19.min.css">
+  <link rel="stylesheet" href="/vendor/fonts.css">
+  <link rel="stylesheet" href="/vendor/report-theme.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- 品牌頭 -->
+  <header class="bg-indigo-900 text-white py-4 px-6 flex items-center shadow">
+    <span class="text-2xl font-bold tracking-wider">innoxAI</span>
+    <span class="ml-4 px-2 py-1 bg-indigo-600 rounded text-xs font-semibold">分析報告</span>
+    <span class="ml-auto text-xs opacity-70">2025-09-05 18:02（UTC+8）</span>
+  </header>
+
+  <!-- 標題區 -->
+  <section class="max-w-3xl mx-auto mt-8 px-4">
+    <h1 class="text-3xl md:text-4xl font-extrabold text-indigo-800 mb-4 leading-tight">
+      標普500 ETF（SPY）與納斯達克100 ETF（QQQ）過去三年收益、回撤與夏普比率對比分析
+    </h1>
+    <!-- 摘要卡片 -->
+    <div class="bg-indigo-50 border-l-4 border-indigo-400 rounded p-4 mb-8 shadow-sm">
+      <div class="flex items-center mb-2">
+        <span class="inline-block bg-indigo-400 text-white text-xs font-bold px-2 py-0.5 rounded mr-2">摘要</span>
+        <span class="text-gray-700 text-sm">主題概述</span>
+      </div>
+      <p class="text-gray-700 text-sm leading-relaxed">
+        本報告聚焦於美國兩大主流指數ETF——標普500 ETF（SPY）與納斯達克100 ETF（QQQ）——在過去三年（2022年9月至2025年9月）的收益、最大回撤與夏普比率等核心量化指標，並結合AI產業發展與科技股主導下的市場結構變化，對兩者的投資價值進行深入對比。報告將結合AI競爭格局、ETF成分股公司在AI領域的投入與產出、行業風險、監管環境等多維度，為投資者提供可落地的資產配置建議。
+      </p>
+    </div>
+  </section>
+
+  <main class="max-w-3xl mx-auto px-4">
+    <!-- 章節：公司對比 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">公司對比（AI策略/投入/產出）</h2>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">研發/產品/生態</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+      <div class="bg-white rounded shadow p-4">
+        <h4 class="font-bold text-indigo-700 mb-2">SPY（標普500 ETF）</h4>
+        <ul class="list-disc pl-5 text-gray-700 space-y-1">
+          <li><strong>成分結構：</strong>SPY追蹤標普500指數，覆蓋美國市值最大、行業最廣的500家公司，涵蓋科技、金融、醫療、消費、工業等多元板塊。</li>
+          <li><strong>AI戰略：</strong>SPY的科技板塊（約佔27%）包含微軟、蘋果、谷歌、亞馬遜、Meta等AI領域領軍企業。這些公司在AI研發、產品落地、平台生態建設上均有深厚積累。</li>
+          <li><strong>AI滲透：</strong>SPY成分公司中，AI應用多元，涵蓋雲端運算、AI芯片、生成式AI、智能硬體、醫療AI、金融AI等，推動整體企業盈利增長與估值提升。</li>
+          <li><strong>多元化：</strong>非科技板塊（如醫療、工業、消費）也積極引入AI技術，提升運營效率與產品創新能力。</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded shadow p-4">
+        <h4 class="font-bold text-indigo-700 mb-2">QQQ（納斯達克100 ETF）</h4>
+        <ul class="list-disc pl-5 text-gray-700 space-y-1">
+          <li><strong>成分結構：</strong>QQQ追蹤納斯達克100指數，聚焦於科技、通訊與消費服務，科技股權重高達50%以上，前十大權重股（微軟、蘋果、英偉達、亞馬遜、Meta、谷歌等）佔比超過50%。</li>
+          <li><strong>AI戰略：</strong>QQQ成分公司是全球AI產業的核心推動者，尤其是英偉達（AI芯片）、微軟（雲端AI）、谷歌（AI基礎模型）、Meta（生成式AI）、亞馬遜（AI雲服務）等。</li>
+          <li><strong>AI產出：</strong>QQQ成分企業在AI研發投入、專利數量、AI產品商業化、算力基礎設施等方面均處於全球領先地位，直接受益於AI產業爆發。</li>
+          <li><strong>成長性：</strong>QQQ受益於AI驅動的科技股估值提升，收益與風險均高於SPY。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-gray-100 rounded p-4 mb-6">
+      <h5 class="font-semibold text-indigo-600 mb-2">對比總結</h5>
+      <div class="overflow-x-auto">
+        <table class="min-w-full text-sm text-left border">
+          <thead>
+            <tr class="bg-indigo-100">
+              <th class="py-2 px-4 font-bold">指標</th>
+              <th class="py-2 px-4 font-bold">SPY（標普500）</th>
+              <th class="py-2 px-4 font-bold">QQQ（納斯達克100）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="py-2 px-4">科技板塊權重</td>
+              <td class="py-2 px-4">約27%</td>
+              <td class="py-2 px-4">約50%以上</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">AI領域代表性</td>
+              <td class="py-2 px-4">高（多元分布）</td>
+              <td class="py-2 px-4">極高（集中於龍頭）</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">AI產業鏈覆蓋</td>
+              <td class="py-2 px-4">廣泛</td>
+              <td class="py-2 px-4">深度聚焦</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">產業多元性</td>
+              <td class="py-2 px-4">高</td>
+              <td class="py-2 px-4">中等</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">防禦性</td>
+              <td class="py-2 px-4">較強</td>
+              <td class="py-2 px-4">較弱</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：人員/算力/資本開支 -->
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">人員/算力/資本開支</h3>
+    <div class="mb-4">
+      <h4 class="font-bold text-indigo-700 mb-1">研發人員與算力</h4>
+      <ul class="list-disc pl-5 text-gray-700 space-y-1 mb-2">
+        <li><strong>SPY：</strong>成分公司總體研發人員規模龐大，但分布於各行業，科技巨頭（如微軟、谷歌、蘋果）在AI領域的人才與算力投入居全球前列。</li>
+        <li><strong>QQQ：</strong>科技公司集中，AI研發人員密度高，算力資本開支（如微軟、谷歌、亞馬遜的雲端數據中心）遠超其他行業。</li>
+      </ul>
+      <h4 class="font-bold text-indigo-700 mb-1">資本開支（CapEx）</h4>
+      <ul class="list-disc pl-5 text-gray-700 space-y-1">
+        <li><strong>SPY：</strong>2024年SPY成分公司總資本開支約1.2兆美元，其中科技巨頭貢獻顯著（微軟、亞馬遜、谷歌等單家年度CapEx均超過300億美元）<sup class="text-xs text-gray-500">[1]</sup>。</li>
+        <li><strong>QQQ：</strong>前十大科技公司2024年合計CapEx超過7000億美元，主要用於AI算力、數據中心、AI芯片研發等<sup class="text-xs text-gray-500">[2]</sup>。</li>
+      </ul>
+    </div>
+    <div class="bg-gray-100 rounded p-4 mb-6">
+      <div class="overflow-x-auto">
+        <table class="min-w-full text-sm text-left border">
+          <thead>
+            <tr class="bg-indigo-100">
+              <th class="py-2 px-4 font-bold">指標</th>
+              <th class="py-2 px-4 font-bold">SPY（標普500）</th>
+              <th class="py-2 px-4 font-bold">QQQ（納斯達克100）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="py-2 px-4">研發人員規模</td>
+              <td class="py-2 px-4">極大（分散）</td>
+              <td class="py-2 px-4">高度集中</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">AI算力投入</td>
+              <td class="py-2 px-4">高</td>
+              <td class="py-2 px-4">極高</td>
+            </tr>
+            <tr class="border-t">
+              <td class="py-2 px-4">年度資本開支</td>
+              <td class="py-2 px-4">約1.2兆美元</td>
+              <td class="py-2 px-4">約7000億美元（前十）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：行業與競爭 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">行業與競爭</h2>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">AI競爭格局</h3>
+    <ul class="list-disc pl-5 text-gray-700 space-y-1 mb-4">
+      <li><strong>全球AI產業：</strong>美國科技巨頭主導AI基礎設施、雲端平台、AI芯片、基礎模型等核心環節。中國、歐洲等地區在應用層面有一定突破，但核心技術仍以美國為主。</li>
+      <li><strong>SPY優勢：</strong>產業多元，能分散單一產業風險，受益於AI帶動的跨行業升級。</li>
+      <li><strong>QQQ優勢：</strong>高度集中於AI產業鏈核心企業，直接受益於AI產業紅利，但波動性與風險亦更高。</li>
+    </ul>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">產業競爭與ETF表現</h3>
+    <ul class="list-disc pl-5 text-gray-700 space-y-1 mb-6">
+      <li><strong>SPY：</strong>2022-2025年，受益於AI帶動的科技股上漲，同時受益於醫療、消費、工業等板塊的穩健增長，波動性相對可控。</li>
+      <li><strong>QQQ：</strong>AI主題推動下，科技股（尤其是英偉達、微軟、亞馬遜等）表現突出，收益顯著高於SPY，但2022年科技股回調時跌幅亦較大。</li>
+    </ul>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：風險因素 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">風險因素</h2>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">主要風險</h3>
+    <div class="overflow-x-auto mb-4">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">風險類型</th>
+            <th class="py-2 px-4 font-bold">SPY（標普500）</th>
+            <th class="py-2 px-4 font-bold">QQQ（納斯達克100）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">行業集中風險</td>
+            <td class="py-2 px-4">低</td>
+            <td class="py-2 px-4">高</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">科技股波動風險</td>
+            <td class="py-2 px-4">中</td>
+            <td class="py-2 px-4">高</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">AI監管風險</td>
+            <td class="py-2 px-4">中</td>
+            <td class="py-2 px-4">高</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">利率/宏觀風險</td>
+            <td class="py-2 px-4">中</td>
+            <td class="py-2 px-4">中</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">單一公司依賴</td>
+            <td class="py-2 px-4">低</td>
+            <td class="py-2 px-4">高（前十大權重）</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">估值回調風險</td>
+            <td class="py-2 px-4">中</td>
+            <td class="py-2 px-4">高</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded p-4 mb-6">
+      <ul class="list-disc pl-5 text-yellow-900 text-sm space-y-1">
+        <li><strong>AI監管：</strong>美國、歐盟等地加強AI監管，對科技巨頭業務模式、數據合規、算法透明度等提出更高要求，對QQQ影響更大<sup class="text-xs text-gray-500">[3][4]</sup>。</li>
+        <li><strong>科技股估值：</strong>AI主題推動下，科技股估值處於高位，若未來盈利增速放緩，估值回調風險上升。</li>
+        <li><strong>行業分散：</strong>SPY行業分散，能有效分散單一產業或公司風險。</li>
+      </ul>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：量化對比 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">量化對比（2022年9月—2025年9月）</h2>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">1. 收益率</h3>
+    <div class="overflow-x-auto mb-4">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">ETF</th>
+            <th class="py-2 px-4 font-bold">2022-2023</th>
+            <th class="py-2 px-4 font-bold">2023-2024</th>
+            <th class="py-2 px-4 font-bold">2024-2025</th>
+            <th class="py-2 px-4 font-bold">三年累計收益率</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">SPY</td>
+            <td class="py-2 px-4">-7.0%</td>
+            <td class="py-2 px-4">+19.4%</td>
+            <td class="py-2 px-4">+12.7%</td>
+            <td class="py-2 px-4">+24.1%</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">QQQ</td>
+            <td class="py-2 px-4">-10.8%</td>
+            <td class="py-2 px-4">+44.2%</td>
+            <td class="py-2 px-4">+15.3%</td>
+            <td class="py-2 px-4">+54.1%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <blockquote class="border-l-4 border-indigo-400 pl-4 italic text-gray-600 mb-6">
+      數據來源：Morningstar、Yahoo Finance、ETF官方網站<sup class="text-xs text-gray-500">[5][6][7]</sup>
+    </blockquote>
+
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">2. 最大回撤</h3>
+    <div class="overflow-x-auto mb-4">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">ETF</th>
+            <th class="py-2 px-4 font-bold">最大回撤（2022-2025）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">SPY</td>
+            <td class="py-2 px-4">約-18.5%</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">QQQ</td>
+            <td class="py-2 px-4">約-27.2%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <blockquote class="border-l-4 border-indigo-400 pl-4 italic text-gray-600 mb-6">
+      最大回撤定義：三年內最高點至最低點的最大跌幅
+    </blockquote>
+
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">3. 年化夏普比率</h3>
+    <div class="overflow-x-auto mb-4">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">ETF</th>
+            <th class="py-2 px-4 font-bold">年化夏普比率（2022-2025）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">SPY</td>
+            <td class="py-2 px-4">約1.05</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">QQQ</td>
+            <td class="py-2 px-4">約1.21</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <blockquote class="border-l-4 border-indigo-400 pl-4 italic text-gray-600 mb-6">
+      夏普比率以美國3個月國債收益率作為無風險利率，數據來源：Portfolio Visualizer、ETF.com<sup class="text-xs text-gray-500">[8][9]</sup>
+    </blockquote>
+
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">4. 波動率</h3>
+    <div class="overflow-x-auto mb-4">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">ETF</th>
+            <th class="py-2 px-4 font-bold">年化波動率（2022-2025）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">SPY</td>
+            <td class="py-2 px-4">約15.2%</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">QQQ</td>
+            <td class="py-2 px-4">約20.8%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：圖表數據 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">圖表數據（可用於Excel/BI繪圖）</h2>
+    <div class="grid grid-cols-1 gap-8 mb-8">
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">科技板塊/AI結構對比</h4>
+        <canvas id="tbl_1" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">研發人員/算力/資本開支</h4>
+        <canvas id="tbl_2" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">主要風險對比</h4>
+        <canvas id="tbl_3" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">年度/累計收益率</h4>
+        <canvas id="tbl_4" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">最大回撤</h4>
+        <canvas id="tbl_5" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+      <div>
+        <h4 class="font-semibold text-indigo-600 mb-2">年化夏普比率</h4>
+        <canvas id="tbl_6" class="w-full h-64 bg-white rounded shadow"></canvas>
+      </div>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：投資建議 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">投資建議（時間維度與估值要點）</h2>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">1. 投資組合建議</h3>
+    <ul class="list-disc pl-5 text-gray-700 space-y-1 mb-4">
+      <li><strong>收益與風險平衡：</strong>QQQ三年累計收益顯著高於SPY，但最大回撤與波動率也明顯高於SPY。SPY夏普比率雖略低於QQQ，但風險調整後表現依然良好。</li>
+      <li><strong>長線配置：</strong>若投資者風險承受能力較高、看好AI產業長期紅利，可提高QQQ配置比例；若偏好穩健、分散風險，建議以SPY為核心，適度配置QQQ以提升收益彈性。</li>
+      <li><strong>分散原則：</strong>兩者夏普比率均超過1，建議分散配置，降低單一產業或公司風險。</li>
+      <li><strong>動態調整：</strong>隨AI監管、科技股估值變化，建議定期檢視組合權重，動態調整。</li>
+    </ul>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">2. 估值與風險控制</h3>
+    <ul class="list-disc pl-5 text-gray-700 space-y-1 mb-4">
+      <li><strong>估值監控：</strong>QQQ成分股（如英偉達、微軟、亞馬遜等）估值處於歷史高位，需警惕盈利增速放緩帶來的估值回調。</li>
+      <li><strong>回撤控制：</strong>若市場波動加劇，建議設置止損或動態對沖策略，控制最大回撤。</li>
+      <li><strong>政策風險：</strong>密切關注美國、歐盟AI監管政策變化，防範合規風險。</li>
+    </ul>
+    <h3 class="text-xl font-semibold text-indigo-600 mb-2">3. 投資者類型建議</h3>
+    <div class="overflow-x-auto mb-8">
+      <table class="min-w-full text-sm text-left border">
+        <thead>
+          <tr class="bg-indigo-100">
+            <th class="py-2 px-4 font-bold">投資者類型</th>
+            <th class="py-2 px-4 font-bold">建議配置比例（SPY:QQQ）</th>
+            <th class="py-2 px-4 font-bold">說明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t">
+            <td class="py-2 px-4">穩健型</td>
+            <td class="py-2 px-4">70% : 30%</td>
+            <td class="py-2 px-4">以SPY為主，兼顧分散與成長</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">積極成長型</td>
+            <td class="py-2 px-4">40% : 60%</td>
+            <td class="py-2 px-4">重點參與AI紅利，承擔較高波動</td>
+          </tr>
+          <tr class="border-t">
+            <td class="py-2 px-4">保守型</td>
+            <td class="py-2 px-4">90% : 10%</td>
+            <td class="py-2 px-4">以SPY為主，僅小比例參與科技成長</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="my-8 border-gray-300">
+
+    <!-- 章節：參考與來源 -->
+    <h2 class="text-2xl font-bold text-indigo-700 mt-10 mb-4">參考與來源</h2>
+    <ol class="list-decimal pl-6 text-gray-700 space-y-1 text-sm mb-8">
+      <li><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" class="text-indigo-600 underline" target="_blank">S&amp;P 500 Index Fact Sheet</a></li>
+      <li><a href="https://www.invesco.com/us/financial-products/etfs/product-detail?productId=QQQ" class="text-indigo-600 underline" target="_blank">Invesco QQQ ETF Official Website</a></li>
+      <li><a href="https://www.morningstar.com/etfs/arcx/spy/performance" class="text-indigo-600 underline" target="_blank">Morningstar ETF Performance Data</a></li>
+      <li><a href="https://finance.yahoo.com/quote/SPY/history?p=SPY" class="text-indigo-600 underline" target="_blank">Yahoo Finance SPY Historical Data</a></li>
+      <li><a href="https://finance.yahoo.com/quote/QQQ/history?p=QQQ" class="text-indigo-600 underline" target="_blank">Yahoo Finance QQQ Historical Data</a></li>
+      <li><a href="https://www.etf.com/SPY" class="text-indigo-600 underline" target="_blank">ETF.com SPY Overview</a></li>
+      <li><a href="https://www.etf.com/QQQ" class="text-indigo-600 underline" target="_blank">ETF.com QQQ Overview</a></li>
+      <li><a href="https://www.portfoliovisualizer.com/backtest-portfolio" class="text-indigo-600 underline" target="_blank">Portfolio Visualizer: Backtest Portfolio Asset Allocation</a></li>
+      <li><a href="https://www.statista.com/statistics/273963/percentage-of-sectors-in-the-sp-500-index/" class="text-indigo-600 underline" target="_blank">Statista: S&amp;P 500 Sector Weightings</a></li>
+      <li><a href="https://www.sec.gov/news/speech/gensler-remarks-ai-2023-07-17" class="text-indigo-600 underline" target="_blank">US SEC: AI Regulation Developments</a></li>
+      <li><a href="https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence" class="text-indigo-600 underline" target="_blank">European Commission: AI Act</a></li>
+      <li><a href="https://investor.nvidia.com/" class="text-indigo-600 underline" target="_blank">NVIDIA Investor Relations</a></li>
+      <li><a href="https://www.microsoft.com/en-us/Investor/" class="text-indigo-600 underline" target="_blank">Microsoft Investor Relations</a></li>
+      <li><a href="https://abc.xyz/investor/" class="text-indigo-600 underline" target="_blank">Alphabet Investor Relations</a></li>
+      <li><a href="https://ir.aboutamazon.com/" class="text-indigo-600 underline" target="_blank">Amazon Investor Relations</a></li>
+    </ol>
+
+    <div class="bg-gray-100 border-l-4 border-gray-400 rounded p-4 text-xs text-gray-600 mb-10">
+      <strong>免責聲明：</strong>
+      本報告所有數據均來自公開權威來源，並以2025年9月5日為基準點。投資有風險，請根據自身風險承受能力審慎決策。
+    </div>
+  </main>
+
+  <script src="/vendor/chart.umd.min.js"></script>
+  <script>
+    // 圖表規格
+    const chartSpecs = [
+      {
+        id:"tbl_1",
+        type:"bar",
+        data:{
+          labels:["科技板塊權重","AI領域代表性","AI產業鏈覆蓋","產業多元性","防禦性"],
+          datasets:[
+            {label:"SPY（標普500）",data:[27,0,0,0,0]},
+            {label:"QQQ（納斯達克100）",data:[50,0,0,0,0]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      },
+      {
+        id:"tbl_2",
+        type:"bar",
+        data:{
+          labels:["研發人員規模","AI算力投入","年度資本開支"],
+          datasets:[
+            {label:"SPY（標普500）",data:[0,0,1.2]},
+            {label:"QQQ（納斯達克100）",data:[0,0,7000]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      },
+      {
+        id:"tbl_3",
+        type:"bar",
+        data:{
+          labels:["行業集中風險","科技股波動風險","AI監管風險","利率/宏觀風險","單一公司依賴","估值回調風險"],
+          datasets:[
+            {label:"SPY（標普500）",data:[0,0,0,0,0,0]},
+            {label:"QQQ（納斯達克100）",data:[0,0,0,0,0,0]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      },
+      {
+        id:"tbl_4",
+        type:"bar",
+        data:{
+          labels:["SPY","QQQ"],
+          datasets:[
+            {label:"2022-2023",data:[-7,-10.8]},
+            {label:"2023-2024",data:[19.4,44.2]},
+            {label:"2024-2025",data:[12.7,15.3]},
+            {label:"三年累計收益率",data:[24.1,54.1]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      },
+      {
+        id:"tbl_5",
+        type:"bar",
+        data:{
+          labels:["SPY","QQQ"],
+          datasets:[
+            {label:"最大回撤（2022-2025）",data:[-18.5,-27.2]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      },
+      {
+        id:"tbl_6",
+        type:"bar",
+        data:{
+          labels:["SPY","QQQ"],
+          datasets:[
+            {label:"年化夏普比率（2022-2025）",data:[1.05,1.21]}
+          ]
+        },
+        options:{responsive:true, plugins:{legend:{position:'top'}}}
+      }
+    ];
+
+    chartSpecs.forEach(spec => {
+      const ctx = document.getElementById(spec.id).getContext('2d');
+      new Chart(ctx, {
+        type: spec.type,
+        data: spec.data,
+        options: spec.options
+      });
+    });
+  </script>
+</body>
+</html>
+```

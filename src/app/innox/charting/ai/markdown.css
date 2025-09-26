@@ -1,0 +1,63 @@
+/* Markdown 渲染样式（AI Review） */
+@import url('/vendor/report-theme.css');
+/* 第三方库样式改为在页面中按需动态注入（避免 404）：
+   highlight.js / KaTeX / Mermaid / Simple-DataTables */
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans/DMSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: bold;
+  font-display: swap;
+}
+
+.md-review {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft Yahei', 'WenQuanYi Micro Hei', sans-serif;
+  line-height: 1.7;
+  font-size: 15px;
+}
+.md-review h1,.md-review h2,.md-review h3,.md-review h4,.md-review h5,.md-review h6 { font-weight: 700; line-height: 1.35; margin: 1.2em 0 .6em; }
+.md-review h1 { font-size: 28px; }
+.md-review h2 { font-size: 22px; }
+.md-review h3 { font-size: 18px; }
+
+.md-review p { margin: .6em 0; }
+.md-review ul { padding-left: 1.2em; margin: .5em 0; }
+.md-review li { margin: .25em 0; }
+.md-review blockquote { border-left: 4px solid #9CA3AF; padding: .5em 1em; margin: .6em 0; color: #6B7280; background: rgba(107,114,128,.06); }
+.md-review code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; background: rgba(99,102,241,.08); padding: 2px 4px; border-radius: 4px; }
+.md-review pre { overflow: auto; background: #0b122b; color: #E5E7EB; padding: 12px 14px; border-radius: 8px; }
+.md-review pre code { background: transparent; padding: 0; }
+
+/* 表格强化：圆角、斑马纹、悬浮、紧凑边距 */
+.md-review table { border-collapse: separate; border-spacing: 0; margin: 1em 0; width: 100%; border: 1px solid rgba(107,114,128,.25); border-radius: 12px; overflow: hidden; }
+.md-review thead { background: rgba(37,99,235,.08); }
+.md-review th { font-weight: 700; color: #0f172a; }
+.md-review th,.md-review td { border-bottom: 1px solid rgba(107,114,128,.18); padding: 10px 12px; text-align: left; }
+.md-review tbody tr:nth-child(odd) { background: rgba(15,23,42,.02); }
+.md-review tbody tr:hover { background: rgba(37,99,235,.08); }
+.md-review tbody tr:last-child th,
+.md-review tbody tr:last-child td { border-bottom: 0; }
+
+/* Mermaid 容器对齐 */
+.md-review .mermaid { margin: 1em 0; }
+
+/* 主题适配 */
+:root .md-review { color: #111827; }
+:root .md-review a { color: #2563EB; }
+:root .md-review hr { border: 0; border-top: 1px solid rgba(55,65,81,.25); margin: 1em 0; }
+
+[data-theme='dark'] .md-review { color: #CBD5E1; }
+[data-theme='dark'] .md-review a { color: #60A5FA; }
+[data-theme='dark'] .md-review blockquote { border-left-color: #64748B; color: #94A3B8; background: rgba(15,23,42,.35); }
+[data-theme='dark'] .md-review thead { background: rgba(99,102,241,.12); }
+[data-theme='dark'] .md-review th { color: #E5E7EB; }
+[data-theme='dark'] .md-review tbody tr:nth-child(odd) { background: rgba(148,163,184,.06); }
+[data-theme='dark'] .md-review tbody tr:hover { background: rgba(99,102,241,.18); } 

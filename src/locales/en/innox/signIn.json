@@ -1,0 +1,52 @@
+{
+  "title": "Welcome Back",
+  "subtitle": "Please sign in to continue",
+  "tabs": {
+    "password": "Password Login",
+    "code": "Code Login"
+  },
+  "form": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Enter your email"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password"
+    },
+    "code": {
+      "label": "Verification Code"
+    }
+  },
+  "actions": {
+    "login": "Sign In",
+    "loginLoading": "Signing in...",
+    "getCode": "Get Code",
+    "sent": "Sent",
+    "resend": "Resend",
+    "verifyAndLogin": "Verify & Sign In",
+    "verifyingLoading": "Verifying..."
+  },
+  "rememberMe": "Remember me",
+  "forgotPassword": "Forgot password?",
+  "register": {
+    "prompt": "Don't have an account?",
+    "link": "Register now"
+  },
+  "toasts": {
+    "loginSuccess": { "title": "Login Successful", "desc": "Welcome back!" },
+    "loginFailed": { "title": "Login Failed", "descEmailPassword": "Incorrect email or password" },
+    "networkError": "Network error, please try again later",
+    "codeSent": { "title": "Code Sent", "desc": "Please check your inbox" },
+    "sendFailed": { "title": "Send Failed", "desc": "Failed to send verification code, please try again later" },
+    "codeInvalid": "Invalid verification code"
+  },
+  "errors": {
+    "emailRequired": "Please enter your email",
+    "emailInvalid": "Please enter a valid email",
+    "passwordRequired": "Please enter your password",
+    "passwordMin": "Password must be at least 6 characters",
+    "codeInvalid": "Please enter a 6-digit code"
+  },
+  "footer": { "copy": "© 2025 INNOX Trading System. All Rights Reserved." }
+} 

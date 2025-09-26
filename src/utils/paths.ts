@@ -1,0 +1,1 @@
+export const INNOX_SETTINGS_PATH = '/innox/settings'; 

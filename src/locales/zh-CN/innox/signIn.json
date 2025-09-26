@@ -1,0 +1,38 @@
+{
+  "title": "欢迎回来",
+  "subtitle": "请登录您的账户继续访问",
+  "tabs": {"password": "密码登录", "code": "验证码登录"},
+  "form": {
+    "email": {"label": "电子邮件", "placeholder": "请输入电子邮件"},
+    "password": {"label": "密码", "placeholder": "请输入密码"},
+    "code": {"label": "验证码"}
+  },
+  "actions": {
+    "login": "登录",
+    "loginLoading": "登录中...",
+    "getCode": "获取验证码",
+    "sent": "已发送",
+    "resend": "重新发送",
+    "verifyAndLogin": "验证并登录",
+    "verifyingLoading": "验证中..."
+  },
+  "rememberMe": "记住我",
+  "forgotPassword": "忘记密码？",
+  "register": {"prompt": "还没有账户？", "link": "立即注册"},
+  "toasts": {
+    "loginSuccess": {"title": "登录成功", "desc": "欢迎回来！"},
+    "loginFailed": {"title": "登录失败", "descEmailPassword": "邮箱或密码错误"},
+    "networkError": "网络错误，请稍后重试",
+    "codeSent": {"title": "验证码已发送", "desc": "请查看您的邮箱"},
+    "sendFailed": {"title": "发送失败", "desc": "发送验证码失败，请稍后重试"},
+    "codeInvalid": "验证码无效"
+  },
+  "errors": {
+    "emailRequired": "请输入电子邮件",
+    "emailInvalid": "请输入有效的电子邮件",
+    "passwordRequired": "请输入密码",
+    "passwordMin": "密码长度至少 6 位",
+    "codeInvalid": "请输入 6 位验证码"
+  },
+  "footer": {"copy": "© 2025 INNOX Trading System. All Rights Reserved."}
+} 

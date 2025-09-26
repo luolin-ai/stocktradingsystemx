@@ -1,0 +1,209 @@
+{
+  "recent": {
+    "title": "交易概览",
+    "stats": {
+      "totalTrades": "总笔数",
+      "winRate": "胜率",
+      "pnl": "净盈亏 (USD)",
+      "fees": "手续费 (USD)",
+      "largestWin": "最大盈利",
+      "averageWin": "平均盈利",
+      "wins": "盈利笔数",
+      "largestLoss": "最大亏损",
+      "averageLoss": "平均亏损",
+      "losses": "亏损笔数",
+      "avgPerTrade": "平均每笔",
+      "originTrades": "成交条数",
+      "roundTrips": "已平仓笔数"
+    }
+  },
+  "tabs": {
+    "recent": "最近",
+    "ymd": "年-月-日",
+    "calendar": "日历",
+    "heatmaps": "热力图",
+    "equity": "权益",
+    "detail": "明细"
+  },
+  "account": {
+    "title": "账户信息",
+    "name": "账户名称",
+    "number": "账户编号",
+    "type": "账户类型",
+    "baseCurrency": "基准货币",
+    "statementTitle": "账单标题",
+    "period": "账期",
+    "preparedDate": "生成日期"
+  },
+  "page": {
+    "title": "交易概览（PDF 对账单导入）",
+    "btnUploadPdf": "上传 PDF",
+    "timeframe": { "1h": "1 小时", "d": "日线", "w": "周线" }
+  },
+  "charts": {
+    "stats": "统计",
+    "tradeDistDow": "按周几的交易分布",
+    "perfDow": "按周几的表现",
+    "tradeDistHour": "按小时的交易分布",
+    "perfHour": "按小时的表现",
+    "tradeDistMonth": "按月份的交易分布",
+    "perfMonth": "按月份的表现",
+    "tradeDistDuration": "按持仓时长的交易分布",
+    "perfDuration": "按持仓时长的表现",
+    "fundsFlow": "资金流（按日期）",
+    "assetsBreakdown": "资产构成（HKD）",
+    "calendarOverview": "年视图",
+    "calendarMonthDetail": "月度明细",
+    "equityCurve": "权益曲线",
+    "drawdown": "回撤",
+    "winRateByMonth": "月度胜率 (%)"
+  },
+  "portfolio": {
+    "title": "资产对比",
+    "items": { "stocksOptions": "股票和股票期权", "cashBalance": "现金结余", "netAssetValue": "资产净值" },
+    "open": "开盘",
+    "close": "收盘",
+    "series": "开→收（HKD）"
+  },
+  "currency": { "endTitle": "币种构成（期末）", "title": "币种构成" },
+  "ymd": {
+    "tradeDistYear": "按年份的交易分布",
+    "perfYear": "按年份的表现",
+    "tradeDistMonth": "按月份的交易分布",
+    "perfMonth": "按月份的表现",
+    "tradeDistDay": "按日期的交易分布",
+    "perfDay": "按日期的表现",
+    "yearLabel": "年份"
+  },
+  "statsCompare": {
+    "winDays": "胜利的日子",
+    "lossDays": "亏损的日子",
+    "totalPnl": "总收益/损失",
+    "avgDailyPnl": "平均每日收益/损失",
+    "avgDailyTrades": "日均交易量",
+    "totalTrades": "交易总数",
+    "winDayCount": "胜利天数",
+    "lossDayCount": "亏损天数",
+    "maxDayWin": "最大单日收益",
+    "maxDayLoss": "最大单日亏损"
+  },
+  "calendar": {
+    "year": "年份",
+    "weekdays": { "Su": "日", "Mo": "一", "Tu": "二", "We": "三", "Th": "四", "Fr": "五", "Sa": "六" },
+    "weekdaysFull": { "Su": "周日", "Mo": "周一", "Tu": "周二", "We": "周三", "Th": "周四", "Fr": "周五", "Sa": "周六" },
+    "months": { "Jan": "1月", "Feb": "2月", "Mar": "3月", "Apr": "4月", "May": "5月", "Jun": "6月", "Jul": "7月", "Aug": "8月", "Sep": "9月", "Oct": "10月", "Nov": "11月", "Dec": "12月" },
+    "tooltip": { "trades": "笔数", "pnl": "盈亏" }
+  },
+  "import": {
+    "explorer": { "title": "导入记录检索" },
+    "search": {
+      "placeholder": "文件名关键词",
+      "sort": "排序",
+      "sort.createdAt": "创建时间",
+      "sort.size": "文件大小"
+    },
+    "filters": { "title": "高级过滤：", "apply": "应用过滤" },
+    "actions": {
+      "exportCsv": "导出 CSV",
+      "batchDelete": "批量删除",
+      "selectToDelete": "请选择要删除的记录",
+      "confirmDelete": "确定删除 {{count}} 条记录？",
+      "deleted": "已删除 {{count}} 条",
+      "deleteFailed": "删除失败"
+    },
+    "job": "任务",
+    "table": {
+      "time": "时间",
+      "file": "文件",
+      "size": "大小",
+      "trades": "笔数",
+      "winRate": "胜率",
+      "pnlUSD": "净盈亏(USD)",
+      "pageInfo": "第 {{page}} / {{totalPages}} 页，共 {{total}} 条"
+    },
+    "drawer": {
+      "title": "导入详情",
+      "overview": "概览",
+      "rawJson": "原始JSON",
+      "noStats": "无统计（该记录缺少 payload/analysis）"
+    },
+    "sidebar": { "today": "今日/近期导入" }
+  },
+  "equity": { "symbol": "代码/品种" },
+  "heatmaps": {
+    "title": "品种热力图与排行榜",
+    "monthly": "品种月度热力图",
+    "yearly": "品种年度热力图",
+    "symbolHeader": "代码",
+    "top": "热门品种",
+    "code": "代码",
+    "market": "市场"
+  },
+  "aiReview": {
+    "title": "AI 点评",
+    "select": "选择导入：",
+    "raw": "原文",
+    "loading": "AI 正在生成/加载...",
+    "generating": "AI 正在生成，请稍候...",
+    "empty": "暂无点评",
+    "sections": { "conclusion": "总体结论", "observations": "关键观察", "actions": "可执行优化建议" },
+    "tags": { "summary": "Summary", "insights": "Insights", "actions": "Actions" },
+    "prompt": {
+      "briefTitle": "账户摘要",
+      "header": "你是一名专业的交易复盘教练。请基于以下交易摘要，给出简洁的AI点评：",
+      "requirements": "- 先给出一句话总体结论（客观中性）。\n- 分点给出3-6条关键观察（如盈亏结构、胜率与赔率、费用影响、持仓时长、交易集中度等）。\n- 给出2-4条可执行的优化建议（尽量具体）。\n- 如样本过少、数据偏差，请提示风险。\n- 用中文，列表为主，避免空话与长段落。"
+    },
+    "regen": "重新生成",
+    "clear": "清空",
+    "cleared": "已清空",
+    "run": "生成AI点评"
+  },
+  "dashboard": {
+    "totalTradeAmount": "总交易额",
+    "totalTrades": "总交易数",
+    "totalFees": "总手续费",
+    "avgHoldingDays": "平均持仓时间",
+    "cumPnL": "累计盈亏",
+    "dailyTrades": "日交易量",
+    "cumDrawdown": "累计回撤",
+    "avgTradePnl": "平均交易P&L",
+    "buySellSplit": "每日买/卖分拆P&L",
+    "avgWinLoss": "平均盈利 vs 亏损",
+    "profitFactor": "盈利因子",
+    "pfDesc": "总盈利 / 总亏损",
+    "maxStreakWin": "最大连胜",
+    "maxStreakLoss": "最大连败",
+    "byWeek": "按星期统计",
+    "byPrice": "按价格统计",
+    "bySymbol": "按股票代码统计",
+    "openPositions": "未平仓交易",
+    "noOpenPositions": "暂无未平仓交易",
+    "closedTrades": "交易明细（已平仓）",
+    "rawTrades": "原始成交明细（全部）",
+    "time": "时间",
+    "symbol": "商品",
+    "qty": "数量",
+    "price": "价格",
+    "cashFlow": "现金流",
+    "side": "方向",
+    "winRate": "胜率"
+  },
+  "common": {
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "error": "错误",
+    "queued": "已排队",
+    "ok": "已完成",
+    "from": "从",
+    "to": "到",
+    "perPage": "每页",
+    "desc": "降序",
+    "asc": "升序",
+    "all": "全部",
+    "prevPage": "上一页",
+    "nextPage": "下一页",
+    "loadFailed": "加载失败",
+    "unauthorized": "未授权"
+  },
+  "units": { "days": "{{count}}天" }
+}

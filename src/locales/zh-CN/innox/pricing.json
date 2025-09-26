@@ -1,0 +1,33 @@
+{
+  "pageTitle": "会员功能对比",
+  "pageDescription": "我们提供多种会员方案，满足不同交易者的需求。请联系管理员开通相应的会员权限。",
+  "adminNotice": "所有会员账户均需通过后台管理员开设，无法自助注册或升级。如需开通会员，请联系系统管理员。",
+  "basic": {"title": "基本账户", "description": "适合初级用户使用基本功能"},
+  "professional": {"title": "专业账户", "description": "适合个人投资者的专业选择"},
+  "enterprise": {"title": "企业账户", "description": "专业交易团队的最佳选择"},
+  "features": {
+    "basicDataAnalysis": "基础数据分析",
+    "basicChartFunctions": "基本图表功能",
+    "marketDataBrowsing": "市场数据浏览",
+    "singleDeviceLogin": "单一设备登录",
+    "basicTechnicalSupport": "基础技术支持",
+    "advancedDataAnalysis": "高级数据分析",
+    "realTimeMarketData": "实时市场数据",
+    "multiDeviceSync": "多设备同步",
+    "aiTradingAssistant": "AI 交易助手",
+    "professionalTradingStrategies": "专业交易策略",
+    "prioritySupport": "优先技术支持",
+    "unlimitedDeviceSync": "无限设备同步",
+    "vipSupport": "VIP 技术支持"
+  },
+  "contactUs": "联系我们",
+  "recommendedPlan": "推荐方案",
+  "customSolution": {"title": "需要定制化解决方案？", "description": "我们提供定制化的企业解决方案，满足您团队的特定需求"},
+  "faq": {
+    "title": "常见问题",
+    "howToActivate": {"question": "如何开通会员账户？", "answer": "请直接联系系统管理员，提供您的需求和相关信息，管理员将为您开通相应权限。"},
+    "canCancel": {"question": "会员可以随时取消吗？", "answer": "是的，您可以随时联系管理员取消会员资格。"},
+    "howToUpgrade": {"question": "如何升级会员等级？", "answer": "请联系系统管理员申请升级会员等级，管理员审核后会为您进行升级操作。"},
+    "enterpriseUsers": {"question": "企业账户可以添加多少用户？", "answer": "企业账户可以根据需求定制用户数量，请联系我们获取详细信息。"}
+  }
+} 

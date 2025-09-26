@@ -1,0 +1,42 @@
+{
+  "title": "創建帳戶",
+  "subtitle": "請填寫以下資訊完成註冊",
+  "info": { "inviteNotice": "本系統採用邀請制註冊，您需要有效的邀請碼。如需獲取，請聯繫企業管理員或系統管理員。" },
+  "form": {
+    "firstName": { "label": "姓", "placeholder": "請輸入姓" },
+    "lastName": { "label": "名", "placeholder": "請輸入名" },
+    "email": { "label": "電子郵件", "placeholder": "請輸入電子郵件" },
+    "companyName": { "label": "公司名稱", "placeholder": "請輸入公司名稱" },
+    "inviteCode": { "label": "邀請碼", "placeholder": "請輸入邀請碼" },
+    "password": { "label": "密碼", "placeholder": "請輸入密碼" },
+    "confirmPassword": { "label": "確認密碼", "placeholder": "請再次輸入密碼" }
+  },
+  "terms": { "prefix": "我已閱讀並同意", "terms": "服務條款", "and": "和", "privacy": "隱私政策" },
+  "actions": { "registering": "註冊中...", "createAccount": "創建帳戶" },
+  "login": { "prompt": "已經有帳戶？", "link": "立即登入" },
+  "notes": {
+    "title": "註冊說明：",
+    "invite": "• 本系統採用邀請制註冊，您需要獲得有效的邀請碼才能註冊帳戶",
+    "getInvite": "• 邀請碼可以從您的企業管理員或系統管理員處獲取",
+    "company": "• 請正確填寫公司名稱，用於企業帳戶管理與授權",
+    "inherit": "• 註冊後，您將繼承邀請者的會員權限與公司資訊"
+  },
+  "toasts": {
+    "registerSuccess": { "title": "註冊成功", "desc": "請驗證您的郵箱以完成註冊" },
+    "registerFailed": { "title": "註冊失敗", "desc": "註冊失敗，請檢查輸入資訊" },
+    "networkError": "網絡錯誤，請稍後重試"
+  },
+  "errors": {
+    "firstName": "請輸入姓",
+    "lastName": "請輸入名",
+    "emailRequired": "請輸入電子郵件",
+    "emailInvalid": "請輸入有效的電子郵件",
+    "passwordRequired": "請輸入密碼",
+    "passwordMin": "密碼長度至少 6 位",
+    "confirmPasswordRequired": "請確認密碼",
+    "passwordMismatch": "兩次輸入的密碼不一致",
+    "inviteCodeRequired": "請輸入邀請碼",
+    "companyNameRequired": "請輸入公司名稱",
+    "agreeToTerms": "請同意服務條款"
+  }
+} 

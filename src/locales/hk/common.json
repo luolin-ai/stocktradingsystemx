@@ -1,0 +1,766 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "提交",
+      "cancel": "取消",
+      "save": "保存",
+      "delete": "刪除",
+      "edit": "編輯",
+      "view": "查看",
+      "close": "關閉",
+      "back": "返回",
+      "next": "下一步",
+      "clear": "清空",
+      "exportPNG": "導出PNG",
+      "preview": "預覽",
+      "newTab": "新標籤"
+    },
+    "messages": {
+      "success": "成功",
+      "error": "錯誤",
+      "warning": "警告",
+      "info": "信息",
+      "loading": "加載中...",
+      "confirmDelete": "確定要刪除此項目嗎？",
+      "noData": "暫無數據"
+    },
+    "navigation": {
+      "home": "首頁",
+      "dashboard": "儀表",
+      "settings": "設置",
+      "profile": "個人資料",
+      "logout": "登出",
+      "login": "登錄",
+      "register": "註冊",
+      "analysis": "報告",
+      "charting": "公司",
+      "screener": "選股",
+      "copilot": "對話",
+      "trading": "點評"
+    },
+    "unit": {
+      "kb": "KB",
+      "percent": "%"
+    },
+    "convertFailed": "轉換失敗",
+    "toggle": "切換",
+    "stop": "停止",
+    "dragToUpload": "將 PDF 拖拽到此處或點擊選擇",
+    "dropHere": "鬆手開始上傳"
+  },
+  "innox": {
+    "dashboard": {
+      "description": "全面監控您的投資組合表現，一目了然地查看關鍵指標和市場動態。"
+    },
+    "analysis": {
+      "description": "深入分析市場趨勢和個股表現，發現潛在的投資機會。"
+    },
+    "charting": {
+      "description": "使用專業級圖表工具，進行技術分析和市場預測。"
+    },
+    "screener": {
+      "description": "根據自定義條件篩選股票，快速找到符合您投資策略的標的。"
+    },
+    "copilot": {
+      "description": "AI助手為您提供個性化的投資建議和市場洞察。"
+    },
+    "trading": {
+      "description": "高效執行交易，支持多種訂單類型和策略。"
+    },
+    "hero": {
+      "title": "用智慧投資，盡在",
+      "highlight": "INNOX",
+      "subtitle": "AI 驅動的投資與交易平台，幫助你更快洞察市場、更準做出決策。"
+    },
+    "stats": {
+      "users": "用戶",
+      "trades": "筆交易",
+      "markets": "個市場",
+      "accuracy": "準確率"
+    },
+    "features": {
+      "accurate": {
+        "title": "高準確度的信號與洞察",
+        "description": "結合多維數據與模型，提供可行的投資觀點與風險提示。"
+      },
+      "ai": {
+        "title": "AI 助手實時輔助",
+        "description": "以對話方式獲取研究結論、生成策略與報告，提升決策效率。"
+      },
+      "beyond": {
+        "title": "超越數據的體驗",
+        "description": "整合圖表、篩選、研究與交易，打造一站式工作流。"
+      },
+      "tryIt": "試試這些示例",
+      "example1": "幫我比較 AAPL 與 MSFT 最近一年的表現並解釋原因",
+      "example2": "找出市值 > 500 億且淨利率提升的醫療公司",
+      "example3": "根據 0700.HK 的財報與估值，評估當前是否合理"
+    },
+    "platform": {
+      "tagline": "INNOX 平台",
+      "title": "全方位的交易工具套件",
+      "description": "INNOX 提供一系列強大的工具，幫助您分析市場、執行交易並優化投資組合。",
+      "feature1": { "title": "極速", "description": "毫秒級交互與即時數據回饋，快速完成關鍵操作。" },
+      "feature2": { "title": "安全", "description": "嚴格的安全機制與權限控制，保障您的數據與資金。" },
+      "feature3": { "title": "AI 能力", "description": "原生接入 AI 研究與助手，提升決策與自動化水平。" }
+    },
+    "testimonials": {
+      "title": "用戶怎麼說",
+      "subtitle": "來自真實用戶的反饋與故事",
+      "quote1": "INNOX 幫我大幅縮短了研究時間。",
+      "name1": "陳先生",
+      "position1": "資深交易者",
+      "quote2": "指標與圖表體驗很順手，且資料來源可靠。",
+      "name2": "王女士",
+      "position2": "投資經理",
+      "quote3": "AI 助手對於生成研究報告非常有幫助。",
+      "name3": "劉先生",
+      "position3": "研究員",
+      "leverage": "善用 INNOX，事半功倍",
+      "serving": { "title": "服務全球", "description": "面向全球投資者與團隊提供服務" },
+      "quality": { "title": "品質保證", "description": "嚴選數據、穩定底層，保證體驗" },
+      "trusted": { "title": "值得信賴", "description": "受到專業用戶與團隊信任" },
+      "backed": { "title": "專業背書", "description": "擁有專業研究與技術支持" },
+      "security": { "title": "安全合規", "description": "重視隱私與合規，守護資產安全" }
+    },
+    "cta": {
+      "title": "立即開始使用 INNOX",
+      "subtitle": "免費註冊，體驗 AI 驅動的投資與交易工作流。",
+      "button": "開始體驗",
+      "getStarted": "開始使用",
+      "liveDashboard": "進入儀表"
+    },
+    "footer": {
+      "termsOfService": "服務條款",
+      "privacyPolicy": "隱私政策"
+    }
+  },
+  "screener": {
+    "title": "選股",
+    "subtitle": "根據自定義條件篩選股票，快速找到符合您投資策略的標的",
+      "aiQuery": "AI智能篩選",
+      "aiQueryDesc": "用自然語言描述您想要的股票特徵，AI 會自動設置篩選條件",
+      "aiQueryPlaceholder": "如：市值超過100億美元的美股科技股",
+      "runAIQuery": "執行AI篩選",
+      "processing": "處理中",
+      "smart": "智能",
+      "suggestedQueries": "常用查詢示例：",
+      "suggestedQuery1": "市值超過100億美元的美股科技股",
+      "suggestedQuery2": "高股息收益率股票",
+      "suggestedQuery3": "低市盈率高增長股票",
+      "suggestedQuery4": "大型銀行股",
+      "suggestedQuery5": "新能源相關股票",
+      "aiTip": "💡 提示：AI 會智能解析您的需求，自動設置最合適的篩選條件",
+      "filters": {
+        "title": "篩選條件",
+        "basicFilters": "基礎篩選",
+        "country": "國家/地區",
+        "industry": "行業",
+        "exchange": "交易所",
+        "selectCountry": "選擇國家/地區",
+        "selectIndustry": "選擇行業",
+        "selectExchange": "選擇交易所",
+        "selected": "已選",
+        "excludeSelected": "排除所選",
+        "excludeTip": "💡 提示：使用排除模式可以剔除特定條件，獲得更精準的篩選結果"
+      },
+      "controls": {
+      "showFilters": "顯示篩選器",
+      "hideFilters": "隱藏篩選器",
+      "reset": "重置",
+      "runScreener": "執行篩選",
+      "save": "保存選股",
+      "export": "導出數據",
+      "basicTable": "基本表格",
+      "advancedTable": "高級表格"
+      },
+      "metrics": {
+        "title": "財務指標篩選",
+        "selectedMetrics": "已選指標",
+        "addMetrics": "添加指標",
+        "availableMetrics": "個可用",
+        "resetAllMetrics": "重置所有指標",
+        "dragTip": "💡 提示：拖拽指標卡片可調整展示順序，數值區間會自動應用到篩選條件"
+      },
+      "table": {
+      "ticker": "代碼",
+      "companyName": "公司名稱",
+      "country": "國家",
+      "industry": "行業",
+      "marketCap": "市值",
+      "stockPrice": "股價",
+      "peRatio": "市盈率",
+      "pbRatio": "市淨率",
+      "dividendYield": "股息收益率",
+      "actions": "操作",
+      "viewDetails": "查看詳情",
+      "addToWatchlist": "加入關注",
+      "visitWebsite": "訪問網站",
+      "showing": "顯示",
+      "records": "條記錄",
+      "of": "共",
+      "realTimeData": "實時數據",
+      "lastUpdate": "最後更新"
+    },
+    "stats": {
+      "filterResults": "篩選結果",
+      "realTimeUpdate": "實時更新",
+      "activeFilters": "活躍篩選器",
+      "conditionCount": "條件數",
+      "avgMarketCap": "平均市值",
+      "billionUSD": "十億美元"
+    },
+    "messages": {
+      "screeningComplete": "篩選完成",
+      "foundStocks": "找到 {count} 支股票",
+      "screeningFailed": "篩選失敗",
+      "checkFilters": "請檢查篩選條件",
+      "aiScreeningComplete": "AI篩選完成",
+      "aiFiltersSet": "AI已設置篩選條件",
+      "aiQueryFailed": "AI查詢失敗",
+      "retryOrManual": "請重試或手動設置",
+      "addedToWatchlist": "已加入關注列表",
+      "removedFromWatchlist": "已從關注列表移除",
+      "viewingDetails": "正在查看 {ticker} 的詳情",
+      "screeningData": "篩選數據",
+      "noDataFound": "未找到數據",
+        "enterQuery": "請輸入查詢",
+        "describeStockFeatures": "請描述您想要的股票特徵"
+      },
+    "modal": {
+      "save": {
+        "title": "保存選股",
+        "name": "名稱",
+        "namePlaceholder": "輸入選股名稱",
+        "description": "描述",
+        "descriptionPlaceholder": "輸入選股描述",
+        "saveTip": "保存後可在下次使用",
+        "saving": "保存中...",
+        "enterName": "請輸入選股名稱",
+        "saveSuccess": "保存成功",
+        "savedMessage": "選股已保存",
+        "saveFailed": "保存失敗",
+        "retryMessage": "請重試"
+      },
+      "export": {
+        "title": "導出數據",
+        "format": "導出格式",
+        "selectFields": "選擇導出字段",
+        "exportInfo": "導出信息",
+        "recordCount": "記錄數量：{count}",
+        "fieldCount": "字段數量：{count}",
+        "exporting": "導出中...",
+        "noDataToExport": "沒有數據可導出",
+        "exportSuccess": "導出成功",
+        "exportedRecords": "已導出 {count} 條記錄",
+        "exportFailed": "導出失敗",
+        "excelFeature": "Excel功能需要專業版"
+      }
+    }
+  },
+  "trading": {
+    "title": "交易分析",
+    "subtitle": "分析您的交易表現，獲得有價值的洞察",
+    "views": {
+      "overview": "概覽",
+      "detailed": "詳細",
+      "winLoss": "盈虧",
+      "drawdown": "回撤",
+      "compare": "比較",
+      "tagBreakdown": "標籤分析",
+      "advanced": "高級"
+    },
+    "filters": {
+      "symbol": "股票代碼",
+      "tag": "標籤",
+      "side": "方向",
+      "period": "期間",
+      "custom": "自定義",
+      "apply": "應用"
+    },
+    "import": {
+      "title": "導入數據"
+    },
+    "sidebar": {
+      "title": "報告配置",
+      "reportConfig": "報告配置",
+      "pnlType": "盈虧類型",
+      "total": "總計",
+      "viewMode": "查看模式",
+      "currency": "貨幣",
+      "reportType": "報告類型",
+      "totalPnL": "總盈虧",
+      "timeSelection": "時間選擇",
+      "days30": "30天",
+      "days60": "60天",
+      "days90": "90天"
+    },
+    "journal": {
+      "totalTrades": "總交易",
+      "totalVolume": "總成交量",
+      "winRate": "勝率",
+      "commission": "手續費",
+      "netProfit": "淨利潤",
+      "time": "時間",
+      "symbol": "代碼",
+      "volume": "成交量",
+      "price": "價格",
+      "profit": "盈虧",
+      "status": "狀態",
+      "notes": "備註",
+      "addNote": "添加備註",
+      "dailyNotes": "每日備註",
+      "createNote": "創建備註",
+      "notesPlaceholder": "輸入備註..."
+    },
+    "tagBreakdown": {
+      "tagSelection": "標籤選擇",
+      "allTrades": "所有交易",
+      "momentumStrategy": "動量策略",
+      "meanReversionStrategy": "均值回歸策略",
+      "breakoutStrategy": "突破策略",
+      "scalpingStrategy": "短線策略",
+      "all": "全部",
+      "momentum": "動量",
+      "meanReversion": "均值回歸",
+      "breakout": "突破",
+      "scalping": "短線",
+      "totalTrades": "總交易",
+      "tradeCount": "交易次數",
+      "winRate": "勝率"
+    },
+    "options": {
+      "timeframe": {
+        "title": "時間框架",
+        "1d": "1天",
+        "1w": "1週",
+        "1m": "1月",
+        "3m": "3月",
+        "6m": "6月",
+        "1y": "1年",
+        "all": "全部"
+      },
+      "assetType": {
+        "title": "資產類型",
+        "stocks": "股票",
+        "futures": "期貨",
+        "options": "期權",
+        "forex": "外匯",
+        "crypto": "加密貨幣"
+      },
+      "analysisType": {
+        "title": "分析類型",
+        "performance": "表現",
+        "risk": "風險",
+        "behavior": "行為",
+        "pattern": "模式",
+        "correlation": "相關性"
+      },
+      "exportFormat": {
+        "title": "導出格式",
+        "pdf": "PDF",
+        "excel": "Excel",
+        "csv": "CSV",
+        "json": "JSON"
+      },
+      "feature": "功能",
+      "quickActions": "快速操作",
+      "startAnalysis": "開始分析",
+      "generateReport": "生成報告",
+      "advancedSettings": "高級設置",
+      "helpDocs": "幫助文檔",
+      "currentSettings": "當前設置",
+      "timeframeLabel": "時間框架",
+      "assetTypeLabel": "資產類型",
+      "analysisTypeLabel": "分析類型",
+      "exportFormatLabel": "導出格式"
+    },
+    "reports": {
+      "title": "報告選項",
+      "exportOptions": "導出選項",
+      "includeCharts": "包含圖表",
+      "includeRecommendations": "包含建議"
+    }
+  },
+  "userManagement": {
+    "title": "用戶管理",
+    "subtitle": "管理系統用戶、角色和權限",
+    "statistics": {
+      "totalUsers": "總用戶數",
+      "activeUsers": "活躍用戶",
+      "admins": "管理員",
+      "moderators": "版主"
+    },
+    "search": {
+      "placeholder": "搜索用戶...",
+      "selectRole": "選擇角色",
+      "addUser": "添加用戶"
+    },
+    "roles": {
+      "admin": "管理員",
+      "moderator": "版主",
+      "user": "用戶"
+    },
+    "status": {
+      "active": "活躍",
+      "inactive": "非活躍"
+    },
+    "userList": {
+      "title": "用戶列表",
+      "columns": {
+        "user": "用戶",
+        "role": "角色",
+        "status": "狀態",
+        "lastLogin": "最後登錄",
+        "actions": "操作"
+      }
+    },
+    "actions": {
+      "editUser": "編輯用戶",
+      "deleteUser": "刪除用戶"
+    },
+    "modal": {
+      "addUser": {
+        "title": "添加用戶",
+        "username": "用戶名",
+        "email": "電子郵件",
+        "role": "角色",
+        "status": "狀態",
+        "cancel": "取消",
+        "add": "添加"
+      }
+    }
+  },
+  "copilot": {
+    "title": "AI助手",
+    "newChat": "新對話",
+    "welcome": "歡迎使用 INNOX AI 助手！",
+    "favorites": "收藏",
+    "chats": "對話",
+    "searchChats": "搜索對話",
+    "thinking": "AI正在思考...",
+    "header": {
+      "selectChat": "選擇對話",
+      "aiSession": "AI會話"
+    },
+    "actions": {
+      "stats": "統計",
+      "refresh": "刷新",
+      "cors": "CORS設置",
+      "apiTest": "API測試",
+      "backToChat": "返回對話"
+    },
+    "stats": {
+      "title": "使用統計",
+      "totalRequests": "總請求數",
+      "totalTokens": "總令牌數",
+      "averageResponseTime": "平均響應時間",
+      "currentSession": "當前會話",
+      "notCreated": "未創建"
+    },
+    "messages": {
+      "processingRequest": "正在處理您的請求：{input}",
+      "errorProcessing": "處理請求時出錯：{input}"
+    },
+    "errors": {
+      "unknown": "未知錯誤",
+      "networkFailed": "網絡請求失敗",
+      "proxyFailed": "代理請求失敗"
+    },
+    "toast": {
+      "newChat": {
+        "title": "新對話",
+        "description": "已創建新對話"
+      },
+      "switchChat": {
+        "title": "切換對話",
+        "description": "已切換到對話：{title}"
+      },
+      "favorite": {
+        "title": "收藏對話",
+        "description": "已收藏對話：{title}"
+      },
+      "unfavorite": {
+        "title": "取消收藏",
+        "description": "已取消收藏對話：{title}"
+      },
+      "delete": {
+        "title": "刪除對話",
+        "description": "已刪除對話：{title}"
+      },
+      "refreshSuccess": {
+        "title": "刷新成功",
+        "description": "對話列表已更新"
+      },
+      "refreshFailed": {
+        "title": "刷新失敗",
+        "description": "錯誤：{error}"
+      },
+      "requestFailed": {
+        "title": "請求失敗",
+        "description": "無法處理您的請求"
+      },
+      "aiResponse": {
+        "title": "AI回應",
+        "description": "已收到AI回應"
+      },
+      "cors": {
+        "title": "CORS設置",
+        "description": "CORS設置已更新"
+      }
+    }
+  },
+  "chat": {
+    "title": "向 INNOX AI 提問開始",
+    "subtitle": "獲取智能金融分析和市場洞察",
+    "inputPlaceholder": "輸入您的問題...",
+    "sendMessage": "發送消息",
+    "enterToSend": "按 Enter 發送, Shift + Enter 換行",
+    "suggestedQuestions": "建議問題",
+    "suggestedQuestion1": "提供 Costco 的 EV/EBITDA 比率",
+    "suggestedQuestion2": "提供市值低於 500 億美元且 EPS 增長超過 20% 的美國公司",
+    "suggestedQuestion3": "Meta 的最新財務指導是什麼？",
+    "suggestedQuestion4": "Uber 管理團隊對利潤率說了什麼？"
+  },
+  "pricing": {
+    "pageTitle": "定價方案",
+    "pageDescription": "選擇最適合您需求的 INNOX 方案",
+    "adminNotice": "注意：管理員可以在此頁面管理定價方案",
+    "recommendedPlan": "推薦方案",
+    "contactUs": "聯繫我們",
+    "customSolution": {
+      "title": "需要自定義解決方案？",
+      "description": "我們可以為大型企業和機構提供量身定制的解決方案"
+    },
+    "basic": {
+      "title": "基礎版",
+      "description": "適合個人投資者的入門方案"
+    },
+    "professional": {
+      "title": "專業版",
+      "description": "適合活躍交易者的進階方案"
+    },
+    "enterprise": {
+      "title": "企業版",
+      "description": "適合專業機構的完整解決方案"
+    },
+    "features": {
+      "basicDataAnalysis": "基礎數據分析",
+      "basicChartFunctions": "基礎圖表功能",
+      "marketDataBrowsing": "市場數據瀏覽",
+      "singleDeviceLogin": "單設備登錄",
+      "basicTechnicalSupport": "基礎技術支持",
+      "advancedDataAnalysis": "高級數據分析",
+      "realTimeMarketData": "實時市場數據",
+      "multiDeviceSync": "多設備同步",
+      "aiTradingAssistant": "AI交易助手",
+      "prioritySupport": "優先支持",
+      "professionalTradingStrategies": "專業交易策略",
+      "unlimitedDeviceSync": "無限制設備同步",
+      "vipSupport": "VIP支持"
+    },
+    "faq": {
+      "title": "常見問題",
+      "howToActivate": {
+        "question": "如何激活我的訂閱？",
+        "answer": "付款成功後，您的訂閱將自動激活。您會收到確認郵件，並可以立即使用所有功能。"
+      },
+      "canCancel": {
+        "question": "我可以隨時取消訂閱嗎？",
+        "answer": "是的，您可以隨時取消訂閱。取消後，您仍可以使用服務直到當前計費週期結束。"
+      },
+      "howToUpgrade": {
+        "question": "如何升級到更高級別的方案？",
+        "answer": "您可以隨時升級方案。升級後，我們會按比例計算費用，並立即提供新功能。"
+      },
+      "enterpriseUsers": {
+        "question": "企業用戶有什麼特殊優惠？",
+        "answer": "企業用戶可以享受批量折扣、專屬客戶經理和自定義功能開發等服務。"
+      }
+    }
+  },
+  "signIn": {
+    "title": "登錄",
+    "subtitle": "歡迎回到 INNOX",
+    "tabs": {
+      "password": "密碼登錄",
+      "code": "驗證碼登錄"
+    },
+    "form": {
+      "email": {
+        "label": "電子郵件",
+        "placeholder": "輸入您的電子郵件"
+      },
+      "password": {
+        "label": "密碼",
+        "placeholder": "輸入您的密碼"
+      },
+      "code": {
+        "label": "驗證碼",
+        "placeholder": "輸入驗證碼"
+      }
+    },
+    "actions": {
+      "login": "登錄",
+      "loginLoading": "登錄中...",
+      "getCode": "獲取驗證碼",
+      "sent": "已發送",
+      "resend": "重新發送",
+      "verifyingLoading": "驗證中...",
+      "verifyAndLogin": "驗證並登錄"
+    },
+    "rememberMe": "記住我",
+    "forgotPassword": "忘記密碼？",
+    "register": {
+      "prompt": "還沒有帳戶？",
+      "link": "立即註冊"
+    },
+    "footer": {
+      "copy": "© 2024 INNOX. 保留所有權利。"
+    },
+    "errors": {
+      "emailRequired": "電子郵件是必填項",
+      "emailInvalid": "請輸入有效的電子郵件地址",
+      "passwordRequired": "密碼是必填項",
+      "passwordMin": "密碼至少需要6個字符",
+      "codeInvalid": "請輸入有效的驗證碼"
+    },
+    "toasts": {
+      "loginSuccess": {
+        "title": "登錄成功",
+        "desc": "歡迎回來！"
+      },
+      "loginFailed": {
+        "title": "登錄失敗",
+        "descEmailPassword": "電子郵件或密碼不正確",
+        "descCode": "驗證碼不正確"
+      },
+      "codeSent": {
+        "title": "驗證碼已發送",
+        "desc": "請檢查您的電子郵件"
+      },
+      "sendFailed": {
+        "title": "發送失敗",
+        "desc": "無法發送驗證碼"
+      },
+      "networkError": "網絡錯誤，請稍後重試"
+    }
+  },
+  "signUp": {
+    "title": "創建帳戶",
+    "subtitle": "加入 INNOX，開始您的投資之旅",
+    "info": {
+      "inviteNotice": "需要邀請碼才能註冊"
+    },
+    "form": {
+      "firstName": {
+        "label": "名字",
+        "placeholder": "輸入您的名字"
+      },
+      "lastName": {
+        "label": "姓氏",
+        "placeholder": "輸入您的姓氏"
+      },
+      "email": {
+        "label": "電子郵件",
+        "placeholder": "輸入您的電子郵件"
+      },
+      "companyName": {
+        "label": "公司名稱",
+        "placeholder": "輸入您的公司名稱"
+      },
+      "inviteCode": {
+        "label": "邀請碼",
+        "placeholder": "輸入邀請碼"
+      },
+      "password": {
+        "label": "密碼",
+        "placeholder": "創建密碼"
+      },
+      "confirmPassword": {
+        "label": "確認密碼",
+        "placeholder": "再次輸入密碼"
+      }
+    },
+    "actions": {
+      "createAccount": "創建帳戶",
+      "registering": "註冊中..."
+    },
+    "login": {
+      "prompt": "已有帳戶？",
+      "link": "立即登錄"
+    },
+    "terms": {
+      "prefix": "我同意",
+      "terms": "服務條款",
+      "and": "和",
+      "privacy": "隱私政策"
+    },
+    "notes": {
+      "title": "重要說明",
+      "invite": "需要有效的邀請碼才能註冊",
+      "getInvite": "邀請碼通常由現有用戶或管理員提供",
+      "company": "公司名稱將用於帳戶驗證",
+      "inherit": "註冊後將繼承邀請人的權限設置"
+    },
+    "errors": {
+      "firstName": "名字是必填項",
+      "lastName": "姓氏是必填項",
+      "emailRequired": "電子郵件是必填項",
+      "emailInvalid": "請輸入有效的電子郵件地址",
+      "passwordRequired": "密碼是必填項",
+      "passwordMin": "密碼至少需要6個字符",
+      "confirmPasswordRequired": "確認密碼是必填項",
+      "passwordMismatch": "兩次輸入的密碼不一致",
+      "inviteCodeRequired": "邀請碼是必填項",
+      "companyNameRequired": "公司名稱是必填項",
+      "agreeToTerms": "請同意服務條款和隱私政策"
+    },
+    "toasts": {
+      "registerSuccess": {
+        "title": "註冊成功",
+        "desc": "歡迎加入 INNOX！"
+      },
+      "registerFailed": {
+        "title": "註冊失敗",
+        "desc": "無法創建帳戶"
+      },
+      "networkError": "網絡錯誤，請稍後重試"
+    }
+  },
+  "forgotPassword": {
+    "title": "忘記密碼",
+    "subtitle": "輸入您的電子郵件地址，我們將發送密碼重置鏈接到您的郵箱",
+    "submitted": {
+      "title": "重置鏈接已發送",
+      "desc": "我們已向 {email} 發送了密碼重置鏈接。請檢查您的電子郵件並點擊鏈接重置密碼。"
+    },
+    "form": {
+      "email": {
+        "label": "電子郵件地址",
+        "placeholder": "輸入您的電子郵件地址"
+      }
+    },
+    "actions": {
+      "sendReset": "發送重置鏈接",
+      "sending": "發送中...",
+      "backToLogin": "返回登錄",
+      "resend": "重新發送"
+    },
+    "errors": {
+      "emailRequired": "電子郵件地址是必填項",
+      "emailInvalid": "請輸入有效的電子郵件地址"
+    },
+    "toasts": {
+      "sent": {
+        "title": "重置鏈接已發送",
+        "desc": "請檢查您的電子郵件"
+      },
+      "failed": {
+        "title": "發送失敗",
+        "desc": "無法發送密碼重置鏈接"
+      },
+      "networkError": "網絡錯誤，請稍後重試"
+    }
+  }
+} 

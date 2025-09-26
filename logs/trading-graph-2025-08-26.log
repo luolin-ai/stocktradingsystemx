@@ -1,0 +1,122 @@
+[2025-08-26T12:13:16.222Z] [tr_mesibqd9_cob5iy] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:13:16.227Z] [tr_mesibqd9_cob5iy] PARSE trades=12
+[2025-08-26T12:13:16.230Z] [tr_mesibqd9_cob5iy] WRITER start
+[2025-08-26T12:13:16.231Z] [tr_mesibqd9_cob5iy] INDICATORS symbols=3
+[2025-08-26T12:13:16.255Z] [tr_mesibqd9_cob5iy] COMMENTARY start
+[2025-08-26T12:13:30.738Z] [tr_mesi5amu_y9cq0v] PUBLISH end 267467ms htmlLen=28467
+[2025-08-26T12:13:30.743Z] [tr_mesi5amu_y9cq0v] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-tr_mesi5amu_y9cq0v.html url=/reports/cards/_-tr_mesi5amu_y9cq0v.html
+[2025-08-26T12:13:30.744Z] [tr_mesi5amu_y9cq0v] DONE ok
+[2025-08-26T12:13:34.294Z] [tr_mesibqd9_cob5iy] COMMENTARY end 18038ms len=810
+[2025-08-26T12:14:00.896Z] [tr_mesibqd9_cob5iy] WRITER end 44666ms len=3071
+[2025-08-26T12:14:00.899Z] [tr_mesibqd9_cob5iy] CHARTS total=10 closedTrades=5 equityPts=5
+[2025-08-26T12:14:00.900Z] [tr_mesibqd9_cob5iy] PUBLISH start
+[2025-08-26T12:18:23.139Z] [tr_mesiib6q_tuqdjo] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:18:23.141Z] [tr_mesiib6q_tuqdjo] PARSE trades=12
+[2025-08-26T12:18:23.141Z] [tr_mesiib6q_tuqdjo] WRITER start
+[2025-08-26T12:18:23.142Z] [tr_mesiib6q_tuqdjo] INDICATORS symbols=3
+[2025-08-26T12:18:23.167Z] [tr_mesiib6q_tuqdjo] COMMENTARY start
+[2025-08-26T12:18:38.211Z] [tr_mesiib6q_tuqdjo] COMMENTARY end 15044ms len=868
+[2025-08-26T12:18:49.398Z] [tr_mesibqd9_cob5iy] PUBLISH end 288498ms htmlLen=31539
+[2025-08-26T12:18:49.403Z] [tr_mesibqd9_cob5iy] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-tr_mesibqd9_cob5iy.html url=/reports/cards/_-tr_mesibqd9_cob5iy.html
+[2025-08-26T12:18:49.404Z] [tr_mesibqd9_cob5iy] DONE ok
+[2025-08-26T12:19:33.218Z] [tr_mesiib6q_tuqdjo] WRITER end 70077ms len=2951
+[2025-08-26T12:19:33.231Z] [tr_mesiib6q_tuqdjo] CHARTS total=10 closedTrades=5 equityPts=5
+[2025-08-26T12:19:33.234Z] [tr_mesiib6q_tuqdjo] PUBLISH start
+[2025-08-26T12:21:26.939Z] [tr_mesim90b_x571vk] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:21:26.941Z] [tr_mesim90b_x571vk] PARSE trades=12
+[2025-08-26T12:21:26.942Z] [tr_mesim90b_x571vk] WRITER start
+[2025-08-26T12:21:26.942Z] [tr_mesim90b_x571vk] INDICATORS symbols=3
+[2025-08-26T12:21:26.963Z] [tr_mesim90b_x571vk] COMMENTARY start
+[2025-08-26T12:21:49.664Z] [tr_mesim90b_x571vk] COMMENTARY end 22700ms len=1004
+[2025-08-26T12:22:21.725Z] [tr_mesim90b_x571vk] WRITER end 54783ms len=2893
+[2025-08-26T12:22:21.728Z] [tr_mesim90b_x571vk] CHARTS total=10 closedTrades=5 equityPts=5
+[2025-08-26T12:22:21.728Z] [tr_mesim90b_x571vk] PUBLISH start
+[2025-08-26T12:23:29.326Z] [tr_mesiovfx_29wrdz] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:23:29.328Z] [tr_mesiovfx_29wrdz] PARSE trades=12
+[2025-08-26T12:23:29.329Z] [tr_mesiovfx_29wrdz] WRITER start
+[2025-08-26T12:23:29.329Z] [tr_mesiovfx_29wrdz] INDICATORS symbols=3
+[2025-08-26T12:23:29.349Z] [tr_mesiovfx_29wrdz] COMMENTARY start
+[2025-08-26T12:23:53.933Z] [tr_mesiovfx_29wrdz] COMMENTARY end 24583ms len=951
+[2025-08-26T12:24:10.272Z] [tr_mesiib6q_tuqdjo] PUBLISH end 277035ms htmlLen=30145
+[2025-08-26T12:24:10.278Z] [tr_mesiib6q_tuqdjo] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-tr_mesiib6q_tuqdjo.html url=/reports/cards/_-tr_mesiib6q_tuqdjo.html
+[2025-08-26T12:24:10.279Z] [tr_mesiib6q_tuqdjo] DONE ok
+[2025-08-26T12:24:29.365Z] [tr_mesiovfx_29wrdz] ERROR WRITER Request timed out.
+[2025-08-26T12:26:25.085Z] [3kc3ffmesisel5] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:26:25.087Z] [3kc3ffmesisel5] PARSE trades=12
+[2025-08-26T12:26:25.088Z] [3kc3ffmesisel5] WRITER start
+[2025-08-26T12:26:25.088Z] [3kc3ffmesisel5] INDICATORS symbols=3
+[2025-08-26T12:26:25.109Z] [3kc3ffmesisel5] COMMENTARY start
+[2025-08-26T12:26:44.925Z] [tr_mesim90b_x571vk] PUBLISH end 263196ms htmlLen=35318
+[2025-08-26T12:26:44.928Z] [tr_mesim90b_x571vk] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-tr_mesim90b_x571vk.html url=/reports/cards/_-tr_mesim90b_x571vk.html
+[2025-08-26T12:26:44.928Z] [tr_mesim90b_x571vk] DONE ok
+[2025-08-26T12:26:50.371Z] [3kc3ffmesisel5] COMMENTARY end 25261ms len=1167
+[2025-08-26T12:27:24.245Z] [3kc3ffmesisel5] WRITER end 59157ms len=3290
+[2025-08-26T12:27:24.249Z] [3kc3ffmesisel5] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:27:24.250Z] [3kc3ffmesisel5] PUBLISH start
+[2025-08-26T12:28:24.281Z] [3kc3ffmesisel5] ERROR PUBLISH Request timed out.
+[2025-08-26T12:29:17.276Z] [lc470imesiw3ln] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:29:17.278Z] [lc470imesiw3ln] PARSE trades=12
+[2025-08-26T12:30:02.298Z] [lc470imesiw3ln] TIMEOUT WRITER 45000ms
+[2025-08-26T12:30:02.298Z] [lc470imesiw3ln] TIMEOUT WRITER 45000ms, fallback
+[2025-08-26T12:30:02.301Z] [lc470imesiw3ln] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:30:02.302Z] [lc470imesiw3ln] PUBLISH start
+[2025-08-26T12:30:45.345Z] [504liwmesixylc] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:30:45.347Z] [504liwmesixylc] PARSE trades=12
+[2025-08-26T12:31:05.954Z] [1h6wuumesiyj1i] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:31:05.956Z] [1h6wuumesiyj1i] PARSE trades=12
+[2025-08-26T12:31:30.362Z] [504liwmesixylc] TIMEOUT WRITER 45000ms, fallback
+[2025-08-26T12:31:30.362Z] [504liwmesixylc] TIMEOUT WRITER 45000ms
+[2025-08-26T12:31:30.365Z] [504liwmesixylc] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:31:30.366Z] [504liwmesixylc] PUBLISH start
+[2025-08-26T12:31:50.967Z] [1h6wuumesiyj1i] TIMEOUT WRITER 45000ms, fallback
+[2025-08-26T12:31:50.966Z] [1h6wuumesiyj1i] TIMEOUT WRITER 45000ms
+[2025-08-26T12:31:50.971Z] [1h6wuumesiyj1i] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:31:50.972Z] [1h6wuumesiyj1i] PUBLISH start
+[2025-08-26T12:32:15.381Z] [504liwmesixylc] TIMEOUT PUBLISH 45000ms
+[2025-08-26T12:32:15.381Z] [504liwmesixylc] TIMEOUT PUBLISH 45000ms, fallback
+[2025-08-26T12:32:15.383Z] [504liwmesixylc] PUBLISH end htmlLen=6047
+[2025-08-26T12:32:15.385Z] [504liwmesixylc] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-504liwmesixylc.html url=/reports/cards/_-504liwmesixylc.html
+[2025-08-26T12:32:15.385Z] [504liwmesixylc] DONE ok
+[2025-08-26T12:32:35.983Z] [1h6wuumesiyj1i] TIMEOUT PUBLISH 45000ms
+[2025-08-26T12:32:35.983Z] [1h6wuumesiyj1i] TIMEOUT PUBLISH 45000ms, fallback
+[2025-08-26T12:32:35.984Z] [1h6wuumesiyj1i] PUBLISH end htmlLen=6174
+[2025-08-26T12:32:35.985Z] [1h6wuumesiyj1i] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-1h6wuumesiyj1i.html url=/reports/cards/_-1h6wuumesiyj1i.html
+[2025-08-26T12:32:35.986Z] [1h6wuumesiyj1i] DONE ok
+[2025-08-26T12:34:34.024Z] [nrvrlnmesj2y20] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:34:34.026Z] [nrvrlnmesj2y20] PARSE trades=12
+[2025-08-26T12:35:11.443Z] [nrvrlnmesj2y20] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:35:11.446Z] [nrvrlnmesj2y20] PUBLISH start
+[2025-08-26T12:35:56.464Z] [nrvrlnmesj2y20] TIMEOUT PUBLISH 45000ms, fallback
+[2025-08-26T12:35:56.464Z] [nrvrlnmesj2y20] TIMEOUT PUBLISH 45000ms
+[2025-08-26T12:35:56.465Z] [nrvrlnmesj2y20] PUBLISH end htmlLen=7131
+[2025-08-26T12:35:56.467Z] [nrvrlnmesj2y20] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-nrvrlnmesj2y20.html url=/reports/cards/_-nrvrlnmesj2y20.html
+[2025-08-26T12:35:56.468Z] [nrvrlnmesj2y20] DONE ok
+[2025-08-26T12:38:53.686Z] [6jw33fmesj8ekl] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:38:53.688Z] [6jw33fmesj8ekl] PARSE trades=12
+[2025-08-26T12:39:53.722Z] [6jw33fmesj8ekl] ERROR parallel Request timed out.
+[2025-08-26T12:39:53.725Z] [6jw33fmesj8ekl] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:39:53.726Z] [6jw33fmesj8ekl] PUBLISH start
+[2025-08-26T12:41:28.181Z] [31bztomesjbtcd] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:41:28.184Z] [31bztomesjbtcd] PARSE trades=12
+[2025-08-26T12:42:05.030Z] [31bztomesjbtcd] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:42:05.031Z] [31bztomesjbtcd] PUBLISH start
+[2025-08-26T12:45:59.261Z] [cg9xtamesjhliz] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:45:59.263Z] [cg9xtamesjhliz] PARSE trades=12
+[2025-08-26T12:46:39.827Z] [cg9xtamesjhliz] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:46:39.829Z] [cg9xtamesjhliz] PUBLISH start
+[2025-08-26T12:48:29.839Z] [cg9xtamesjhliz] TIMEOUT PUBLISH1 110000ms
+[2025-08-26T12:49:14.851Z] [cg9xtamesjhliz] TIMEOUT PUBLISH2 45000ms
+[2025-08-26T12:49:14.852Z] [cg9xtamesjhliz] PUBLISH fallback template
+[2025-08-26T12:49:14.852Z] [cg9xtamesjhliz] PUBLISH end htmlLen=13103
+[2025-08-26T12:49:14.854Z] [cg9xtamesjhliz] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-cg9xtamesjhliz.html url=/reports/cards/_-cg9xtamesjhliz.html
+[2025-08-26T12:49:14.855Z] [cg9xtamesjhliz] DONE ok
+[2025-08-26T12:54:46.371Z] [rkiqx3mesjsvfp] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-26T12:54:46.374Z] [rkiqx3mesjsvfp] PARSE trades=12
+[2025-08-26T12:55:34.736Z] [rkiqx3mesjsvfp] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-26T12:55:34.737Z] [rkiqx3mesjsvfp] PUBLISH start
+[2025-08-26T12:57:24.751Z] [rkiqx3mesjsvfp] TIMEOUT PUBLISH1 110000ms
+[2025-08-26T12:58:09.767Z] [rkiqx3mesjsvfp] TIMEOUT PUBLISH2 45000ms
+[2025-08-26T12:58:09.772Z] [rkiqx3mesjsvfp] PUBLISH fallback template
+[2025-08-26T12:58:09.775Z] [rkiqx3mesjsvfp] PUBLISH end htmlLen=12963
+[2025-08-26T12:58:09.787Z] [rkiqx3mesjsvfp] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-rkiqx3mesjsvfp.html url=/reports/cards/_-rkiqx3mesjsvfp.html
+[2025-08-26T12:58:09.790Z] [rkiqx3mesjsvfp] DONE ok

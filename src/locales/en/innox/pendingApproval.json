@@ -1,0 +1,7 @@
+{
+  "title": "Your account is pending administrator approval",
+  "description": "Your account status is currently 'Pending approval'. Please contact an administrator to complete the review before continuing.",
+  "hint": "If you have already submitted a request, please wait patiently, or click 'Refresh status' later to check again.",
+  "refresh": "Refresh status",
+  "logout": "Sign out"
+} 

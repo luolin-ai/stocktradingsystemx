@@ -1,0 +1,67 @@
+{
+    "title": "INNOX",
+    "messages": {
+      "logoutSuccess": "已登出",
+      "logoutConfirm": "您已成功登出",
+      "actionRequired": "需要您采取操作",
+      "awaitingApproval": "您的账户正在等待管理员审批。",
+      "verifyEmail": "请先验证您的邮箱地址。",
+      "renewMembership": "请续费或升级您的会员以继续使用。",
+      "membershipExpiredTitle": "会员已过期"
+    },
+    "dashboard": {
+    "welcome": "欢迎使用 INNOX AI",
+    "subtitle": "您的智能AI助手，为您提供全方位的分析和支持",
+    "stats": {
+    "totalUsers": "总用户",
+    "activeSessions": "活跃会话",
+    "responseTime": "响应时间",
+    "accuracy": "准确率"
+    },
+    "quickActions": {
+    "title": "快速操作",
+    "description": "开始使用INNOX AI的各种功能，包括数据分析、图表生成、智能筛选等。"
+    }
+    },
+    "trading": {
+    "title": "交易",
+    "subtitle": "具有实时数据和分析的高级交易平台"
+    },
+    "analysis": {
+    "title": "数据分析",
+    "subtitle": "深入分析您的数据，获得有价值的洞察",
+    "startAnalysisButton": "开始分析",
+    "tools": {
+    "userBehavior": {"title": "用户行为分析", "description": "分析用户使用模式和偏好"},
+    "performanceTrends": {"title": "性能趋势", "description": "监控系统性能和响应时间"},
+    "dataInsights": {"title": "数据洞察", "description": "深度数据分析和可视化"},
+    "anomalyDetection": {"title": "异常检测", "description": "识别异常模式和潜在问题"}
+    },
+    "quickAnalysis": {"title": "快速分析", "description": "选择您要分析的数据类型，我们将为您生成详细的报告和可视化图表。"}
+    },
+    "charting": {"title": "图表", "subtitle": "强大的图表工具，可视化市场趋势"},
+    "screener": {"title": "筛选器", "subtitle": "根据自定义条件筛选股票"},
+    "settings": {"title": "设置", "subtitle": "配置您的账户和应用程序首选项"},
+    "resources": {"title": "资源", "subtitle": "教育材料和资源，提升您的知识"},
+    "userManagement": {"title": "用户管理", "subtitle": "管理用户及其权限"},
+    "copilot": {"title": "智能助手", "subtitle": "您的AI助手，提供市场洞察和分析"},
+    "theme": {
+      "title": "主题配置",
+      "colorTheme": "主题色",
+      "colors": {
+        "purple": "紫色",
+        "green": "绿色",
+        "orange": "橙色",
+        "red": "红色",
+        "blue": "蓝色",
+        "teal": "青色"
+      },
+      "backgroundContrast": "背景对比度",
+      "contrast": {"default": "默认", "high": "高对比"},
+      "sidebarMode": "侧边栏模式",
+      "sidebar": {"expanded": "展开", "collapsed": "收起"},
+      "displayMode": "显示模式",
+      "display": {"lightMode": "切换为浅色模式", "darkMode": "切换为深色模式"},
+      "resetTheme": "重置主题"
+    }
+}

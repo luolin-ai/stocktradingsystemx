@@ -1,0 +1,41 @@
+{
+  "input": { "placeholder": "Enter your financial question (Press Ctrl+Enter to start)" },
+  "actions": { "run": "Multi-agent Analysis", "refresh": "Refresh History" },
+  "recommended": { "label": "Recommended prompts:" },
+  "hint": { "supervisorMode": "Default to 'Multi-agent collaboration' mode: Supervisor decision → Retrieval/Structured query → Return/Risk analysis → Writing and review. Supports web search and tool calls." },
+  "flow": { "title": "Multi-agent Collaboration Flow" },
+  "console": { "title": "Multi-Agent Console" },
+  "tokens": { "total": "TOKENS", "promptAbbr": "P", "completionAbbr": "C" },
+  "examples": { "default": "Default Example", "hsi": "0700.HK", "spyVsQqq": "SPY vs QQQ", "byd": "1211.HK", "mi": "1810.HK" },
+  "suggestions": [
+    { "label": "Default Example", "value": "Please analyze Tencent Holdings (0700.HK) investment value over next year, including valuation, risks, key drivers and sources." },
+    { "label": "0700.HK", "value": "Please analyze Tencent Holdings (0700.HK) investment value over next year, including valuation, risks, key drivers and sources." },
+    { "label": "SPY vs QQQ", "value": "Compare SPY vs QQQ for last 3 years: return, drawdown, Sharpe. Provide advice and rationale." },
+    { "label": "1211.HK", "value": "Evaluate BYD (1211.HK) current valuation reasonableness, list key assumptions, sensitivity and risks." },
+    { "label": "1810.HK", "value": "Summarize Xiaomi (1810.HK) latest quarterly results highlights, segment performance and risk reminders, with sources." }
+  ],
+  "config": {
+    "title": "Analysis Config",
+    "range": "Range",
+    "interval": "Interval",
+    "supervisor": "Use Supervisor",
+    "maxTurns": "Max Turns",
+    "maxSteps": "Max Steps"
+  },
+  "currentJob": {
+    "title": "Current Job",
+    "step": "Step",
+    "viewLatest": "View Latest Report",
+    "idle": "Not started"
+  },
+  "history": {
+    "title": "History",
+    "preview": "Preview",
+    "newTab": "New Tab",
+    "none": "No history reports",
+    "page": "Page {{page}}",
+    "prev": "Prev",
+    "next": "Next",
+    "table": { "time": "Time", "title": "Title", "actions": "Actions" }
+  }
+} 

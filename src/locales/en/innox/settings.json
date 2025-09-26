@@ -1,0 +1,100 @@
+{
+  "title": "System Settings",
+  "subtitle": "Customize your INNOX AI experience and preferences",
+  "sections": {
+    "profile": {
+      "title": "Profile",
+      "description": "Manage your personal information and account settings",
+      "configure": "Configure"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Configure notification preferences and alert methods",
+      "configure": "Configure"
+    },
+    "security": {
+      "title": "Security",
+      "description": "Manage passwords, two-factor authentication and security options",
+      "configure": "Configure"
+    },
+    "appearance": {
+      "title": "Appearance",
+      "description": "Customize interface themes and display options",
+      "configure": "Configure"
+    },
+    "language": {
+      "title": "Language",
+      "description": "Choose interface language and regional settings",
+      "configure": "Configure"
+    }
+  },
+  "notifications": {
+    "title": "Notification Settings",
+    "email": "Email Notifications",
+    "push": "Push Notifications",
+    "sms": "SMS Notifications"
+  },
+  "appearance": {
+    "title": "Appearance Settings",
+    "themeMode": "Theme Mode",
+    "themes": {
+      "light": "Light",
+      "dark": "Dark",
+      "auto": "System"
+    },
+    "contrast": {
+      "default": "Default",
+      "high": "High Contrast"
+    },
+    "brandColor": "Brand Color",
+    "sidebar": { "expanded": "Expanded", "collapsed": "Collapsed" },
+    "apply": "Apply",
+    "reset": "Reset"
+  },
+  "languagePanel": {
+    "title": "Language",
+    "current": "Current Language",
+    "select": "Select Language",
+    "options": { "zhCN": "Simplified Chinese", "zhHK": "Traditional Chinese (HK)", "en": "English" },
+    "save": "Save"
+  },
+  "account": {
+    "title": "Account Information",
+    "type": "Account Type",
+    "registrationDate": "Registration Date",
+    "lastLogin": "Last Login",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "companyName": "Company",
+    "phone": "Phone",
+    "status": { "active": "Active", "pending": "Pending", "expired": "Expired" },
+    "types": { "standard": "Standard User" }
+  },
+  "security": {
+    "title": "Security",
+    "oldPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm New Password"
+  },
+  "actions": { "save": "Save" },
+  "tasks": {
+    "title": "My Report Tasks",
+    "recent": "Tasks in Last 7 Days",
+    "total": "Total Tasks",
+    "empty": "No tasks yet",
+    "viewAll": "Go to Analysis",
+    "columns": {
+      "symbol": "Symbol",
+      "status": "Status",
+      "createdAt": "Created At",
+      "output": "Output"
+    },
+    "status": {
+      "queued": "Queued",
+      "running": "Running",
+      "succeeded": "Succeeded",
+      "failed": "Failed",
+      "canceled": "Canceled"
+    }
+  }
+} 

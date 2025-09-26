@@ -1,0 +1,11 @@
+{
+  "title": "用户管理",
+  "subtitle": "管理系统用户、权限和账户状态",
+  "statistics": {"totalUsers": "总用户数", "activeUsers": "活跃用户", "admins": "管理员", "moderators": "版主"},
+  "search": {"placeholder": "搜索用户...", "selectRole": "选择角色", "addUser": "添加用户"},
+  "userList": {"title": "用户列表", "columns": {"user": "用户", "role": "角色", "status": "状态", "lastLogin": "最后登录", "actions": "操作"}},
+  "roles": {"all": "所有角色", "admin": "管理员", "moderator": "版主", "user": "用户"},
+  "status": {"active": "活跃", "inactive": "非活跃"},
+  "actions": {"view": "查看", "edit": "编辑", "delete": "删除", "viewDetails": "查看详情", "editUser": "编辑用户", "deleteUser": "删除用户"},
+  "modal": {"addUser": {"title": "添加新用户", "username": "用户名", "email": "邮箱", "role": "角色", "cancel": "取消", "add": "添加用户"}}
+} 

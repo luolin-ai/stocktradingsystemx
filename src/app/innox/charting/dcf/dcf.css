@@ -1,0 +1,30 @@
+/* DCF page scoped theme */
+.dcf-container .md-review h2 { font-size: 20px; margin-top: 1.2rem; }
+.dcf-container .md-review h3 { font-size: 16px; margin-top: 1rem; }
+
+/* Hero banner */
+.dcf-hero {
+  background: linear-gradient(90deg, #2B195E 0%, #7A2FF6 55%, #7C3AED 100%);
+  height: 56px;
+  border-radius: 14px;
+}
+
+.dcf-chartbox {
+  margin: 14px 0;
+  padding: 12px 12px 8px 12px;
+  border: 1px solid rgba(148,163,184,.35);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(15,23,42,.02), rgba(15,23,42,.04));
+}
+[data-theme='dark'] .dcf-chartbox {
+  border-color: rgba(148,163,184,.25);
+  background: linear-gradient(180deg, rgba(2,6,23,.35), rgba(2,6,23,.2));
+}
+
+.dcf-container .md-review table { border-radius: 12px; overflow: hidden; }
+.dcf-container .md-review blockquote { border-left-color: #60A5FA; }
+
+/* Prevent large empty space at the end when markdown contains many blank lines */
+.dcf-container .md-review p:empty { display: none; }
+.dcf-container .md-review { overflow: visible; }
+.dcf-container .md-review > *:last-child { margin-bottom: 0 !important; } 

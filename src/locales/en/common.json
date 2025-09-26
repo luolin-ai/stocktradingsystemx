@@ -1,0 +1,765 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "delete": "Delete",
+      "edit": "Edit",
+      "view": "View",
+      "close": "Close",
+      "back": "Back",
+      "next": "Next"
+    },
+    "messages": {
+      "success": "Success",
+      "error": "Error",
+      "warning": "Warning",
+      "info": "Information",
+      "loading": "Loading...",
+      "confirmDelete": "Are you sure you want to delete this item?",
+      "noData": "No data available"
+    },
+    "navigation": {
+      "home": "Home",
+      "dashboard": "Dashboard",
+      "settings": "Settings",
+      "profile": "Profile",
+      "logout": "Logout",
+      "login": "Login",
+      "register": "Register",
+      "analysis": "Analysis",
+      "charting": "Charting",
+      "screener": "Screener",
+      "copilot": "AI Copilot",
+      "trading": "Trading"
+    },
+    "unit": {
+      "kb": "KB",
+      "percent": "%"
+    },
+    "convertFailed": "Convert failed",
+    "dragToUpload": "Drag PDF here or click to select",
+    "dropHere": "Release to upload"
+  },
+  "innox": {
+    "dashboard": {
+      "description": "Comprehensively monitor your portfolio performance and view key metrics and market dynamics at a glance."
+    },
+    "analysis": {
+      "description": "Deeply analyze market trends and individual stock performance to discover potential investment opportunities."
+    },
+    "charting": {
+      "description": "Use professional-grade charting tools for technical analysis and market forecasting."
+    },
+    "screener": {
+      "description": "Filter stocks based on custom criteria to quickly find investments that match your strategy."
+    },
+    "copilot": {
+      "description": "AI assistant provides personalized investment recommendations and market insights."
+    },
+    "trading": {
+      "description": "Execute trades efficiently with support for multiple order types and strategies."
+    },
+    "hero": {
+      "title": "Invest smarter with",
+      "highlight": "INNOX",
+      "subtitle": "An AI-powered investing and trading platform to help you see the market faster and decide with confidence."
+    },
+    "stats": {
+      "users": "Users",
+      "trades": "Trades",
+      "markets": "Markets",
+      "accuracy": "Accuracy"
+    },
+    "features": {
+      "accurate": {
+        "title": "High-accuracy signals & insights",
+        "description": "Combine multi-dimensional data and models to provide actionable views and risk alerts."
+      },
+      "ai": {
+        "title": "Real-time AI assistance",
+        "description": "Get research conclusions, generate strategies and reports via conversation to boost efficiency."
+      },
+      "beyond": {
+        "title": "Beyond data experience",
+        "description": "Integrated charts, screener, research and trading for a one-stop workflow."
+      },
+      "tryIt": "Try these examples",
+      "example1": "Compare AAPL vs MSFT performance over the last year and explain",
+      "example2": "Find healthcare companies with market cap > $50B and improving net margin",
+      "example3": "Evaluate if 0700.HK valuation is reasonable based on financials"
+    },
+    "platform": {
+      "tagline": "INNOX Platform",
+      "title": "A complete suite of trading tools",
+      "description": "INNOX provides powerful tools to analyze markets, execute trades and optimize portfolios.",
+      "feature1": { "title": "Speed", "description": "Millisecond interactions and instant feedback for critical actions." },
+      "feature2": { "title": "Security", "description": "Strict security and access control to protect your data and funds." },
+      "feature3": { "title": "AI Capability", "description": "Native AI research and copilot to enhance decision-making and automation." }
+    },
+    "testimonials": {
+      "title": "What users say",
+      "subtitle": "Feedback and stories from real users",
+      "quote1": "INNOX significantly shortened my research time.",
+      "name1": "Mr. Chen",
+      "position1": "Senior Trader",
+      "quote2": "The indicators and charting feel great, and the sources are reliable.",
+      "name2": "Ms. Wang",
+      "position2": "Portfolio Manager",
+      "quote3": "The AI copilot is very helpful for generating research reports.",
+      "name3": "Mr. Liu",
+      "position3": "Analyst",
+      "leverage": "Leverage INNOX for more with less",
+      "serving": { "title": "Serving Globally", "description": "We serve investors and teams worldwide" },
+      "quality": { "title": "Quality Assured", "description": "Curated data and stable foundation ensure experience" },
+      "trusted": { "title": "Trusted", "description": "Trusted by professional users and teams" },
+      "backed": { "title": "Professionally Backed", "description": "Backed by professional research and engineering" },
+      "security": { "title": "Security & Compliance", "description": "Privacy and compliance first to safeguard assets" }
+    },
+    "cta": {
+      "title": "Get started with INNOX now",
+      "subtitle": "Sign up for free and experience an AI-powered investing workflow.",
+      "button": "Get Started",
+      "getStarted": "Get Started",
+      "liveDashboard": "Open Dashboard"
+    },
+    "footer": {
+      "termsOfService": "Terms of Service",
+      "privacyPolicy": "Privacy Policy"
+    }
+  },
+  "screener": {
+    "title": "Stock Screener",
+    "subtitle": "Filter stocks based on custom criteria to quickly find targets that match your investment strategy",
+      "aiQuery": "AI Smart Screening",
+      "aiQueryDesc": "Describe the stock characteristics you want in natural language, AI will automatically set screening conditions",
+      "aiQueryPlaceholder": "e.g., US tech stocks with market cap over $10B",
+      "runAIQuery": "Run AI Screening",
+      "processing": "Processing",
+      "smart": "Smart",
+      "suggestedQueries": "Common Query Examples:",
+      "suggestedQuery1": "US tech stocks with market cap over $10B",
+      "suggestedQuery2": "High dividend yield stocks",
+      "suggestedQuery3": "Low P/E growth stocks",
+      "suggestedQuery4": "Large cap bank stocks",
+      "suggestedQuery5": "New energy related stocks",
+      "aiTip": "💡 Tip: AI will intelligently parse your requirements and automatically set the most suitable screening conditions",
+      "filters": {
+        "title": "Screening Filters",
+        "basicFilters": "Basic Filters",
+        "country": "Country/Region",
+        "industry": "Industry",
+        "exchange": "Exchange",
+        "selectCountry": "Select Country/Region",
+        "selectIndustry": "Select Industry",
+        "selectExchange": "Select Exchange",
+        "selected": "Selected",
+        "excludeSelected": "Exclude Selected",
+        "excludeTip": "💡 Tip: Using exclude mode can exclude specific conditions for more precise screening results"
+      },
+      "controls": {
+      "showFilters": "Show Filters",
+      "hideFilters": "Hide Filters",
+      "reset": "Reset",
+      "runScreener": "Run Screener",
+      "save": "Save Screener",
+      "export": "Export Data",
+      "basicTable": "Basic Table",
+      "advancedTable": "Advanced Table"
+      },
+      "metrics": {
+        "title": "Financial Metrics Filter",
+        "selectedMetrics": "Selected Metrics",
+        "addMetrics": "Add Metrics",
+        "availableMetrics": "available",
+        "resetAllMetrics": "Reset All Metrics",
+        "dragTip": "💡 Tip: Drag metric cards to adjust display order, value ranges will automatically apply to screening conditions"
+      },
+      "table": {
+      "ticker": "Ticker",
+      "companyName": "Company Name",
+      "country": "Country",
+      "industry": "Industry",
+      "marketCap": "Market Cap",
+      "stockPrice": "Stock Price",
+      "peRatio": "P/E Ratio",
+      "pbRatio": "P/B Ratio",
+      "dividendYield": "Dividend Yield",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "addToWatchlist": "Add to Watchlist",
+      "visitWebsite": "Visit Website",
+      "showing": "Showing",
+      "records": "records",
+      "of": "of",
+      "realTimeData": "Real-time Data",
+      "lastUpdate": "Last Update"
+    },
+    "stats": {
+      "filterResults": "Filter Results",
+      "realTimeUpdate": "Real-time Update",
+      "activeFilters": "Active Filters",
+      "conditionCount": "Condition Count",
+      "avgMarketCap": "Average Market Cap",
+      "billionUSD": "Billion USD"
+    },
+    "messages": {
+        "screeningComplete": "Screening Complete",
+        "foundStocks": "Found {count} stocks",
+        "screeningFailed": "Screening Failed",
+        "checkFilters": "Please check filter criteria",
+        "aiScreeningComplete": "AI Screening Complete",
+        "aiFiltersSet": "AI has set filter criteria",
+        "aiQueryFailed": "AI Query Failed",
+        "retryOrManual": "Please retry or set manually",
+        "addedToWatchlist": "Added to Watchlist",
+        "removedFromWatchlist": "Removed from Watchlist",
+        "viewingDetails": "Viewing details for {ticker}",
+        "screeningData": "Screening Data",
+        "noDataFound": "No data found",
+        "enterQuery": "Please enter a query",
+        "describeStockFeatures": "Please describe the stock features you want"
+      },
+    "modal": {
+      "save": {
+        "title": "Save Screener",
+        "name": "Name",
+        "namePlaceholder": "Enter screener name",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter screener description",
+        "saveTip": "Save for future use",
+        "saving": "Saving...",
+        "enterName": "Please enter screener name",
+        "saveSuccess": "Save Success",
+        "savedMessage": "Screener saved",
+        "saveFailed": "Save Failed",
+        "retryMessage": "Please retry"
+      },
+      "export": {
+        "title": "Export Data",
+        "format": "Export Format",
+        "selectFields": "Select Export Fields",
+        "exportInfo": "Export Information",
+        "recordCount": "Record Count: {count}",
+        "fieldCount": "Field Count: {count}",
+        "exporting": "Exporting...",
+        "noDataToExport": "No data to export",
+        "exportSuccess": "Export Success",
+        "exportedRecords": "Exported {count} records",
+        "exportFailed": "Export Failed",
+        "excelFeature": "Excel feature requires Pro version"
+      }
+    }
+  },
+  "trading": {
+    "title": "Trading Analysis",
+    "subtitle": "Analyze your trading performance and gain valuable insights",
+    "views": {
+      "overview": "Overview",
+      "detailed": "Detailed",
+      "winLoss": "Win/Loss",
+      "drawdown": "Drawdown",
+      "compare": "Compare",
+      "tagBreakdown": "Tag Breakdown",
+      "advanced": "Advanced"
+    },
+    "filters": {
+      "symbol": "Symbol",
+      "tag": "Tag",
+      "side": "Side",
+      "period": "Period",
+      "custom": "Custom",
+      "apply": "Apply"
+    },
+    "import": {
+      "title": "Import Data"
+    },
+    "sidebar": {
+      "title": "Report Configuration",
+      "reportConfig": "Report Config",
+      "pnlType": "P&L Type",
+      "total": "Total",
+      "viewMode": "View Mode",
+      "currency": "Currency",
+      "reportType": "Report Type",
+      "totalPnL": "Total P&L",
+      "timeSelection": "Time Selection",
+      "days30": "30 Days",
+      "days60": "60 Days",
+      "days90": "90 Days"
+    },
+    "journal": {
+      "totalTrades": "Total Trades",
+      "totalVolume": "Total Volume",
+      "winRate": "Win Rate",
+      "commission": "Commission",
+      "netProfit": "Net Profit",
+      "time": "Time",
+      "symbol": "Symbol",
+      "volume": "Volume",
+      "price": "Price",
+      "profit": "Profit",
+      "status": "Status",
+      "notes": "Notes",
+      "addNote": "Add Note",
+      "dailyNotes": "Daily Notes",
+      "createNote": "Create Note",
+      "notesPlaceholder": "Enter notes..."
+    },
+    "tagBreakdown": {
+      "tagSelection": "Tag Selection",
+      "allTrades": "All Trades",
+      "momentumStrategy": "Momentum Strategy",
+      "meanReversionStrategy": "Mean Reversion Strategy",
+      "breakoutStrategy": "Breakout Strategy",
+      "scalpingStrategy": "Scalping Strategy",
+      "all": "All",
+      "momentum": "Momentum",
+      "meanReversion": "Mean Reversion",
+      "breakout": "Breakout",
+      "scalping": "Scalping",
+      "totalTrades": "Total Trades",
+      "tradeCount": "Trade Count",
+      "winRate": "Win Rate"
+    },
+    "options": {
+      "timeframe": {
+        "title": "Timeframe",
+        "1d": "1 Day",
+        "1w": "1 Week",
+        "1m": "1 Month",
+        "3m": "3 Months",
+        "6m": "6 Months",
+        "1y": "1 Year",
+        "all": "All"
+      },
+      "assetType": {
+        "title": "Asset Type",
+        "stocks": "Stocks",
+        "futures": "Futures",
+        "options": "Options",
+        "forex": "Forex",
+        "crypto": "Crypto"
+      },
+      "analysisType": {
+        "title": "Analysis Type",
+        "performance": "Performance",
+        "risk": "Risk",
+        "behavior": "Behavior",
+        "pattern": "Pattern",
+        "correlation": "Correlation"
+      },
+      "exportFormat": {
+        "title": "Export Format",
+        "pdf": "PDF",
+        "excel": "Excel",
+        "csv": "CSV",
+        "json": "JSON"
+      },
+      "feature": "Feature",
+      "quickActions": "Quick Actions",
+      "startAnalysis": "Start Analysis",
+      "generateReport": "Generate Report",
+      "advancedSettings": "Advanced Settings",
+      "helpDocs": "Help Docs",
+      "currentSettings": "Current Settings",
+      "timeframeLabel": "Timeframe",
+      "assetTypeLabel": "Asset Type",
+      "analysisTypeLabel": "Analysis Type",
+      "exportFormatLabel": "Export Format"
+    },
+    "reports": {
+      "title": "Report Options",
+      "exportOptions": "Export Options",
+      "includeCharts": "Include Charts",
+      "includeRecommendations": "Include Recommendations"
+    }
+  },
+  "userManagement": {
+    "title": "User Management",
+    "subtitle": "Manage system users, roles and permissions",
+    "statistics": {
+      "totalUsers": "Total Users",
+      "activeUsers": "Active Users",
+      "admins": "Admins",
+      "moderators": "Moderators"
+    },
+    "search": {
+      "placeholder": "Search users...",
+      "selectRole": "Select role",
+      "addUser": "Add User"
+    },
+    "roles": {
+      "admin": "Admin",
+      "moderator": "Moderator",
+      "user": "User"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "userList": {
+      "title": "User List",
+      "columns": {
+        "user": "User",
+        "role": "Role",
+        "status": "Status",
+        "lastLogin": "Last Login",
+        "actions": "Actions"
+      }
+    },
+    "actions": {
+      "editUser": "Edit User",
+      "deleteUser": "Delete User"
+    },
+    "modal": {
+      "addUser": {
+        "title": "Add User",
+        "username": "Username",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "cancel": "Cancel",
+        "add": "Add"
+      }
+    }
+  },
+  "copilot": {
+    "title": "AI Assistant",
+    "newChat": "New Chat",
+    "welcome": "Welcome to INNOX AI Assistant!",
+    "favorites": "FAVORITES",
+    "chats": "CHATS",
+    "searchChats": "Search chats",
+    "thinking": "AI is thinking...",
+    "header": {
+      "selectChat": "Select Chat",
+      "aiSession": "AI Session"
+    },
+    "actions": {
+      "stats": "Stats",
+      "refresh": "Refresh",
+      "cors": "CORS Settings",
+      "apiTest": "API Test",
+      "backToChat": "Back to Chat"
+    },
+    "stats": {
+      "title": "Usage Statistics",
+      "totalRequests": "Total Requests",
+      "totalTokens": "Total Tokens",
+      "averageResponseTime": "Average Response Time",
+      "currentSession": "Current Session",
+      "notCreated": "Not Created"
+    },
+    "messages": {
+      "processingRequest": "Processing your request: {input}",
+      "errorProcessing": "Error processing request: {input}"
+    },
+    "errors": {
+      "unknown": "Unknown Error",
+      "networkFailed": "Network Request Failed",
+      "proxyFailed": "Proxy Request Failed"
+    },
+    "toast": {
+      "newChat": {
+        "title": "New Chat",
+        "description": "New chat created"
+      },
+      "switchChat": {
+        "title": "Switch Chat",
+        "description": "Switched to chat: {title}"
+      },
+      "favorite": {
+        "title": "Favorite Chat",
+        "description": "Favorited chat: {title}"
+      },
+      "unfavorite": {
+        "title": "Unfavorite",
+        "description": "Unfavorited chat: {title}"
+      },
+      "delete": {
+        "title": "Delete Chat",
+        "description": "Deleted chat: {title}"
+      },
+      "refreshSuccess": {
+        "title": "Refresh Success",
+        "description": "Chat list updated"
+      },
+      "refreshFailed": {
+        "title": "Refresh Failed",
+        "description": "Error: {error}"
+      },
+      "requestFailed": {
+        "title": "Request Failed",
+        "description": "Unable to process your request"
+      },
+      "aiResponse": {
+        "title": "AI Response",
+        "description": "AI response received"
+      },
+      "cors": {
+        "title": "CORS Settings",
+        "description": "CORS settings updated"
+      }
+    }
+  },
+  "chat": {
+    "title": "Ask INNOX AI to start",
+    "subtitle": "Get intelligent financial analysis and market insights",
+    "inputPlaceholder": "Enter your question...",
+    "sendMessage": "Send Message",
+    "enterToSend": "Press Enter to send, Shift + Enter for new line",
+    "suggestedQuestions": "Suggested Questions",
+    "suggestedQuestion1": "Provide Costco's EV/EBITDA ratio",
+    "suggestedQuestion2": "Provide US companies with market cap below $50B and EPS growth over 20%",
+    "suggestedQuestion3": "What is Meta's latest financial guidance?",
+    "suggestedQuestion4": "What did Uber management say about profit margins?"
+  },
+  "pricing": {
+    "pageTitle": "Pricing Plans",
+    "pageDescription": "Choose the INNOX plan that best fits your needs",
+    "adminNotice": "Note: Administrators can manage pricing plans on this page",
+    "recommendedPlan": "Recommended Plan",
+    "contactUs": "Contact Us",
+    "customSolution": {
+      "title": "Need a custom solution?",
+      "description": "We can provide tailored solutions for large enterprises and institutions"
+    },
+    "basic": {
+      "title": "Basic",
+      "description": "Entry-level plan for individual investors"
+    },
+    "professional": {
+      "title": "Professional",
+      "description": "Advanced plan for active traders"
+    },
+    "enterprise": {
+      "title": "Enterprise",
+      "description": "Complete solution for professional institutions"
+    },
+    "features": {
+      "basicDataAnalysis": "Basic Data Analysis",
+      "basicChartFunctions": "Basic Chart Functions",
+      "marketDataBrowsing": "Market Data Browsing",
+      "singleDeviceLogin": "Single Device Login",
+      "basicTechnicalSupport": "Basic Technical Support",
+      "advancedDataAnalysis": "Advanced Data Analysis",
+      "realTimeMarketData": "Real-time Market Data",
+      "multiDeviceSync": "Multi-device Sync",
+      "aiTradingAssistant": "AI Trading Assistant",
+      "prioritySupport": "Priority Support",
+      "professionalTradingStrategies": "Professional Trading Strategies",
+      "unlimitedDeviceSync": "Unlimited Device Sync",
+      "vipSupport": "VIP Support"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "howToActivate": {
+        "question": "How do I activate my subscription?",
+        "answer": "After successful payment, your subscription will be automatically activated. You'll receive a confirmation email and can use all features immediately."
+      },
+      "canCancel": {
+        "question": "Can I cancel my subscription anytime?",
+        "answer": "Yes, you can cancel your subscription at any time. After cancellation, you can still use the service until the end of the current billing cycle."
+      },
+      "howToUpgrade": {
+        "question": "How do I upgrade to a higher tier plan?",
+        "answer": "You can upgrade your plan at any time. After upgrading, we'll calculate the fee proportionally and provide new features immediately."
+      },
+      "enterpriseUsers": {
+        "question": "What special benefits do enterprise users get?",
+        "answer": "Enterprise users can enjoy bulk discounts, dedicated account managers, and custom feature development services."
+      }
+    }
+  },
+  "signIn": {
+    "title": "Sign In",
+    "subtitle": "Welcome back to INNOX",
+    "tabs": {
+      "password": "Password Login",
+      "code": "Code Login"
+    },
+    "form": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Enter your password"
+      },
+      "code": {
+        "label": "Verification Code",
+        "placeholder": "Enter verification code"
+      }
+    },
+    "actions": {
+      "login": "Sign In",
+      "loginLoading": "Signing in...",
+      "getCode": "Get Code",
+      "sent": "Sent",
+      "resend": "Resend",
+      "verifyingLoading": "Verifying...",
+      "verifyAndLogin": "Verify & Login"
+    },
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "register": {
+      "prompt": "Don't have an account?",
+      "link": "Sign up now"
+    },
+    "footer": {
+      "copy": "© 2024 INNOX. All rights reserved."
+    },
+    "errors": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 6 characters",
+      "codeInvalid": "Please enter a valid verification code"
+    },
+    "toasts": {
+      "loginSuccess": {
+        "title": "Login Successful",
+        "desc": "Welcome back!"
+      },
+      "loginFailed": {
+        "title": "Login Failed",
+        "descEmailPassword": "Email or password is incorrect",
+        "descCode": "Verification code is incorrect"
+      },
+      "codeSent": {
+        "title": "Code Sent",
+        "desc": "Please check your email"
+      },
+      "sendFailed": {
+        "title": "Send Failed",
+        "desc": "Unable to send verification code"
+      },
+      "networkError": "Network error, please try again later"
+    }
+  },
+  "signUp": {
+    "title": "Create Account",
+    "subtitle": "Join INNOX and start your investment journey",
+    "info": {
+      "inviteNotice": "Invitation code required for registration"
+    },
+    "form": {
+      "firstName": {
+        "label": "First Name",
+        "placeholder": "Enter your first name"
+      },
+      "lastName": {
+        "label": "Last Name",
+        "placeholder": "Enter your last name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
+      },
+      "companyName": {
+        "label": "Company Name",
+        "placeholder": "Enter your company name"
+      },
+      "inviteCode": {
+        "label": "Invitation Code",
+        "placeholder": "Enter invitation code"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Create password"
+      },
+      "confirmPassword": {
+        "label": "Confirm Password",
+        "placeholder": "Re-enter password"
+      }
+    },
+    "actions": {
+      "createAccount": "Create Account",
+      "registering": "Creating account..."
+    },
+    "login": {
+      "prompt": "Already have an account?",
+      "link": "Sign in now"
+    },
+    "terms": {
+      "prefix": "I agree to the",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy"
+    },
+    "notes": {
+      "title": "Important Notes",
+      "invite": "Valid invitation code required for registration",
+      "getInvite": "Invitation codes are usually provided by existing users or administrators",
+      "company": "Company name will be used for account verification",
+      "inherit": "After registration, you will inherit the inviter's permission settings"
+    },
+    "errors": {
+      "firstName": "First name is required",
+      "lastName": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 6 characters",
+      "confirmPasswordRequired": "Confirm password is required",
+      "passwordMismatch": "Passwords do not match",
+      "inviteCodeRequired": "Invitation code is required",
+      "companyNameRequired": "Company name is required",
+      "agreeToTerms": "Please agree to the Terms of Service and Privacy Policy"
+    },
+    "toasts": {
+      "registerSuccess": {
+        "title": "Registration Successful",
+        "desc": "Welcome to INNOX!"
+      },
+      "registerFailed": {
+        "title": "Registration Failed",
+        "desc": "Unable to create account"
+      },
+      "networkError": "Network error, please try again later"
+    }
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "subtitle": "Enter your email address and we'll send you a password reset link",
+    "submitted": {
+      "title": "Reset Link Sent",
+      "desc": "We've sent a password reset link to {email}. Please check your email and click the link to reset your password."
+    },
+    "form": {
+      "email": {
+        "label": "Email Address",
+        "placeholder": "Enter your email address"
+      }
+    },
+    "actions": {
+      "sendReset": "Send Reset Link",
+      "sending": "Sending...",
+      "backToLogin": "Back to Login",
+      "resend": "Resend"
+    },
+    "errors": {
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Please enter a valid email address"
+    },
+    "toasts": {
+      "sent": {
+        "title": "Reset Link Sent",
+        "desc": "Please check your email"
+      },
+      "failed": {
+        "title": "Send Failed",
+        "desc": "Unable to send password reset link"
+      },
+      "networkError": "Network error, please try again later"
+    }
+  },
+  "unit": {
+    "kb": "KB",
+    "percent": "%"
+  },
+  "convertFailed": "Convert failed"
+} 

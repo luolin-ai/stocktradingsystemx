@@ -1,0 +1,14 @@
+{
+  "title": "资源中心",
+  "subtitle": "访问并下载 INNOX AI 的各类资源、文档与工具",
+  "search": "搜索资源...",
+  "resourceTypes": {"document": "文档", "template": "模板", "api": "API", "video": "视频"},
+  "resourceInfo": {"downloads": "下载次数", "size": "大小", "author": "作者", "date": "日期", "rating": "评分"},
+  "actions": {"download": "下载", "bookmark": "收藏", "share": "分享"},
+  "statistics": {"title": "资源统计", "totalResources": "总资源数", "totalDownloads": "总下载量", "averageRating": "平均评分"},
+  "sampleData": {
+    "titles": {"userGuide": "INNOX AI 使用指南", "dataTemplate": "数据分析模板", "apiDocs": "API 集成文档", "videoTutorials": "视频教程合集"},
+    "descriptions": {"userGuide": "完整的系统使用手册和最佳实践", "dataTemplate": "可复用的数据分析模板和示例", "apiDocs": "详细的 API 接口文档和示例代码", "videoTutorials": "系统功能演示和操作教程"},
+    "tags": {"guide": "指南", "document": "文档", "introduction": "入门", "template": "模板", "analysis": "分析", "data": "数据", "api": "API", "development": "开发", "integration": "集成", "video": "视频", "tutorial": "教程", "demonstration": "演示"}
+  }
+} 

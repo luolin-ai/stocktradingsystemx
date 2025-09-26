@@ -1,0 +1,105 @@
+{
+  "innox": {
+    "badge": {
+      "newPlatform": "全新平台"
+    },
+    "hero": {
+      "title": "現代金融數據終端",
+      "highlight": "INNOX Dashboard",
+      "subtitle": "從想法到信心，獲取清晰的全球金融數據。受到全球領先投資者的信賴。",
+      "badge": {
+        "portfolioGrowth": "+23.5%"
+      }
+    },
+    "cta": {
+      "getStarted": "免費開始",
+      "liveDashboard": "查看演示",
+      "viewPlans": "查看套餐",
+      "title": "生成想法，建立信心",
+      "subtitle": "立即開始使用INNOX投資研究終端。",
+      "button": "免費開始"
+    },
+    "stats": {
+      "users": "活躍用戶",
+      "trades": "交易量",
+      "markets": "市場數量",
+      "accuracy": "數據準確率"
+    },
+    "features": {
+      "tagline": "功能特點",
+      "title": "全方位的交易工具套件",
+      "subtitle": "INNOX提供一系列強大的工具，幫助您分析市場、執行交易並優化投資組合。",
+      "tryIt": "親自體驗",
+      "example1": "為什麼 Snowflake 的淨收入保留率一直在下降？",
+      "example2": "為我詳細描述 MercadoLibre 的所有業務部門和產品。",
+      "example3": "Mark Zuckerberg 和 Satya Nadella 最近對 AI 的評論是什麼？",
+      "accurate": {
+        "title": "精準的全球金融數據",
+        "description": "為公共股票、ETF和基金提供全球金融數據。憑藉受到領先資產管理公司和個人投資者信賴的機構級數據質量，INNOX終端是完整的現代基本面數據和分析平台。"
+      },
+      "ai": {
+        "title": "端到端的AI支持",
+        "description": "INNOX是AI與金融數據的完美結合。從構建最準確的數據集到節省研究時間，結合傳統界面與AI，提供一站式平台。"
+      },
+      "beyond": {
+        "title": "超越數字的洞察",
+        "description": "通過彙總投資者關係內容和公司信息，在一個美觀界面深入了解基本面。"
+      }
+    },
+    "platform": {
+      "tagline": "平台優勢",
+      "title": "為什麼選擇 INNOX？",
+      "description": "INNOX 結合先進技術與友好界面，提供全面交易體驗。",
+      "feature1": { "title": "高速執行", "description": "以最快速度執行您的交易，快速響應市場變化。" },
+      "feature2": { "title": "安全可靠", "description": "銀行級加密保護數據與資金安全。" },
+      "feature3": { "title": "AI 驅動分析", "description": "利用 AI 分析市場趨勢並提供個性化建議。" },
+      "badgeRealtime": { "title": "INNOX Platform", "subtitle": "即時數據 · 低延遲" }
+    },
+    "dashboard": { "description": "即時掌控資產與指標的可視化儀表" },
+    "analysis": { "description": "多智能體與工具鏈協作的研究分析" },
+    "charting": { "description": "專業級圖表與技術分析套件" },
+    "screener": { "description": "多維度條件組合的股票篩選器" },
+    "copilot": { "description": "AI 助手驅動的研究與決策增強" },
+    "trading": { "description": "全方位交易與風控工具" },
+    "testimonials": {
+      "tagline": "用戶評價",
+      "title": "由投資者打造，為投資者服務",
+      "subtitle": "聽聽我們的用戶如何利用 INNOX 提升投資表現。",
+      "quote1": "強烈推薦 INNOX。",
+      "name1": "張明",
+      "position1": "研究部主管，財富管理公司",
+      "quote2": "INNOX 將重塑新一代投資決策方式。",
+      "name2": "李華",
+      "position2": "CEO，資產管理公司",
+      "quote3": "我見過最直觀的基本面追蹤平台。",
+      "name3": "王芳",
+      "position3": "長期投資者",
+      "leverage": "在您的研究過程中利用 INNOX",
+      "serving": {
+        "title": "服務每一位投資者",
+        "description": "從最複雜的專業投資者到認真的個人投資者，INNOX為每種用例提供最強大的基本面研究平台。"
+      },
+      "quality": {
+        "title": "最高質量的數據",
+        "description": "您的成功取決於最薄弱的數據點。我們對所有數據端點的質量都極其重視。"
+      },
+      "trusted": {
+        "title": "全球信賴",
+        "description": "INNOX已經為全球超過35萬認真投資的投資者提供服務。"
+      },
+      "backed": {
+        "title": "頂級支持",
+        "description": "INNOX獲得了領先風險投資和資產管理公司的支持，打造世界級產品和客戶體驗。"
+      },
+      "security": {
+        "title": "強大的安全性",
+        "description": "INNOX通過SOC2 Type II安全認證，並嚴肅對待安全問題。"
+      }
+    },
+    "footer": {
+      "termsOfService": "服務條款",
+      "privacyPolicy": "隱私政策",
+      "copyright": "© 2025 INNOX. 版權所有"
+    }
+  }
+} 

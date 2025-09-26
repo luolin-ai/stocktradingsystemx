@@ -1,0 +1,135 @@
+import { z } from "zod";
+import { StructuredTool } from "@langchain/core/tools";
+import fs from 'fs';
+import path from 'path';
+import { isMinioEnabled, uploadBuffer, uploadFile } from '../common/storage/minio';
+
+function ensureDir(p: string) { if (!fs.existsSync(p)) fs.mkdirSync(p, { recursive: true }); }
+
+function escapeHtml(s: string) {
+	return String(s || '')
+		.replace(/&/g, '&amp;')
+		.replace(/</g, '&lt;')
+		.replace(/>/g, '&gt;')
+		.replace(/"/g, '&quot;')
+		.replace(/'/g, '&#39;');
+}
+
+export class ReportCardTool extends StructuredTool {
+	name = "report_card" as const;
+	description = "生成美观的HTML卡片（可选PNG预览）。入参：title、subtitle、summary、bullets、metrics、theme、symbol。返回 { htmlUrl, imageUrl? }";
+	schema = z.object({
+		title: z.string().min(1),
+		subtitle: z.string().optional(),
+		summary: z.string().optional(),
+		bullets: z.array(z.string()).optional(),
+		metrics: z.any().optional(),
+		theme: z.string().optional(),
+		symbol: z.string().optional(),
+	});
+
+	async _call(input: z.infer<typeof this.schema>): Promise<string> {
+		const outDir = path.join('public', 'reports', 'cards');
+		ensureDir(outDir);
+		const base = (input.symbol || input.title || 'card').replace(/[^A-Za-z0-9_.-]/g,'_');
+		const stamp = Date.now();
+		const htmlName = `${base}-${stamp}.html`;
+		const imgName = `${base}-${stamp}.png`;
+		const htmlAbs = path.join(outDir, htmlName);
+		const imgAbs = path.join(outDir, imgName);
+
+		const themeLight = (input.theme ?? 'light') === 'light';
+		const bullets = (input.bullets || []).slice(0, 8);
+		const metricEntries = Object.entries((input.metrics || {}) as Record<string, any>).slice(0, 8);
+		const baseHref = (process.env.APP_BASE_URL || 'http://localhost:3000/').replace(/\/$/, '/')
+		const html = `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"/>
+			<title>${escapeHtml(input.title)}</title>
+			<meta name="viewport" content="width=device-width, initial-scale=1"/>
+			<base href="${baseHref}">
+			<style>
+				:root{ --bg:${themeLight?'#ffffff':'#0f172a'}; --fg:${themeLight?'#0f172a':'#e2e8f0'}; --sub:${themeLight?'#475569':'#94a3b8'}; --card:#10b981; --muted:${themeLight?'#f1f5f9':'#111827'}; }
+				html,body{ margin:0; padding:0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft Yahei', 'Helvetica', Arial, sans-serif; color:var(--fg); background:var(--bg); }
+				.container{ width:100%; height:100vh; display:flex; align-items:center; justify-content:center; }
+				.card{ width: 880px; border-radius: 16px; background: linear-gradient(135deg, var(--muted), var(--bg)); border:1px solid rgba(148,163,184,0.25); box-shadow: 0 10px 30px rgba(0,0,0,0.18); padding: 28px 32px; }
+				.head{ display:flex; justify-content: space-between; align-items: baseline; }
+				.title{ font-size: 28px; font-weight: 800; letter-spacing:0.2px; }
+				.subtitle{ font-size: 14px; color: var(--sub); margin-top:6px; }
+				.badge{ padding:4px 10px; border-radius:999px; font-size:12px; background:rgba(16,185,129,0.15); color:#10b981; border:1px solid rgba(16,185,129,0.35); }
+				.body{ display:grid; grid-template-columns: 1.6fr 1fr; gap:24px; margin-top:18px; }
+				.section{ background: rgba(148,163,184,0.08); border:1px solid rgba(148,163,184,0.25); border-radius:12px; padding:16px; }
+				.section h3{ margin:0 0 8px 0; font-size:14px; color:var(--sub); text-transform:uppercase; letter-spacing:0.6px; }
+				.summary{ font-size:16px; line-height:1.6; white-space:pre-wrap; }
+				.bullets li{ margin:6px 0; }
+				.metrics{ display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:10px; }
+				.metric{ background: rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.35); border-radius:10px; padding:10px 12px; }
+				.metric .k{ font-size:12px; color:var(--sub); }
+				.metric .v{ font-size:18px; font-weight:700; }
+				.footer{ margin-top:14px; display:flex; justify-content:space-between; align-items:center; color:var(--sub); font-size:12px; }
+			</style></head>
+			<body><div class="container">
+				<div class="card">
+					<div class="head">
+						<div>
+							<div class="title">${escapeHtml(input.title)}</div>
+							${input.subtitle ? `<div class="subtitle">${escapeHtml(input.subtitle)}</div>` : ''}
+						</div>
+						<div class="badge">${escapeHtml(input.symbol || 'REPORT')}</div>
+					</div>
+					<div class="body">
+						<div class="section">
+							<h3>Summary</h3>
+							<div class="summary">${escapeHtml(input.summary || '')}</div>
+							${bullets.length ? `<ul class="bullets">${bullets.map(b=>`<li>${escapeHtml(b)}</li>`).join('')}</ul>` : ''}
+						</div>
+						<div class="section">
+							<h3>Metrics</h3>
+							<div class="metrics">
+								${metricEntries.map(([k,v])=>`<div class="metric"><div class="k">${escapeHtml(k)}</div><div class="v">${escapeHtml(typeof v==='number'? String(Math.round(v*1000)/1000): String(v))}</div></div>`).join('')}
+							</div>
+						</div>
+					</div>
+					<div class="footer"><span>Generated by Innox AI</span><span>${new Date(stamp).toLocaleString()}</span></div>
+				</div>
+			</div></body></html>`;
+
+		fs.writeFileSync(htmlAbs, html, 'utf8');
+		let imageUrl: string | undefined;
+		try {
+			const req: any = eval('require');
+			const puppeteer = req('puppeteer');
+			const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox'] });
+			const page = await browser.newPage();
+			await page.setViewport({ width: 1080, height: 600, deviceScaleFactor: 2 });
+			await page.setContent(html, { waitUntil: 'networkidle0' });
+			const cardEl = await page.$('.card');
+			if (cardEl) {
+				await cardEl.screenshot({ path: imgAbs });
+				imageUrl = `/reports/cards/${imgName}`.replace(/\\/g, '/');
+			} else {
+				await page.screenshot({ path: imgAbs, fullPage: true });
+				imageUrl = `/reports/cards/${imgName}`.replace(/\\/g, '/');
+			}
+			await browser.close();
+		} catch {}
+
+		let htmlUrl = `/reports/cards/${htmlName}`.replace(/\\/g, '/');
+
+		// 如果启用 MinIO，上传 HTML 与 PNG，并以 MinIO URL 覆盖
+		try {
+			if (isMinioEnabled()) {
+				const objectBase = `innox-stocksettings/cards/${base}/${stamp}`;
+				// 上传 HTML（优先用内存缓冲防止路径问题）
+				const htmlBuf = Buffer.from(html, 'utf-8');
+				const htmlRes = await uploadBuffer(`${objectBase}.html`, htmlBuf, 'text/html');
+				htmlUrl = htmlRes.publicUrl;
+				// 上传 PNG（若已生成）
+				if (fs.existsSync(imgAbs)) {
+					const imgRes = await uploadFile(`${objectBase}.png`, imgAbs, 'image/png');
+					imageUrl = imgRes.publicUrl;
+				}
+			}
+		} catch {}
+
+		return JSON.stringify({ htmlUrl, imageUrl });
+	}
+} 

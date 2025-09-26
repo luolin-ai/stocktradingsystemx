@@ -1,0 +1,41 @@
+{
+    "innox": {
+    "badge": { "newPlatform": "全新平台" },
+    "hero": {
+    "title": "现代金融数据终端",
+    "highlight": "INNOX Dashboard",
+    "subtitle": "从想法到信心，获取清晰的全球金融数据。受到全球领先投资者的信赖。",
+    "badge": { "portfolioGrowth": "+23.5%" }
+    },
+    "cta": {
+    "getStarted": "免费开始",
+    "liveDashboard": "查看演示",
+    "viewPlans": "查看套餐",
+    "title": "生成想法，建立信心",
+    "subtitle": "立即开始使用INNOX投资研究终端。",
+    "button": "免费开始"
+    },
+    "stats": {"users": "活跃用户", "trades": "交易量", "markets": "市场数量", "accuracy": "数据准确率"},
+    "features": {
+    "tagline": "功能特点",
+    "title": "全方位的交易工具套件",
+    "subtitle": "INNOX提供一系列强大的工具，帮助您分析市场、执行交易并优化投资组合。",
+    "tryIt": "亲自体验",
+    "example1": "为什么 Snowflake 的净收入保留率一直在下降？",
+    "example2": "为我详细描述 MercadoLibre 的所有业务部门和产品。",
+    "example3": "Mark Zuckerberg 和 Satya Nadella 最近对 AI 的评论是什么？",
+    "accurate": {"title": "精准的全球金融数据", "description": "为公共股票、ETF和基金提供全球金融数据。凭借机构级数据质量，INNOX 终端是完整的现代基本面数据与分析平台。"},
+    "ai": {"title": "端到端的AI支持", "description": "INNOX 是 AI 与金融数据的结合。从构建准确数据集到节省研究时间，结合传统界面与 AI，提供一站式平台。"},
+    "beyond": {"title": "超越数字的洞察", "description": "汇总投资者关系内容与公司信息，在一个美观界面深入了解基本面。"}
+    },
+    "platform": {"tagline": "平台优势", "title": "为什么选择 INNOX？", "description": "INNOX 结合先进技术与友好界面，提供全面交易体验。", "feature1": {"title": "高速执行", "description": "以最快速度执行交易，快速响应市场变化。"}, "feature2": {"title": "安全可靠", "description": "银行级加密保护数据与资金安全。"}, "feature3": {"title": "AI驱动分析", "description": "利用 AI 分析市场趋势并提供个性化建议。"}, "badgeRealtime": {"title": "INNOX Platform", "subtitle": "实时数据 · 低延迟"}},
+    "dashboard": { "description": "可视化掌控资产与指标的实时仪表板" },
+    "analysis": { "description": "多智能体与工具链协作的研究分析" },
+    "charting": { "description": "专业级图表与技术分析套件" },
+    "screener": { "description": "多维度条件组合的股票筛选器" },
+    "copilot": { "description": "AI助手驱动的研究与决策增强" },
+    "trading": { "description": "全方位交易与风控工具" },
+    "testimonials": {"tagline": "用户评价", "title": "由投资者打造，为投资者服务", "subtitle": "听听用户如何利用 INNOX 提升投资表现。", "quote1": "强烈推荐 INNOX。", "name1": "张明", "position1": "研究部主管，财富管理公司", "quote2": "INNOX 将重塑新一代投资决策方式。", "name2": "李华", "position2": "CEO，资产管理公司", "quote3": "我见过最直观的基本面跟踪平台。", "name3": "王芳", "position3": "长期投资者", "leverage": "在您的研究过程中利用 INNOX", "serving": {"title": "服务每一位投资者", "description": "从专业机构到个人投资者，INNOX 提供强大的基本面研究平台。"}, "quality": {"title": "最高质量的数据", "description": "我们极度重视所有端点的数据质量。"}, "trusted": {"title": "全球信赖", "description": "已服务全球 35 万+ 认真投资的用户。"}, "backed": {"title": "顶级支持", "description": "获得领先机构支持，打造世界级产品体验。"}, "security": {"title": "强大的安全性", "description": "通过 SOC2 Type II 认证，安全可靠。"}},
+    "footer": {"termsOfService": "服务条款", "privacyPolicy": "隐私政策", "copyright": "© 2025 INNOX. 保留所有权利"}
+    }
+}

@@ -1,0 +1,57 @@
+{
+  "pageTitle": "會員功能對比",
+  "pageDescription": "我們提供多種會員方案，滿足不同交易者的需求。請聯繫管理員開通相應的會員權限。",
+  "adminNotice": "所有會員賬戶均需通過後臺管理員開設，無法自助註冊或升級。如需開通會員，請聯繫系統管理員。",
+  "basic": {
+    "title": "基本賬戶",
+    "description": "適合初級用戶使用基本功能"
+  },
+  "professional": {
+    "title": "專業賬戶",
+    "description": "適合個人投資者的專業選擇"
+  },
+  "enterprise": {
+    "title": "企業賬戶",
+    "description": "專業交易團隊的最佳選擇"
+  },
+  "features": {
+    "basicDataAnalysis": "基礎數據分析",
+    "basicChartFunctions": "基本圖表功能",
+    "marketDataBrowsing": "市場數據瀏覽",
+    "singleDeviceLogin": "單一設備登錄",
+    "basicTechnicalSupport": "基礎技術支持",
+    "advancedDataAnalysis": "高級數據分析",
+    "realTimeMarketData": "實時市場數據",
+    "multiDeviceSync": "多設備同步",
+    "aiTradingAssistant": "AI交易助手",
+    "professionalTradingStrategies": "專業交易策略",
+    "prioritySupport": "優先技術支持",
+    "unlimitedDeviceSync": "無限設備同步",
+    "vipSupport": "VIP技術支持"
+  },
+  "contactUs": "聯繫我們",
+  "recommendedPlan": "推薦方案",
+  "customSolution": {
+    "title": "需要定制化解決方案？",
+    "description": "我們提供定制化的企業解決方案，滿足您團隊的特定需求"
+  },
+  "faq": {
+    "title": "常見問題",
+    "howToActivate": {
+      "question": "如何開通會員賬戶？",
+      "answer": "請直接聯繫系統管理員，提供您的需求和相關信息，管理員將為您開通相應權限。"
+    },
+    "canCancel": {
+      "question": "會員可以隨時取消嗎？",
+      "answer": "是的，您可以隨時聯繫管理員取消會員資格。"
+    },
+    "howToUpgrade": {
+      "question": "如何升級會員等級？",
+      "answer": "請聯繫系統管理員申請升級會員等級，管理員審核後會為您進行升級操作。"
+    },
+    "enterpriseUsers": {
+      "question": "企業賬戶可以添加多少用戶？",
+      "answer": "企業賬戶可以根據需求定制用戶數量，請聯繫我們獲取詳細信息。"
+    }
+  }
+} 

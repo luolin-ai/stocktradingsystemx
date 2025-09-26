@@ -1,0 +1,100 @@
+{
+  "title": "INNOX",
+  "messages": {
+    "logoutSuccess": "已登出",
+    "logoutConfirm": "您已成功登出",
+    "actionRequired": "需要您採取操作",
+    "awaitingApproval": "您的賬戶正在等待管理員審批。",
+    "verifyEmail": "請先驗證您的電郵地址。",
+    "renewMembership": "請續費或升級您的會員以繼續使用。",
+    "membershipExpiredTitle": "會員已過期"
+  },
+  "dashboard": {
+    "welcome": "歡迎使用 INNOX AI",
+    "subtitle": "您的智能AI助手，為您提供全方位的分析和支持",
+    "stats": {
+      "totalUsers": "總用戶",
+      "activeSessions": "活躍會話",
+      "responseTime": "響應時間",
+      "accuracy": "準確率"
+    },
+    "quickActions": {
+      "title": "快速操作",
+      "description": "開始使用INNOX AI的各種功能，包括數據分析、圖表生成、智能篩選等。"
+    }
+  },
+  "trading": {
+    "title": "交易",
+    "subtitle": "具有實時數據和分析的高級交易平台"
+  },
+  "analysis": {
+    "title": "數據分析",
+    "subtitle": "深入分析您的數據，獲得有價值的洞察",
+    "startAnalysisButton": "開始分析",
+    "tools": {
+      "userBehavior": {
+        "title": "用戶行為分析",
+        "description": "分析用戶使用模式和偏好"
+      },
+      "performanceTrends": {
+        "title": "性能趨勢",
+        "description": "監控系統性能和響應時間"
+      },
+      "dataInsights": {
+        "title": "數據洞察",
+        "description": "深度數據分析和可視化"
+      },
+      "anomalyDetection": {
+        "title": "異常檢測",
+        "description": "識別異常模式和潛在問題"
+      }
+    },
+    "quickAnalysis": {
+      "title": "快速分析",
+      "description": "選擇您要分析的數據類型，我們將為您生成詳細的報告和可視化圖表。"
+    }
+  },
+  "charting": {
+    "title": "圖表",
+    "subtitle": "強大的圖表工具，可視化市場趨勢"
+  },
+  "screener": {
+    "title": "篩選器",
+    "subtitle": "根據自定義條件篩選股票"
+  },
+  "settings": {
+    "title": "設置",
+    "subtitle": "配置您的賬戶和應用程序首選項"
+  },
+  "resources": {
+    "title": "資源",
+    "subtitle": "教育材料和資源，提升您的知識"
+  },
+  "userManagement": {
+    "title": "用戶管理",
+    "subtitle": "管理用戶及其權限"
+  },
+  "copilot": {
+    "title": "智能助手",
+    "subtitle": "您的AI助手，提供市場洞察和分析"
+  },
+  "theme": {
+    "title": "主題配置",
+    "colorTheme": "主題色",
+    "colors": {
+      "purple": "紫色",
+      "green": "綠色",
+      "orange": "橙色",
+      "red": "紅色",
+      "blue": "藍色",
+      "teal": "青色"
+    },
+    "backgroundContrast": "背景對比度",
+    "contrast": { "default": "默認", "high": "高對比" },
+    "sidebarMode": "側邊欄模式",
+    "sidebar": { "expanded": "展開", "collapsed": "收起" },
+    "displayMode": "顯示模式",
+    "display": { "lightMode": "切換為淺色模式", "darkMode": "切換為深色模式" },
+    "resetTheme": "重置主題"
+  }
+} 

@@ -1,0 +1,128 @@
+{
+  "title": "AI 助手",
+  "welcome": "你好！我是您的 AI 助手，有什麼我可以幫您的嗎？",
+  "newChat": "發起新對話",
+  "header": {"selectChat": "選擇聊天", "aiSession": "AI 會話"},
+  "actions": {
+    "newChat": "發起新對話",
+    "switchChat": "切換聊天",
+    "favorite": "收藏",
+    "unfavorite": "取消收藏",
+    "delete": "刪除",
+    "deleteChat": "刪除聊天",
+    "refresh": "刷新 AI 會話",
+    "stats": "AI 統計信息",
+    "cors": "CORS 解決方案",
+    "apiTest": "API 測試",
+    "backToChat": "返回聊天",
+    "multiCompare": "多標對比",
+    "stop": "停止"
+  },
+  "toast": {
+    "newChat": {"title": "發起新對話", "description": "已創建新的聊天會話"},
+    "switchChat": {"title": "切換聊天", "description": "已切換到: {title}"},
+    "favorite": {"title": "收藏成功", "description": "已收藏: {title}"},
+    "unfavorite": {"title": "取消收藏", "description": "已取消收藏: {title}"},
+    "delete": {"title": "刪除成功", "description": "已刪除聊天: {title}"},
+    "refreshSuccess": {"title": "AI 會話刷新", "description": "NextFlow API 連接正常，已重新創建 AI 會話"},
+    "refreshFailed": {"title": "刷新失敗", "description": "NextFlow API 連接失敗: {error}"},
+    "dataSuccess": {"title": "數據獲取成功", "description": "已成功獲取 {symbol} 的財務數據"},
+    "aiResponse": {"title": "AI 響應", "description": "已收到 AI 助手的回復"},
+    "requestFailed": {"title": "請求失敗", "description": "無法連接到 AI 服務，請檢查網絡連接或稍後重試"},
+    "cors": {"title": "CORS 問題解決方案", "description": "1) 安裝 CORS 瀏覽器擴展 2) 使用無痕模式 3) 嘗試不同的瀏覽器"},
+    "toolCall": {"title": "工具調用", "description": "正在執行: {toolName} - {functionName}"},
+    "loginRequired": {"title": "請先登入", "description": "登入後即可使用 Copilot Chat"}
+  },
+  "errors": {"networkFailed": "網絡連接失敗，請檢查網絡設置或代理配置", "proxyFailed": "代理連接失敗，請檢查代理設置", "unknown": "未知錯誤"},
+  "stats": {"title": "AI 系統統計", "totalRequests": "總請求數", "totalTokens": "總 Token 數", "averageResponseTime": "平均響應時間", "currentSession": "當前 AI 會話", "notCreated": "未創建"},
+  "input": {
+    "placeholder": "輸入您的問題...",
+    "enterToSend": "按Enter 發送, Shift+Enter 換行",
+    "pleaseInput": "請輸入內容",
+    "pleaseInputQuestion": "請先輸入您的問題",
+    "attachment": "附件",
+    "emoji": "表情",
+    "send": "發送"
+  },
+  "compare": {
+    "title": "選擇股票進行走勢對比",
+    "placeholder": "輸入代碼/名稱/交易所…",
+    "search": "搜索",
+    "maxSelection": "最多選擇6檔",
+    "searching": "搜尋中…",
+    "noResults": "輸入關鍵字並搜尋",
+    "cancel": "取消",
+    "startCompare": "開始對比",
+    "add": "添加"
+  },
+  "financial": {
+    "data": "財務數據",
+    "chart": "圖表",
+    "businessStructure": "主營構成",
+    "year": "年份",
+    "name": "名稱",
+    "revenue": "營收 (億)",
+    "percentage": "佔比 (%)"
+  },
+  "messages": {"processingRequest": "已處理您的請求：\"{input}\"", "errorProcessing": "抱歉，處理您的請求時遇到了問題：\"{input}\"。請稍後重試或聯繫技術支持。", "financialData": "已為您獲取 {symbol} 的財務數據。請查看下方的財務信息展示。"},
+  "suggestions": {"title": "建議問題", "questions": ["如何分析市場趨勢？", "有哪些重要的財務比率需要考慮？", "能否解釋一下市盈率？", "如何評估公司的增長潛力？"]},
+  "thinking": "AI 正在思考...",
+  "generating": "正在生成...",
+  "guide": { "title": "猜你想問", "refresh": "換一批", "empty": "暫無建議" },
+  "shareCard": "分享卡片",
+  "shareCardPreview": "分享卡片預覽",
+  "aiAnswer": "AI 回答",
+  "scanQrToView": "掃描二維碼查看詳情",
+  "downloadPng": "下載PNG",
+  "multiCompare": {
+    "title": "多標對比",
+    "chartTitle": "多標走勢對比（歸一化）",
+    "aiAnalysis": "讓AI解讀此圖",
+    "analysisPrompt": "這張K線幫我做重點解讀，列出趨勢、支撐壓力與風險"
+  },
+  "chart": {
+    "historyKLine": "歷史K線",
+    "aiAnalysis": "讓AI解讀此圖",
+    "addToCompare": "加入對比"
+  },
+  "financialData": {
+    "title": "財務數據",
+    "display": "財務數據顯示",
+    "loaded": "數據已加載，請查看下方詳細信息"
+  },
+  "toolCall": {
+    "title": "工具調用",
+    "display": "工具調用狀態顯示",
+    "executing": "正在執行...",
+    "defaultName": "工具調用",
+    "executingTool": "正在執行: {toolName} - {functionName}"
+  },
+  "copy": {
+    "success": "複製成功",
+    "failed": "複製失敗",
+    "exception": "複製操作發生異常",
+    "message": "複製消息"
+  },
+  "sidebar": {
+    "history": "聊天歷史",
+    "searchPlaceholder": "搜索聊天記錄...",
+    "favorites": "收藏夾",
+    "recent": "最近聊天",
+    "noMatch": "沒有找到匹配的聊天記錄",
+    "empty": "暫無聊天記錄",
+    "startFirst": "開始第一個聊天"
+  },
+  "date": {
+    "today": "今天",
+    "yesterday": "昨天",
+    "daysAgo": "{n}天前"
+  },
+  "quick": {
+    "keyLevels": "未來一周關鍵支撐與壓力在哪裡？",
+    "volumePrice": "近期成交量與價格的背離情況？",
+    "reversal": "是否存在趨勢反轉的訊號？",
+    "keyLevelsLabel": "關鍵位",
+    "volumePriceLabel": "量價關係",
+    "reversalLabel": "反轉訊號"
+  }
+} 

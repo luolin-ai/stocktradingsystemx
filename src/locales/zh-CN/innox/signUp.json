@@ -1,0 +1,41 @@
+{
+  "title": "创建账户",
+  "subtitle": "请填写以下信息完成注册",
+  "info": {"inviteNotice": "本系统采用邀请制注册，您需要有效的邀请码。如需获取，请联系企业管理员或系统管理员。"},
+  "form": {
+    "firstName": {"label": "姓", "placeholder": "请输入姓"},
+    "lastName": {"label": "名", "placeholder": "请输入名"},
+    "email": {"label": "电子邮件", "placeholder": "请输入电子邮件"},
+    "companyName": {"label": "公司名称", "placeholder": "请输入公司名称"},
+    "phone": {"label": "电话", "placeholder": "请输入手机号"},
+    "inviteCode": {"label": "邀请码", "placeholder": "请输入邀请码"},
+    "password": {"label": "密码", "placeholder": "请输入密码"},
+    "confirmPassword": {"label": "确认密码", "placeholder": "请再次输入密码"}
+  },
+  "terms": {"prefix": "我已阅读并同意", "terms": "服务条款", "and": "和", "privacy": "隐私政策"},
+  "actions": {"registering": "注册中...", "createAccount": "创建账户"},
+  "login": {"prompt": "已经有账户？", "link": "立即登录"},
+  "notes": {
+    "title": "注册说明：",
+    "invite": "• 本系统采用邀请制注册，您需要获得有效的邀请码才能注册账户",
+    "getInvite": "• 邀请码可以从您的企业管理员或系统管理员处获取",
+    "company": "• 请正确填写公司名称，用于企业账户管理与授权",
+    "inherit": "• 注册后，您将继承邀请者的会员权限与公司信息"
+  },
+  "toasts": {"registerSuccess": {"title": "注册成功", "desc": "请验证您的邮箱以完成注册"}, "registerFailed": {"title": "注册失败", "desc": "注册失败，请检查输入信息"}, "networkError": "网络错误，请稍后重试"},
+  "errors": {
+    "firstName": "请输入姓",
+    "lastName": "请输入名",
+    "emailRequired": "请输入电子邮件",
+    "emailInvalid": "请输入有效的电子邮件",
+    "phoneRequired": "请输入手机号",
+    "phoneInvalid": "手机号格式不正确",
+    "passwordRequired": "请输入密码",
+    "passwordMin": "密码长度至少 6 位",
+    "confirmPasswordRequired": "请确认密码",
+    "passwordMismatch": "两次输入的密码不一致",
+    "inviteCodeRequired": "请输入邀请码",
+    "companyNameRequired": "请输入公司名称",
+    "agreeToTerms": "请同意服务条款"
+  }
+} 

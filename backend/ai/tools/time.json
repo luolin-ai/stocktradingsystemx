@@ -1,0 +1,18 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "Time Tool", "version": "1.0.0" },
+  "servers": [ { "url": "http://localhost:3000" } ],
+  "paths": {
+    "/api/innox/tools/time": {
+      "get": {
+        "operationId": "getTime",
+        "summary": "Get current time (supports tz & locale)",
+        "parameters": [
+          { "name": "tz", "in": "query", "required": false, "schema": { "type": "string" }, "description": "IANA timezone, e.g., Asia/Hong_Kong" },
+          { "name": "locale", "in": "query", "required": false, "schema": { "type": "string" }, "description": "BCP47 locale, e.g., zh-Hant-HK" }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+} 

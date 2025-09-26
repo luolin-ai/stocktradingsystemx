@@ -1,0 +1,167 @@
+[2025-08-26T12:13:09.456Z] STEP start +0.2ms total=0.2ms
+[2025-08-26T12:13:09.471Z] STEP parse_formData +14.7ms total=14.9ms
+[2025-08-26T12:13:09.473Z] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:13:09.476Z] STEP read_arrayBuffer +5.6ms total=20.5ms
+[2025-08-26T12:13:09.479Z] STEP import_localPdfService +2.9ms total=23.4ms
+[2025-08-26T12:13:09.480Z] LOCAL_SERVICE start
+[2025-08-26T12:13:15.787Z] STEP local_service_convert_pdf_to_md +6306.6ms total=6330.0ms
+[2025-08-26T12:13:15.788Z] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:13:15.788Z] GRAPH input textLen=9652
+[2025-08-26T12:13:16.215Z] STEP import_graph_trading +428.3ms total=6758.2ms
+[2025-08-26T12:13:30.745Z] GRAPH success htmlLen=28467
+[2025-08-26T12:18:17.082Z] [RID:o1uc23mesii6ih] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:18:17.089Z] [RID:o1uc23mesii6ih] STEP parse_formData +7.6ms total=7.7ms
+[2025-08-26T12:18:17.091Z] [RID:vsk1mbmesii4zk] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:18:17.092Z] [RID:vsk1mbmesii4zk] STEP read_arrayBuffer +3.1ms total=10.8ms
+[2025-08-26T12:18:17.094Z] [RID:vsk1mbmesii4zk] STEP import_localPdfService +2.1ms total=12.9ms
+[2025-08-26T12:18:17.096Z] [RID:vsk1mbmesii4zk] LOCAL_SERVICE start
+[2025-08-26T12:18:22.739Z] [RID:vsk1mbmesii4zk] STEP local_service_convert_pdf_to_md +5644.1ms total=5656.9ms
+[2025-08-26T12:18:22.739Z] [RID:vsk1mbmesii4zk] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:18:22.740Z] [RID:vsk1mbmesii4zk] GRAPH input textLen=9652
+[2025-08-26T12:18:23.137Z] [RID:vsk1mbmesii4zk] STEP import_graph_trading +398.5ms total=6055.5ms
+[2025-08-26T12:18:49.405Z] STEP run_trading_graph +333189.8ms total=339948.0ms
+[2025-08-26T12:18:49.406Z] GRAPH success htmlLen=31539
+[2025-08-26T12:18:49.408Z] STEP prepare_response +2.4ms total=339950.5ms
+[2025-08-26T12:21:20.609Z] [RID:dgaw4xmesim44h] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:21:20.655Z] [RID:dgaw4xmesim44h] STEP parse_formData +46.4ms total=46.5ms
+[2025-08-26T12:21:20.656Z] [RID:zcym83mesim19l] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:21:20.658Z] [RID:zcym83mesim19l] STEP read_arrayBuffer +2.6ms total=49.1ms
+[2025-08-26T12:21:20.661Z] [RID:zcym83mesim19l] STEP import_localPdfService +3.2ms total=52.4ms
+[2025-08-26T12:21:20.662Z] [RID:zcym83mesim19l] LOCAL_SERVICE start
+[2025-08-26T12:21:26.519Z] [RID:zcym83mesim19l] STEP local_service_convert_pdf_to_md +5857.8ms total=5910.2ms
+[2025-08-26T12:21:26.520Z] [RID:zcym83mesim19l] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:21:26.521Z] [RID:zcym83mesim19l] GRAPH input textLen=9652
+[2025-08-26T12:21:26.937Z] [RID:zcym83mesim19l] STEP import_graph_trading +417.9ms total=6328.1ms
+[2025-08-26T12:23:22.733Z] [RID:laeeanmesioqcs] STEP start +0.2ms total=0.2ms
+[2025-08-26T12:23:22.737Z] [RID:laeeanmesioqcs] STEP parse_formData +4.3ms total=4.5ms
+[2025-08-26T12:23:22.738Z] [RID:2vvntnmesioodn] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:23:22.739Z] [RID:2vvntnmesioodn] STEP read_arrayBuffer +2.2ms total=6.7ms
+[2025-08-26T12:23:22.741Z] [RID:2vvntnmesioodn] STEP import_localPdfService +2.4ms total=9.1ms
+[2025-08-26T12:23:22.742Z] [RID:2vvntnmesioodn] LOCAL_SERVICE start
+[2025-08-26T12:23:28.894Z] [RID:2vvntnmesioodn] STEP local_service_convert_pdf_to_md +6152.7ms total=6161.8ms
+[2025-08-26T12:23:28.895Z] [RID:2vvntnmesioodn] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:23:28.896Z] [RID:2vvntnmesioodn] GRAPH input textLen=9652
+[2025-08-26T12:23:29.320Z] [RID:2vvntnmesioodn] STEP import_graph_trading +425.6ms total=6587.4ms
+[2025-08-26T12:24:10.283Z] [RID:vsk1mbmesii4zk] STEP run_trading_graph +347145.6ms total=353201.1ms
+[2025-08-26T12:24:10.286Z] [RID:vsk1mbmesii4zk] GRAPH success htmlLen=30145
+[2025-08-26T12:24:10.288Z] [RID:vsk1mbmesii4zk] STEP prepare_response +5.5ms total=353206.6ms
+[2025-08-26T12:24:10.290Z] [RID:vsk1mbmesii4zk] DONE totalMs=353206.6
+[2025-08-26T12:24:29.383Z] [RID:2vvntnmesioodn] ERROR HANDLER Request timed out.
+[2025-08-26T12:26:18.127Z] [RID:f0m1qwmesishou] STEP start +0.2ms total=0.2ms
+[2025-08-26T12:26:18.136Z] [RID:f0m1qwmesishou] STEP parse_formData +9.2ms total=9.4ms
+[2025-08-26T12:26:18.140Z] [RID:3kc3ffmesisel5] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:26:18.143Z] [RID:3kc3ffmesisel5] STEP read_arrayBuffer +7.1ms total=16.5ms
+[2025-08-26T12:26:18.145Z] [RID:3kc3ffmesisel5] STEP import_localPdfService +2.3ms total=18.9ms
+[2025-08-26T12:26:18.146Z] [RID:3kc3ffmesisel5] LOCAL_SERVICE start
+[2025-08-26T12:26:24.679Z] [RID:3kc3ffmesisel5] STEP local_service_convert_pdf_to_md +6533.8ms total=6552.7ms
+[2025-08-26T12:26:24.680Z] [RID:3kc3ffmesisel5] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:26:24.681Z] [RID:3kc3ffmesisel5] GRAPH input textLen=9652
+[2025-08-26T12:26:25.079Z] [RID:3kc3ffmesisel5] STEP import_graph_trading +400.0ms total=6952.7ms
+[2025-08-26T12:26:44.929Z] [RID:zcym83mesim19l] STEP run_trading_graph +317991.8ms total=324319.9ms
+[2025-08-26T12:26:44.935Z] [RID:zcym83mesim19l] GRAPH success htmlLen=35318
+[2025-08-26T12:26:44.936Z] [RID:zcym83mesim19l] STEP prepare_response +6.2ms total=324326.2ms
+[2025-08-26T12:26:44.939Z] [RID:zcym83mesim19l] DONE totalMs=324326.2
+[2025-08-26T12:28:24.287Z] [RID:3kc3ffmesisel5] ERROR HANDLER Request timed out.
+[2025-08-26T12:29:09.834Z] [RID:v5gedlmesiw66i] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:29:09.838Z] [RID:v5gedlmesiw66i] STEP parse_formData +4.0ms total=4.1ms
+[2025-08-26T12:29:09.839Z] [RID:lc470imesiw3ln] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:29:09.840Z] [RID:lc470imesiw3ln] STEP read_arrayBuffer +1.9ms total=6.0ms
+[2025-08-26T12:29:09.842Z] [RID:lc470imesiw3ln] STEP import_localPdfService +1.9ms total=7.9ms
+[2025-08-26T12:29:09.842Z] [RID:lc470imesiw3ln] LOCAL_SERVICE start
+[2025-08-26T12:29:16.847Z] [RID:lc470imesiw3ln] STEP local_service_convert_pdf_to_md +7005.4ms total=7013.3ms
+[2025-08-26T12:29:16.848Z] [RID:lc470imesiw3ln] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:29:16.849Z] [RID:lc470imesiw3ln] GRAPH input textLen=9652
+[2025-08-26T12:29:17.273Z] [RID:lc470imesiw3ln] STEP import_graph_trading +426.2ms total=7439.4ms
+[2025-08-26T12:30:37.153Z] [RID:myq9qlmesiy1k0] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:30:37.159Z] [RID:myq9qlmesiy1k0] STEP parse_formData +6.0ms total=6.1ms
+[2025-08-26T12:30:37.160Z] [RID:504liwmesixylc] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:30:37.161Z] [RID:504liwmesixylc] STEP read_arrayBuffer +2.4ms total=8.5ms
+
+[2025-08-26T12:30:37.163Z] [RID:504liwmesixylc] STEP import_localPdfService +1.9ms total=10.4ms
+[2025-08-26T12:30:37.164Z] [RID:504liwmesixylc] LOCAL_SERVICE start
+[2025-08-26T12:30:44.940Z] [RID:504liwmesixylc] STEP local_service_convert_pdf_to_md +7776.3ms total=7786.7ms
+[2025-08-26T12:30:44.941Z] [RID:504liwmesixylc] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:30:44.942Z] [RID:504liwmesixylc] GRAPH input textLen=9652
+[2025-08-26T12:30:45.342Z] [RID:504liwmesixylc] STEP import_graph_trading +403.0ms total=8189.7ms
+[2025-08-26T12:30:59.844Z] [RID:lza7qcmesiyj2b] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:30:59.853Z] [RID:lza7qcmesiyj2b] STEP parse_formData +8.8ms total=8.9ms
+[2025-08-26T12:30:59.854Z] [RID:1h6wuumesiyj1i] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:30:59.858Z] [RID:1h6wuumesiyj1i] STEP read_arrayBuffer +5.1ms total=14.0ms
+[2025-08-26T12:30:59.860Z] [RID:1h6wuumesiyj1i] STEP import_localPdfService +2.2ms total=16.2ms
+[2025-08-26T12:30:59.872Z] [RID:1h6wuumesiyj1i] LOCAL_SERVICE start
+[2025-08-26T12:31:05.626Z] [RID:1h6wuumesiyj1i] STEP local_service_convert_pdf_to_md +5766.1ms total=5782.3ms
+[2025-08-26T12:31:05.628Z] [RID:1h6wuumesiyj1i] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:31:05.629Z] [RID:1h6wuumesiyj1i] GRAPH input textLen=9652
+[2025-08-26T12:31:05.948Z] [RID:1h6wuumesiyj1i] STEP import_graph_trading +322.1ms total=6104.5ms
+[2025-08-26T12:32:15.386Z] [RID:504liwmesixylc] STEP run_trading_graph +90043.8ms total=98233.4ms
+[2025-08-26T12:32:15.387Z] [RID:504liwmesixylc] GRAPH success htmlLen=6047
+[2025-08-26T12:32:15.387Z] [RID:504liwmesixylc] STEP prepare_response +1.4ms total=98234.9ms
+[2025-08-26T12:32:15.388Z] [RID:504liwmesixylc] DONE totalMs=98234.9
+[2025-08-26T12:32:35.986Z] [RID:1h6wuumesiyj1i] STEP run_trading_graph +90038.4ms total=96142.8ms
+[2025-08-26T12:32:35.987Z] [RID:1h6wuumesiyj1i] GRAPH success htmlLen=6174
+[2025-08-26T12:32:35.988Z] [RID:1h6wuumesiyj1i] STEP prepare_response +1.7ms total=96144.5ms
+[2025-08-26T12:32:35.989Z] [RID:1h6wuumesiyj1i] DONE totalMs=96144.5
+[2025-08-26T12:34:27.173Z] [RID:tzabdvmesj2z1g] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:34:27.177Z] [RID:tzabdvmesj2z1g] STEP parse_formData +4.4ms total=4.5ms
+[2025-08-26T12:34:27.178Z] [RID:nrvrlnmesj2y20] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:34:27.179Z] [RID:nrvrlnmesj2y20] STEP read_arrayBuffer +2.0ms total=6.5ms
+[2025-08-26T12:34:27.181Z] [RID:nrvrlnmesj2y20] STEP import_localPdfService +1.4ms total=7.9ms
+[2025-08-26T12:34:27.181Z] [RID:nrvrlnmesj2y20] LOCAL_SERVICE start
+[2025-08-26T12:34:33.688Z] [RID:nrvrlnmesj2y20] STEP local_service_convert_pdf_to_md +6507.7ms total=6515.7ms
+[2025-08-26T12:34:33.689Z] [RID:nrvrlnmesj2y20] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:34:33.690Z] [RID:nrvrlnmesj2y20] GRAPH input textLen=9652
+[2025-08-26T12:34:34.019Z] [RID:nrvrlnmesj2y20] STEP import_graph_trading +330.3ms total=6845.9ms
+[2025-08-26T12:35:56.469Z] [RID:nrvrlnmesj2y20] STEP run_trading_graph +82450.3ms total=89296.3ms
+[2025-08-26T12:35:56.470Z] [RID:nrvrlnmesj2y20] GRAPH success htmlLen=7131
+[2025-08-26T12:35:56.470Z] [RID:nrvrlnmesj2y20] STEP prepare_response +1.7ms total=89298.0ms
+[2025-08-26T12:35:56.471Z] [RID:nrvrlnmesj2y20] DONE totalMs=89298
+[2025-08-26T12:38:44.057Z] [RID:c5wkoymesj8h95] STEP start +0.2ms total=0.2ms
+[2025-08-26T12:38:44.062Z] [RID:c5wkoymesj8h95] STEP parse_formData +4.6ms total=4.8ms
+[2025-08-26T12:38:44.063Z] [RID:6jw33fmesj8ekl] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:38:44.064Z] [RID:6jw33fmesj8ekl] STEP read_arrayBuffer +2.2ms total=6.9ms
+[2025-08-26T12:38:44.066Z] [RID:6jw33fmesj8ekl] STEP import_localPdfService +2.0ms total=8.9ms
+[2025-08-26T12:38:44.067Z] [RID:6jw33fmesj8ekl] LOCAL_SERVICE start
+[2025-08-26T12:38:53.271Z] [RID:6jw33fmesj8ekl] STEP local_service_convert_pdf_to_md +9205.2ms total=9214.1ms
+[2025-08-26T12:38:53.272Z] [RID:6jw33fmesj8ekl] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:38:53.273Z] [RID:6jw33fmesj8ekl] GRAPH input textLen=9652
+[2025-08-26T12:38:53.679Z] [RID:6jw33fmesj8ekl] STEP import_graph_trading +408.1ms total=9622.2ms
+[2025-08-26T12:40:53.784Z] [RID:6jw33fmesj8ekl] ERROR HANDLER Request timed out.
+[2025-08-26T12:41:21.509Z] [RID:uraw4tmesjbuqt] STEP start +0.2ms total=0.2ms
+[2025-08-26T12:41:21.514Z] [RID:uraw4tmesjbuqt] STEP parse_formData +5.3ms total=5.5ms
+[2025-08-26T12:41:21.515Z] [RID:31bztomesjbtcd] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:41:21.518Z] [RID:31bztomesjbtcd] STEP read_arrayBuffer +3.3ms total=8.8ms
+[2025-08-26T12:41:21.520Z] [RID:31bztomesjbtcd] STEP import_localPdfService +1.9ms total=10.7ms
+[2025-08-26T12:41:21.520Z] [RID:31bztomesjbtcd] LOCAL_SERVICE start
+[2025-08-26T12:41:27.866Z] [RID:31bztomesjbtcd] STEP local_service_convert_pdf_to_md +6345.5ms total=6356.2ms
+[2025-08-26T12:41:27.867Z] [RID:31bztomesjbtcd] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:41:27.868Z] [RID:31bztomesjbtcd] GRAPH input textLen=9652
+[2025-08-26T12:41:28.179Z] [RID:31bztomesjbtcd] STEP import_graph_trading +312.7ms total=6669.0ms
+[2025-08-26T12:43:05.070Z] [RID:31bztomesjbtcd] ERROR HANDLER Request timed out.
+[2025-08-26T12:45:52.888Z] [RID:fqhgy9mesjho53] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:45:52.892Z] [RID:fqhgy9mesjho53] STEP parse_formData +4.2ms total=4.3ms
+[2025-08-26T12:45:52.893Z] [RID:cg9xtamesjhliz] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:45:52.894Z] [RID:cg9xtamesjhliz] STEP read_arrayBuffer +2.1ms total=6.4ms
+[2025-08-26T12:45:52.896Z] [RID:cg9xtamesjhliz] STEP import_localPdfService +2.0ms total=8.4ms
+[2025-08-26T12:45:52.897Z] [RID:cg9xtamesjhliz] LOCAL_SERVICE start
+[2025-08-26T12:45:58.811Z] [RID:cg9xtamesjhliz] STEP local_service_convert_pdf_to_md +5915.3ms total=5923.6ms
+[2025-08-26T12:45:58.812Z] [RID:cg9xtamesjhliz] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:45:58.813Z] [RID:cg9xtamesjhliz] GRAPH input textLen=9652
+[2025-08-26T12:45:59.259Z] [RID:cg9xtamesjhliz] STEP import_graph_trading +447.6ms total=6371.2ms
+[2025-08-26T12:49:14.856Z] [RID:cg9xtamesjhliz] STEP run_trading_graph +195595.6ms total=201966.8ms
+[2025-08-26T12:49:14.856Z] [RID:cg9xtamesjhliz] GRAPH success htmlLen=13103
+[2025-08-26T12:49:14.857Z] [RID:cg9xtamesjhliz] STEP prepare_response +1.6ms total=201968.4ms
+[2025-08-26T12:49:14.858Z] [RID:cg9xtamesjhliz] DONE totalMs=201968.4
+[2025-08-26T12:54:39.063Z] [RID:d267apmesjsy53] STEP start +0.1ms total=0.1ms
+[2025-08-26T12:54:39.067Z] [RID:d267apmesjsy53] STEP parse_formData +4.0ms total=4.1ms
+[2025-08-26T12:54:39.068Z] [RID:rkiqx3mesjsvfp] RECEIVED file name=1001200180138229-6-20250731-1754391796747(1).pdf size=221589
+[2025-08-26T12:54:39.069Z] [RID:rkiqx3mesjsvfp] STEP read_arrayBuffer +1.9ms total=6.0ms
+[2025-08-26T12:54:39.071Z] [RID:rkiqx3mesjsvfp] STEP import_localPdfService +2.6ms total=8.5ms
+[2025-08-26T12:54:39.072Z] [RID:rkiqx3mesjsvfp] LOCAL_SERVICE start
+[2025-08-26T12:54:45.966Z] [RID:rkiqx3mesjsvfp] STEP local_service_convert_pdf_to_md +6894.6ms total=6903.1ms
+[2025-08-26T12:54:45.967Z] [RID:rkiqx3mesjsvfp] LOCAL_SERVICE success mdLen=9652
+[2025-08-26T12:54:45.968Z] [RID:rkiqx3mesjsvfp] GRAPH input textLen=9652
+[2025-08-26T12:54:46.365Z] [RID:rkiqx3mesjsvfp] STEP import_graph_trading +398.9ms total=7302.1ms
+[2025-08-26T12:58:09.793Z] [RID:rkiqx3mesjsvfp] STEP run_trading_graph +203428.7ms total=210730.7ms
+[2025-08-26T12:58:09.795Z] [RID:rkiqx3mesjsvfp] GRAPH success htmlLen=12963
+[2025-08-26T12:58:09.798Z] [RID:rkiqx3mesjsvfp] STEP prepare_response +5.2ms total=210736.0ms
+[2025-08-26T12:58:09.800Z] [RID:rkiqx3mesjsvfp] DONE totalMs=210736

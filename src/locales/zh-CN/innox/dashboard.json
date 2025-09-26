@@ -1,0 +1,81 @@
+{
+  "loading": "加载中…",
+  "refresh": "刷新",
+  "header": {
+    "title": "INNOX 交易系统",
+    "welcome": "欢迎，{{first}} {{last}}"
+  },
+  "markets": {
+    "snapshot": "市场快照",
+    "updating": "更新中…",
+    "region": {
+      "asia": "亚洲",
+      "america": "美洲"
+    }
+  },
+  "recommend": {
+    "title": "热门推荐",
+    "refresh": "刷新推荐",
+    "hk": "港股",
+    "us": "美股",
+    "loading": "加载中…"
+  },
+  "yf": {
+    "hkPick": "港股精选",
+    "gainersHK": "当日最大升幅 - 香港",
+    "losersHK": "当日最大跌幅 - 香港",
+    "activesHK": "最大成交量股票 - 香港",
+    "loading": "加载中…"
+  },
+  "volume": "成交量",
+  "news": {
+    "title": "7x24 快讯",
+    "tabs": {
+      "us": "美股",
+      "hk": "港股",
+      "cn": "A股"
+    },
+    "none": "暂无快讯",
+    "viewMore": "查看更多"
+  },
+  "overview": {
+    "totalTrades": "总交易次数",
+    "totalProfit": "总收益",
+    "winRate": "胜率",
+    "averageReturn": "平均收益"
+  },
+  "quick": {
+    "title": "快速操作",
+    "trading": "交易分析",
+    "analysis": "数据分析",
+    "settings": "系统设置"
+  },
+  "recent": {
+    "title": "最近交易",
+    "buy": "买入",
+    "sell": "卖出",
+    "none": "暂无交易记录"
+  },
+  "top": {
+    "title": "表现最佳的股票",
+    "trades": "{{count}} 笔交易",
+    "none": "暂无数据"
+  },
+  "market": {
+    "status": "市场状态",
+    "open": "开盘",
+    "close": "收盘"
+  },
+  "updatedAt": "更新时间",
+  "index": {
+    "title": "指数走势",
+    "hsiName": "恒生指数",
+    "spxName": "标普500",
+    "hsiTicker": "HK: HSI",
+    "spxTicker": "US: SPX"
+  },
+  "noData": "暂无数据",
+  "calendar": {
+    "title": "财经日历"
+  }
+} 

@@ -1,0 +1,193 @@
+{
+  "title": "AI Assistant",
+  "welcome": "Hello! I'm your AI assistant, how can I help you today?",
+  "newChat": "New Chat",
+  "header": {
+    "selectChat": "Select Chat",
+    "aiSession": "AI Session"
+  },
+  "actions": {
+    "newChat": "New Chat",
+    "switchChat": "Switch Chat",
+    "favorite": "Favorite",
+    "unfavorite": "Unfavorite",
+    "delete": "Delete",
+    "deleteChat": "Delete Chat",
+    "refresh": "Refresh AI Session",
+    "stats": "AI Statistics",
+    "cors": "CORS Solutions",
+    "apiTest": "API Test",
+    "backToChat": "Back to Chat",
+    "multiCompare": "Multi-Compare",
+    "stop": "Stop"
+  },
+  "toast": {
+    "newChat": {
+      "title": "New Chat",
+      "description": "New chat session created"
+    },
+    "switchChat": {
+      "title": "Switch Chat",
+      "description": "Switched to: {title}"
+    },
+    "favorite": {
+      "title": "Favorited",
+      "description": "Added to favorites: {title}"
+    },
+    "unfavorite": {
+      "title": "Unfavorited",
+      "description": "Removed from favorites: {title}"
+    },
+    "delete": {
+      "title": "Deleted",
+      "description": "Chat deleted: {title}"
+    },
+    "refreshSuccess": {
+      "title": "AI Session Refreshed",
+      "description": "NextFlow API connection successful, AI session recreated"
+    },
+    "refreshFailed": {
+      "title": "Refresh Failed",
+      "description": "NextFlow API connection failed: {error}"
+    },
+    "dataSuccess": {
+      "title": "Data Retrieved",
+      "description": "Successfully retrieved financial data for {symbol}"
+    },
+    "aiResponse": {
+      "title": "AI Response",
+      "description": "Received response from AI assistant"
+    },
+    "requestFailed": {
+      "title": "Request Failed",
+      "description": "Unable to connect to AI service, please check your network connection or try again later"
+    },
+    "cors": {
+      "title": "CORS Solutions",
+      "description": "1) Install CORS browser extension 2) Use incognito mode 3) Try different browser"
+    },
+    "toolCall": {
+      "title": "Tool Call",
+      "description": "Executing: {toolName} - {functionName}"
+    },
+    "loginRequired": {
+      "title": "Login Required",
+      "description": "Please login to use Copilot Chat"
+    }
+  },
+  "errors": {
+    "networkFailed": "Network connection failed, please check your network settings or proxy configuration",
+    "proxyFailed": "Proxy connection failed, please check your proxy settings",
+    "unknown": "Unknown error"
+  },
+  "stats": {
+    "title": "AI System Statistics",
+    "totalRequests": "Total Requests",
+    "totalTokens": "Total Tokens",
+    "averageResponseTime": "Average Response Time",
+    "currentSession": "Current AI Session",
+    "notCreated": "Not Created"
+  },
+  "input": {
+    "placeholder": "Enter your question...",
+    "enterToSend": "Press Enter to send, Shift+Enter for new line",
+    "pleaseInput": "Please enter content",
+    "pleaseInputQuestion": "Please enter your question first",
+    "attachment": "Attachment",
+    "emoji": "Emoji",
+    "send": "Send"
+  },
+  "compare": {
+    "title": "Select stocks for trend comparison",
+    "placeholder": "Enter code/name/exchange...",
+    "search": "Search",
+    "maxSelection": "Maximum 6 stocks allowed",
+    "searching": "Searching...",
+    "noResults": "Enter keywords and search",
+    "cancel": "Cancel",
+    "startCompare": "Start Compare",
+    "add": "Add"
+  },
+  "financial": {
+    "data": "Financial Data",
+    "chart": "Chart",
+    "businessStructure": "Business Structure",
+    "year": "Year",
+    "name": "Name",
+    "revenue": "Revenue (100M)",
+    "percentage": "Percentage (%)"
+  },
+  "messages": {
+    "processingRequest": "Processing your request: \"{input}\"",
+    "errorProcessing": "Sorry, there was an error processing your request: \"{input}\". Please try again later or contact technical support.",
+    "financialData": "Retrieved financial data for {symbol}. Please check the financial information display below."
+  },
+  "suggestions": {
+    "title": "Suggested Questions",
+    "questions": [
+      "How can I analyze market trends?",
+      "What are the key financial ratios to consider?",
+      "Can you explain P/E ratio?",
+      "How to evaluate a company's growth potential?"
+    ]
+  },
+  "thinking": "AI is thinking...",
+  "generating": "Generating...",
+  "guide": { "title": "You may ask", "refresh": "Refresh", "empty": "No suggestions" },
+  "shareCard": "Share Card",
+  "shareCardPreview": "Share Card Preview",
+  "aiAnswer": "AI Answer",
+  "scanQrToView": "Scan the QR code for details",
+  "downloadPng": "Download PNG",
+  "multiCompare": {
+    "title": "Multi-Compare",
+    "chartTitle": "Multi-Symbol Trend Comparison (Normalized)",
+    "aiAnalysis": "Ask AI to analyze this chart",
+    "analysisPrompt": "Please analyze this K-line chart, list the trends, support/resistance levels and risks"
+  },
+  "chart": {
+    "historyKLine": "Historical K-Line",
+    "aiAnalysis": "Ask AI to analyze this chart",
+    "addToCompare": "Add to Compare"
+  },
+  "financialData": {
+    "title": "Financial Data",
+    "display": "Financial Data Display",
+    "loaded": "Data loaded, please check the detailed information below"
+  },
+  "toolCall": {
+    "title": "Tool Call",
+    "display": "Tool Call Status Display",
+    "executing": "Executing...",
+    "defaultName": "Tool Call",
+    "executingTool": "Executing: {toolName} - {functionName}"
+  },
+  "copy": {
+    "success": "Copy Success",
+    "failed": "Copy Failed",
+    "exception": "Copy operation exception",
+    "message": "Copy message"
+  },
+  "sidebar": {
+    "history": "Chat History",
+    "searchPlaceholder": "Search chats...",
+    "favorites": "Favorites",
+    "recent": "Recent Chats",
+    "noMatch": "No matching chats found",
+    "empty": "No chats yet",
+    "startFirst": "Start your first chat"
+  },
+  "date": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "{n} days ago"
+  },
+  "quick": {
+    "keyLevels": "Key support and resistance in the coming week?",
+    "volumePrice": "Any divergence between volume and price recently?",
+    "reversal": "Are there signs of trend reversal?",
+    "keyLevelsLabel": "Key Levels",
+    "volumePriceLabel": "Volume-Price",
+    "reversalLabel": "Reversal"
+  }
+} 

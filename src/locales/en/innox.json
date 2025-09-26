@@ -1,0 +1,100 @@
+{
+  "title": "INNOX",
+  "messages": {
+    "logoutSuccess": "Logged out",
+    "logoutConfirm": "You have successfully logged out",
+    "actionRequired": "Action required",
+    "awaitingApproval": "Your account is pending approval.",
+    "verifyEmail": "Please verify your email address.",
+    "renewMembership": "Please renew or upgrade your membership to continue.",
+    "membershipExpiredTitle": "Membership expired"
+  },
+  "dashboard": {
+    "welcome": "Welcome to INNOX AI",
+    "subtitle": "Your intelligent AI assistant, providing comprehensive analysis and support",
+    "stats": {
+      "totalUsers": "Total Users",
+      "activeSessions": "Active Sessions",
+      "responseTime": "Response Time",
+      "accuracy": "Accuracy"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "description": "Start using various features of INNOX AI, including data analysis, chart generation, intelligent screening, etc."
+    }
+  },
+  "trading": {
+    "title": "Trading",
+    "subtitle": "Advanced trading platform with real-time data and analysis"
+  },
+  "analysis": {
+    "title": "Data Analysis",
+    "subtitle": "Deep analysis of your data for valuable insights",
+    "startAnalysisButton": "Start Analysis",
+    "tools": {
+      "userBehavior": {
+        "title": "User Behavior Analysis",
+        "description": "Analyze user patterns and preferences"
+      },
+      "performanceTrends": {
+        "title": "Performance Trends",
+        "description": "Monitor system performance and response times"
+      },
+      "dataInsights": {
+        "title": "Data Insights",
+        "description": "Deep data analysis and visualization"
+      },
+      "anomalyDetection": {
+        "title": "Anomaly Detection",
+        "description": "Identify abnormal patterns and potential issues"
+      }
+    },
+    "quickAnalysis": {
+      "title": "Quick Analysis",
+      "description": "Choose the type of data you want to analyze, and we'll generate detailed reports and visualizations for you."
+    }
+  },
+  "charting": {
+    "title": "Charting",
+    "subtitle": "Powerful charting tools to visualize market trends"
+  },
+  "screener": {
+    "title": "Screener",
+    "subtitle": "Filter and screen stocks based on custom criteria"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Configure your account and application preferences"
+  },
+  "resources": {
+    "title": "Resources",
+    "subtitle": "Educational materials and resources to enhance your knowledge"
+  },
+  "userManagement": {
+    "title": "User Management",
+    "subtitle": "Manage users and their permissions"
+  },
+  "copilot": {
+    "title": "AI Copilot",
+    "subtitle": "Your AI assistant providing market insights and analysis"
+  },
+  "theme": {
+    "title": "Theme Configurator",
+    "colorTheme": "Color Theme",
+    "colors": {
+      "purple": "Purple",
+      "green": "Green",
+      "orange": "Orange",
+      "red": "Red",
+      "blue": "Blue",
+      "teal": "Teal"
+    },
+    "backgroundContrast": "Background Contrast",
+    "contrast": { "default": "Default", "high": "High Contrast" },
+    "sidebarMode": "Sidebar Mode",
+    "sidebar": { "expanded": "Expanded", "collapsed": "Collapsed" },
+    "displayMode": "Display Mode",
+    "display": { "lightMode": "Switch to Light Mode", "darkMode": "Switch to Dark Mode" },
+    "resetTheme": "Reset Theme"
+  }
+} 

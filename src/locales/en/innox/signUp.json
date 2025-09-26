@@ -1,0 +1,45 @@
+{
+  "title": "Create Account",
+  "subtitle": "Please fill in the details to complete registration",
+  "info": { "inviteNotice": "This system uses invitation-only registration. You need a valid invite code. Please contact your company admin or system administrator." },
+  "form": {
+    "firstName": { "label": "First Name", "placeholder": "Enter your first name" },
+    "lastName": { "label": "Last Name", "placeholder": "Enter your last name" },
+    "email": { "label": "Email", "placeholder": "Enter your email" },
+    "companyName": { "label": "Company Name", "placeholder": "Enter your company name" },
+    "phone": { "label": "Phone", "placeholder": "Enter your phone number" },
+    "inviteCode": { "label": "Invite Code", "placeholder": "Enter your invite code" },
+    "password": { "label": "Password", "placeholder": "Enter your password" },
+    "confirmPassword": { "label": "Confirm Password", "placeholder": "Re-enter your password" }
+  },
+  "terms": { "prefix": "I have read and agree to the", "terms": "Terms of Service", "and": "and", "privacy": "Privacy Policy" },
+  "actions": { "registering": "Registering...", "createAccount": "Create Account" },
+  "login": { "prompt": "Already have an account?", "link": "Sign in now" },
+  "notes": {
+    "title": "Registration Notes:",
+    "invite": "• Invitation-only registration. A valid invite code is required",
+    "getInvite": "• Invite code can be obtained from your company admin or system admin",
+    "company": "• Please enter the correct company name for license management",
+    "inherit": "• After registration, you will inherit inviter permissions and company info"
+  },
+  "toasts": {
+    "registerSuccess": { "title": "Registration Successful", "desc": "Please verify your email to complete registration" },
+    "registerFailed": { "title": "Registration Failed", "desc": "Registration failed. Please check your inputs" },
+    "networkError": "Network error, please try again later"
+  },
+  "errors": {
+    "firstName": "Please enter your first name",
+    "lastName": "Please enter your last name",
+    "emailRequired": "Please enter your email",
+    "emailInvalid": "Please enter a valid email",
+    "phoneRequired": "Please enter your phone number",
+    "phoneInvalid": "Invalid phone number",
+    "passwordRequired": "Please enter your password",
+    "passwordMin": "Password must be at least 6 characters",
+    "confirmPasswordRequired": "Please confirm your password",
+    "passwordMismatch": "Passwords do not match",
+    "inviteCodeRequired": "Please enter your invite code",
+    "companyNameRequired": "Please enter your company name",
+    "agreeToTerms": "Please agree to the terms"
+  }
+} 

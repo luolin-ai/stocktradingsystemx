@@ -1,0 +1,221 @@
+[2025-08-30T18:58:32.746Z] [cp01azmeymjbx3] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T18:58:32.749Z] [cp01azmeymjbx3] PARSE trades=12
+[2025-08-30T18:59:47.418Z] [cp01azmeymjbx3] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T18:59:47.420Z] [cp01azmeymjbx3] PUBLISH start
+[2025-08-30T19:01:37.428Z] [cp01azmeymjbx3] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T19:02:22.444Z] [cp01azmeymjbx3] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T19:02:22.447Z] [cp01azmeymjbx3] PUBLISH fallback template
+[2025-08-30T19:02:22.459Z] [cp01azmeymjbx3] PUBLISH end htmlLen=13160
+[2025-08-30T19:02:22.901Z] [cp01azmeymjbx3] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-cp01azmeymjbx3.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-cp01azmeymjbx3.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T190222Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=fd00357525dc2323c793dbb3f6f41acd1304180a38b3e92ddf4f75091ce4f362
+[2025-08-30T19:02:22.902Z] [cp01azmeymjbx3] DONE ok
+[2025-08-30T19:46:37.582Z] [lwii2ameyo9ybg] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T19:46:37.584Z] [lwii2ameyo9ybg] PARSE trades=12
+[2025-08-30T19:47:10.995Z] [lwii2ameyo9ybg] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T19:47:10.996Z] [lwii2ameyo9ybg] PUBLISH start
+[2025-08-30T19:49:01.005Z] [lwii2ameyo9ybg] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T19:49:46.010Z] [lwii2ameyo9ybg] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T19:49:46.013Z] [lwii2ameyo9ybg] PUBLISH fallback template
+[2025-08-30T19:49:46.013Z] [lwii2ameyo9ybg] PUBLISH end htmlLen=12877
+[2025-08-30T19:49:46.385Z] [lwii2ameyo9ybg] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-lwii2ameyo9ybg.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-lwii2ameyo9ybg.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T194946Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=1f63b655a97be968dd64b8940cb48f3766dc5e485156268326a1a09dd46cb616
+[2025-08-30T19:49:46.386Z] [lwii2ameyo9ybg] DONE ok
+[2025-08-30T19:58:21.387Z] [c71emnmeyop1ee] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T19:58:21.390Z] [c71emnmeyop1ee] PARSE trades=12
+[2025-08-30T19:58:50.399Z] [c71emnmeyop1ee] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T19:58:50.400Z] [c71emnmeyop1ee] PUBLISH start
+[2025-08-30T20:00:40.417Z] [c71emnmeyop1ee] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T20:01:25.422Z] [c71emnmeyop1ee] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T20:01:25.425Z] [c71emnmeyop1ee] PUBLISH fallback template
+[2025-08-30T20:01:25.426Z] [c71emnmeyop1ee] PUBLISH end htmlLen=13119
+[2025-08-30T20:01:25.794Z] [c71emnmeyop1ee] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-c71emnmeyop1ee.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-c71emnmeyop1ee.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T200125Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5e2bcd1f8ec663301a7da5df8b1df63b348e265420636fb13755f8341b683069
+[2025-08-30T20:01:25.794Z] [c71emnmeyop1ee] DONE ok
+[2025-08-30T20:11:32.232Z] [4zb5yumeyp5zaz] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T20:11:32.233Z] [4zb5yumeyp5zaz] PARSE trades=12
+[2025-08-30T20:12:36.880Z] [4zb5yumeyp5zaz] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T20:12:36.882Z] [4zb5yumeyp5zaz] PUBLISH start
+[2025-08-30T20:14:26.890Z] [4zb5yumeyp5zaz] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T20:15:11.902Z] [4zb5yumeyp5zaz] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T20:15:11.904Z] [4zb5yumeyp5zaz] PUBLISH fallback template
+[2025-08-30T20:15:11.905Z] [4zb5yumeyp5zaz] PUBLISH end htmlLen=13131
+[2025-08-30T20:15:12.276Z] [4zb5yumeyp5zaz] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-4zb5yumeyp5zaz.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-4zb5yumeyp5zaz.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T201512Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=70c3d3ce821a4607e446d1f6b88785b77c03feee005be759755dee51a26b72a9
+[2025-08-30T20:15:12.277Z] [4zb5yumeyp5zaz] DONE ok
+[2025-08-30T20:30:49.800Z] [rzxprgmeypueeq] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T20:30:49.803Z] [rzxprgmeypueeq] PARSE trades=12
+[2025-08-30T20:31:28.761Z] [rzxprgmeypueeq] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T20:31:28.767Z] [rzxprgmeypueeq] PUBLISH start
+[2025-08-30T20:33:18.776Z] [rzxprgmeypueeq] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T20:34:03.788Z] [rzxprgmeypueeq] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T20:34:03.790Z] [rzxprgmeypueeq] PUBLISH fallback template
+[2025-08-30T20:34:03.791Z] [rzxprgmeypueeq] PUBLISH end htmlLen=12832
+[2025-08-30T20:34:04.160Z] [rzxprgmeypueeq] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-rzxprgmeypueeq.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-rzxprgmeypueeq.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T203404Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=833de6a9733663e27c3403db61e9343f3815149141c43382c48914d205648515
+[2025-08-30T20:34:04.161Z] [rzxprgmeypueeq] DONE ok
+[2025-08-30T20:36:50.721Z] [dxfsh9meyq267a] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T20:36:50.723Z] [dxfsh9meyq267a] PARSE trades=12
+[2025-08-30T20:37:22.949Z] [dxfsh9meyq267a] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T20:37:22.950Z] [dxfsh9meyq267a] PUBLISH start
+[2025-08-30T20:42:57.284Z] [i7ycplmeyqaddb] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T20:42:57.286Z] [i7ycplmeyqaddb] PARSE trades=12
+[2025-08-30T20:43:32.276Z] [i7ycplmeyqaddb] ERROR parallel Unexpected end of JSON input
+[2025-08-30T20:43:32.280Z] [i7ycplmeyqaddb] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T20:43:32.281Z] [i7ycplmeyqaddb] PUBLISH start
+[2025-08-30T20:45:22.300Z] [i7ycplmeyqaddb] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T21:02:06.006Z] [t07y5lmeyqyx7t] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:02:06.008Z] [t07y5lmeyqyx7t] PARSE trades=12
+[2025-08-30T21:02:39.278Z] [t07y5lmeyqyx7t] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T21:02:39.280Z] [t07y5lmeyqyx7t] PUBLISH start
+[2025-08-30T21:04:29.303Z] [t07y5lmeyqyx7t] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T21:05:14.314Z] [t07y5lmeyqyx7t] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:05:14.317Z] [t07y5lmeyqyx7t] PUBLISH fallback template
+[2025-08-30T21:05:14.318Z] [t07y5lmeyqyx7t] PUBLISH end htmlLen=13009
+[2025-08-30T21:05:14.712Z] [t07y5lmeyqyx7t] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-t07y5lmeyqyx7t.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-t07y5lmeyqyx7t.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T210514Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=e1e7f14f3174f9cea7ddf68d682d3eca40f8b9362ffaa347f3471cc137c17d0f
+[2025-08-30T21:05:14.712Z] [t07y5lmeyqyx7t] DONE ok
+[2025-08-30T21:11:12.810Z] [mae9jhmeyral12] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:11:12.812Z] [mae9jhmeyral12] PARSE trades=12
+[2025-08-30T21:11:39.374Z] [mae9jhmeyral12] CHARTS total=8 closedTrades=5 equityPts=5
+[2025-08-30T21:11:39.375Z] [mae9jhmeyral12] PUBLISH start
+[2025-08-30T21:13:29.390Z] [mae9jhmeyral12] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T21:14:14.430Z] [mae9jhmeyral12] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:14:14.433Z] [mae9jhmeyral12] PUBLISH fallback template
+[2025-08-30T21:14:14.504Z] [mae9jhmeyral12] PUBLISH end htmlLen=12751
+[2025-08-30T21:14:16.585Z] [mae9jhmeyral12] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-mae9jhmeyral12.html url=http://47.237.162.225:9000/files/innox-stocksettings/trading/_/_-mae9jhmeyral12.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T211416Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=9832275510a829d74493bee6a17a5958c4002d0dce5e1e41b6ac8690debecea3
+[2025-08-30T21:14:16.588Z] [mae9jhmeyral12] DONE ok
+[2025-08-30T21:27:03.129Z] [ovkid1meyruwqx] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:27:03.131Z] [ovkid1meyruwqx] PARSE trades=12
+[2025-08-30T21:27:34.800Z] [ovkid1meyruwqx] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:27:34.801Z] [ovkid1meyruwqx] PUBLISH start
+[2025-08-30T21:29:00.784Z] [jtt5mqmeyrxlbt] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:29:00.786Z] [jtt5mqmeyrxlbt] PARSE trades=12
+[2025-08-30T21:29:31.678Z] [jtt5mqmeyrxlbt] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:29:31.679Z] [jtt5mqmeyrxlbt] PUBLISH start
+[2025-08-30T21:29:42.554Z] [rnj5wmmeyryjt4] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:29:42.556Z] [rnj5wmmeyryjt4] PARSE trades=12
+[2025-08-30T21:30:13.329Z] [rnj5wmmeyryjt4] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:30:13.330Z] [rnj5wmmeyryjt4] PUBLISH start
+[2025-08-30T21:30:16.686Z] [jtt5mqmeyrxlbt] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:30:42.287Z] [rk9tccmeyrzvq0] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:30:42.288Z] [rk9tccmeyrzvq0] PARSE trades=12
+[2025-08-30T21:30:58.338Z] [rnj5wmmeyryjt4] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:31:01.695Z] [jtt5mqmeyrxlbt] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:31:01.698Z] [jtt5mqmeyrxlbt] PUBLISH fallback template
+[2025-08-30T21:31:01.699Z] [jtt5mqmeyrxlbt] PUBLISH end htmlLen=9403
+[2025-08-30T21:31:10.057Z] [jtt5mqmeyrxlbt] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-jtt5mqmeyrxlbt.html url=http://47.237.162.225:9000/files/trading/_/_-jtt5mqmeyrxlbt.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T213110Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=d088b94f2aa8264b98e8e88a8697a095f0b729fe12261e5efb4b17df98e18cdd
+[2025-08-30T21:31:10.058Z] [jtt5mqmeyrxlbt] DONE ok
+[2025-08-30T21:31:14.788Z] [rk9tccmeyrzvq0] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:31:14.794Z] [rk9tccmeyrzvq0] PUBLISH start
+[2025-08-30T21:31:59.808Z] [rk9tccmeyrzvq0] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:32:17.612Z] [xqeoqxmeys1vdy] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:32:17.613Z] [xqeoqxmeys1vdy] PARSE trades=12
+[2025-08-30T21:35:16.999Z] [0nuuifmeys5pt7] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:35:17.001Z] [0nuuifmeys5pt7] PARSE trades=12
+[2025-08-30T21:36:43.737Z] [9rndgbmeys7jh9] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:36:43.739Z] [9rndgbmeys7jh9] PARSE trades=12
+[2025-08-30T21:37:13.554Z] [9rndgbmeys7jh9] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:37:13.555Z] [9rndgbmeys7jh9] PUBLISH start
+[2025-08-30T21:37:40.829Z] [oca7g0meys8ugs] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:37:40.830Z] [oca7g0meys8ugs] PARSE trades=12
+[2025-08-30T21:37:59.302Z] [4800dtmeys993u] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:37:59.305Z] [4800dtmeys993u] PARSE trades=12
+[2025-08-30T21:38:11.210Z] [oca7g0meys8ugs] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:38:11.212Z] [oca7g0meys8ugs] PUBLISH start
+[2025-08-30T21:38:14.153Z] [sdib74meys9kho] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:38:14.153Z] [sdib74meys9kho] PARSE trades=12
+[2025-08-30T21:38:30.196Z] [4800dtmeys993u] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:38:30.198Z] [4800dtmeys993u] PUBLISH start
+[2025-08-30T21:38:37.589Z] [sdib74meys9kho] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:38:37.590Z] [sdib74meys9kho] PUBLISH start
+[2025-08-30T21:38:56.226Z] [oca7g0meys8ugs] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:39:15.201Z] [4800dtmeys993u] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:39:22.598Z] [sdib74meys9kho] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:39:32.191Z] [4800dtmeys993u] PUBLISH2 ok htmlLen=3038
+[2025-08-30T21:39:32.192Z] [4800dtmeys993u] PUBLISH end htmlLen=3038
+[2025-08-30T21:39:37.958Z] [4800dtmeys993u] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-4800dtmeys993u.html url=http://47.237.162.225:9000/files/trading/_/_-4800dtmeys993u.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T213937Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=62a7198bb589e8275af58fce54d904d220da2c007ca8a9f634a737c3d1679064
+[2025-08-30T21:39:37.959Z] [4800dtmeys993u] DONE ok
+[2025-08-30T21:39:41.231Z] [oca7g0meys8ugs] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:39:41.234Z] [oca7g0meys8ugs] PUBLISH fallback template
+[2025-08-30T21:39:41.235Z] [oca7g0meys8ugs] PUBLISH end htmlLen=9121
+[2025-08-30T21:39:46.630Z] [oca7g0meys8ugs] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-oca7g0meys8ugs.html url=http://47.237.162.225:9000/files/trading/_/_-oca7g0meys8ugs.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T213946Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8804eb9781d15a29eb7bb76edb01a8fe06aeda8e602dac5814164a3732092e30
+[2025-08-30T21:39:46.631Z] [oca7g0meys8ugs] DONE ok
+[2025-08-30T21:40:07.604Z] [sdib74meys9kho] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:40:07.605Z] [sdib74meys9kho] PUBLISH fallback template
+[2025-08-30T21:40:07.605Z] [sdib74meys9kho] PUBLISH end htmlLen=8913
+[2025-08-30T21:40:13.517Z] [sdib74meys9kho] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-sdib74meys9kho.html url=http://47.237.162.225:9000/files/trading/_/_-sdib74meys9kho.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T214013Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=2f2105d554dde5d7bf17f5972817a3d174090a67cefb1fb6e57ab91dd9ae6c7d
+[2025-08-30T21:40:13.518Z] [sdib74meys9kho] DONE ok
+[2025-08-30T21:43:24.181Z] [klbubimeysg3ha] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:43:24.183Z] [klbubimeysg3ha] PARSE trades=12
+[2025-08-30T21:44:04.667Z] [klbubimeysg3ha] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:44:04.667Z] [klbubimeysg3ha] PUBLISH start
+[2025-08-30T21:44:49.682Z] [klbubimeysg3ha] TIMEOUT PUBLISH1 45000ms
+[2025-08-30T21:45:34.685Z] [klbubimeysg3ha] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:45:34.688Z] [klbubimeysg3ha] PUBLISH fallback template
+[2025-08-30T21:45:34.689Z] [klbubimeysg3ha] PUBLISH end htmlLen=9099
+[2025-08-30T21:45:40.563Z] [klbubimeysg3ha] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-klbubimeysg3ha.html url=http://47.237.162.225:9000/files/trading/_/_-klbubimeysg3ha.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T214540Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f815d933a4953837addf876d429abf0148b1933d8f3917d31401f4c2b2631270
+[2025-08-30T21:45:40.564Z] [klbubimeysg3ha] DONE ok
+[2025-08-30T21:48:44.488Z] [9cwkgkmeysmzr5] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:48:44.491Z] [9cwkgkmeysmzr5] PARSE trades=12
+[2025-08-30T21:49:18.919Z] [9cwkgkmeysmzr5] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:49:18.919Z] [9cwkgkmeysmzr5] PUBLISH start
+[2025-08-30T21:51:08.924Z] [9cwkgkmeysmzr5] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T21:51:53.929Z] [9cwkgkmeysmzr5] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T21:51:53.934Z] [9cwkgkmeysmzr5] PUBLISH fallback template
+[2025-08-30T21:51:53.934Z] [9cwkgkmeysmzr5] PUBLISH end htmlLen=9148
+[2025-08-30T21:51:59.357Z] [9cwkgkmeysmzr5] SAVED path=K:\github\GitHub\-stock_tradingsystem\public\reports\cards\_-9cwkgkmeysmzr5.html url=http://47.237.162.225:9000/files/trading/_/_-9cwkgkmeysmzr5.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250830%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250830T215159Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=424947dd35f2d34ace0c758b819e3db51f0b9a484e45f424d1a3b1ce90182ab6
+[2025-08-30T21:51:59.358Z] [9cwkgkmeysmzr5] DONE ok
+[2025-08-30T21:56:26.561Z] [4ryggxmeyswu10] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T21:56:26.563Z] [4ryggxmeyswu10] PARSE trades=12
+[2025-08-30T21:56:59.379Z] [4ryggxmeyswu10] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T21:57:14.733Z] [4ryggxmeyswu10] PUBLISH start
+[2025-08-30T22:01:04.697Z] [3e77bimeyt2v2g] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:01:04.700Z] [3e77bimeyt2v2g] PARSE trades=12
+[2025-08-30T22:01:37.433Z] [3e77bimeyt2v2g] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:01:45.545Z] [wrkb7nmeyt3syw] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:01:45.547Z] [wrkb7nmeyt3syw] PARSE trades=12
+[2025-08-30T22:01:48.531Z] [3e77bimeyt2v2g] PUBLISH start
+[2025-08-30T22:02:23.856Z] [wrkb7nmeyt3syw] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:02:36.004Z] [wrkb7nmeyt3syw] PUBLISH start
+[2025-08-30T22:04:00.315Z] [mzkuzkmeyt6kj3] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:04:00.317Z] [mzkuzkmeyt6kj3] PARSE trades=12
+[2025-08-30T22:04:28.823Z] [mzkuzkmeyt6kj3] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:06:20.129Z] [k0i8ssmeyt9izm] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:06:20.131Z] [k0i8ssmeyt9izm] PARSE trades=12
+[2025-08-30T22:06:49.821Z] [k0i8ssmeyt9izm] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:07:35.790Z] [kbl2j4meytb8gv] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:07:35.792Z] [kbl2j4meytb8gv] PARSE trades=12
+[2025-08-30T22:08:13.183Z] [b9qfoqmeytc4jb] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:08:13.184Z] [b9qfoqmeytc4jb] PARSE trades=12
+[2025-08-30T22:08:14.714Z] [kbl2j4meytb8gv] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:09:35.192Z] [e0qze4meytdsrp] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:09:35.193Z] [e0qze4meytdsrp] PARSE trades=12
+[2025-08-30T22:10:11.093Z] [e0qze4meytdsrp] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:10:24.315Z] [e0qze4meytdsrp] PUBLISH start
+[2025-08-30T22:12:14.329Z] [e0qze4meytdsrp] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T22:12:59.341Z] [e0qze4meytdsrp] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T22:12:59.342Z] [e0qze4meytdsrp] PUBLISH timeout and fallback disabled
+[2025-08-30T22:15:04.369Z] [ui5lcwmeytkv6p] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:15:04.369Z] [ui5lcwmeytkv6p] PARSE trades=12
+[2025-08-30T22:15:34.504Z] [ui5lcwmeytkv6p] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:15:48.102Z] [ui5lcwmeytkv6p] PUBLISH start
+[2025-08-30T22:18:41.608Z] [jgqfoumeytpdc7] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:18:41.609Z] [jgqfoumeytpdc7] PARSE trades=12
+[2025-08-30T22:19:15.052Z] [jgqfoumeytpdc7] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:19:28.133Z] [jgqfoumeytpdc7] PUBLISH start
+[2025-08-30T22:20:58.996Z] [vsf1wsmeytsctq] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:20:58.998Z] [vsf1wsmeytsctq] PARSE trades=12
+[2025-08-30T22:21:38.516Z] [vsf1wsmeytsctq] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:21:50.856Z] [vsf1wsmeytsctq] PUBLISH start
+[2025-08-30T22:23:00.712Z] [ewhpemmeytv3tz] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:23:00.714Z] [ewhpemmeytv3tz] PARSE trades=12
+[2025-08-30T22:23:31.352Z] [ewhpemmeytv3tz] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:23:40.870Z] [vsf1wsmeytsctq] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T22:23:44.068Z] [ewhpemmeytv3tz] PUBLISH start
+[2025-08-30T22:23:56.422Z] [7jtthkmeytwcd4] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:23:56.423Z] [7jtthkmeytwcd4] PARSE trades=12
+[2025-08-30T22:25:09.336Z] [r02ig0meytxts0] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:25:09.339Z] [r02ig0meytxts0] PARSE trades=12
+[2025-08-30T22:25:43.834Z] [r02ig0meytxts0] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:25:55.610Z] [r02ig0meytxts0] PUBLISH start
+[2025-08-30T22:27:34.081Z] [zyu0zpmeyu0ulx] START title="交易記錄報告" rawLen=9652 preMdLen=9652
+[2025-08-30T22:27:34.084Z] [zyu0zpmeyu0ulx] PARSE trades=12
+[2025-08-30T22:28:07.458Z] [zyu0zpmeyu0ulx] CHARTS total=5 closedTrades=5 equityPts=5
+[2025-08-30T22:28:18.597Z] [zyu0zpmeyu0ulx] PUBLISH start
+[2025-08-30T22:30:08.612Z] [zyu0zpmeyu0ulx] TIMEOUT PUBLISH1 110000ms
+[2025-08-30T22:30:53.623Z] [zyu0zpmeyu0ulx] TIMEOUT PUBLISH2 45000ms
+[2025-08-30T22:30:53.624Z] [zyu0zpmeyu0ulx] PUBLISH timeout and fallback disabled
